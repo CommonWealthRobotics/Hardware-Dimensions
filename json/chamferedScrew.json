@@ -59,5 +59,19 @@
     "price": 0.01,
     "massKg": 0.001,
     "keyDepth": 1.3
+  },
+  "Num4_3quarters_19mm": {
+    "outerDiameter": 2.65,
+    "keySize": 2.0,
+    "headDiameter": 5.5,
+    "massCentroidY": 0.0,
+    "massCentroidX": 0.0,
+    "massCentroidZ": 0.0,
+    "source": "https://www.amazon.com/dp/B09C5FVVQT?th=1",
+    "headHeight": 2.0,
+    "boltLength": 19.0,
+    "price": 0.07,
+    "massKg": 0.001,
+    "keyDepth": 1.3
   }
 }
