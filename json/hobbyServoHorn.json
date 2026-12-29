@@ -56,6 +56,19 @@
     "scriptFile": "servoHorn.groovy",
     "shaft": "true"
   },
+  "standardMicro2": {
+    "hornLength": 16.7,
+    "price": 0.01,
+    "massCentroidY": 0.0,
+    "massCentroidX": 0.0,
+    "hornBaseDiameter": 7.3,
+    "hornThickness": 5.9,
+    "massCentroidZ": 0.0,
+    "source": "https://commonwealthrobotics.com",
+    "numberOfHornArms": 2.0,
+    "massKg": 0.001,
+    "hornTipDiameter": 3.5
+  },
   "standardMicro1": {
     "hornLength": 16.7,
     "price": 0.01,
