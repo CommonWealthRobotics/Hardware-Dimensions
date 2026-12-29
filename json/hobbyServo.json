@@ -1,5 +1,6 @@
 {
   "standardMicro": {
+    "cordLength": 16.3,
     "MaxTorqueNewtonmeters": 0.343,
     "outputShaftDiameter": 4.4,
     "shaftToShortSideDistance": 6.4,
@@ -21,6 +22,7 @@
     "servoThinDimentionThickness": 12.3
   },
   "standard": {
+    "cordLength": 27.1,
     "outputShaftDiameter": 5.6,
     "shaftToShortSideDistance": 10.7,
     "source": "https://commonwealthrobotics.com",
@@ -47,6 +49,7 @@
     "massKg": 0.0694
   },
   "mg92b": {
+    "cordLength": 22.1,
     "MaxTorqueNewtonmeters": 0.343,
     "outputShaftDiameter": 4.4,
     "shaftToShortSideDistance": 6.8,
@@ -71,6 +74,7 @@
     "servoThinDimentionThickness": 13.0
   },
   "hv6214mg": {
+    "cordLength": 29.4,
     "outputShaftDiameter": 5.9,
     "shaftToShortSideDistance": 10.0,
     "source": "https://commonwealthrobotics.com",
@@ -97,6 +101,7 @@
     "massKg": 0.0694
   },
   "DHV56mg_sub_Micro": {
+    "cordLength": 15.65,
     "MaxTorqueNewtonmeters": 0.245,
     "outputShaftDiameter": 4.9,
     "shaftToShortSideDistance": 5.9,
@@ -123,6 +128,7 @@
     "scriptFile": "servo.groovy"
   },
   "tproSG90": {
+    "cordLength": 15.4,
     "MaxTorqueNewtonmeters": 0.245,
     "outputShaftDiameter": 4.9,
     "shaftToShortSideDistance": 5.9,
@@ -144,6 +150,7 @@
     "servoThinDimentionThickness": 12.1
   },
   "towerProMG91": {
+    "cordLength": 22.1,
     "MaxTorqueNewtonmeters": 0.343,
     "outputShaftDiameter": 4.4,
     "shaftToShortSideDistance": 6.8,
@@ -165,6 +172,7 @@
     "servoThinDimentionThickness": 11.8
   },
   "fs90r": {
+    "cordLength": 16.83,
     "MaxTorqueNewtonmeters": 0.245,
     "outputShaftDiameter": 4.9,
     "shaftToShortSideDistance": 5.9,
@@ -186,6 +194,7 @@
     "servoThinDimentionThickness": 12.75
   },
   "tproTG90": {
+    "cordLength": 23.7,
     "MaxTorqueNewtonmeters": 0.245,
     "outputShaftDiameter": 4.9,
     "shaftToShortSideDistance": 5.9,
@@ -207,6 +216,7 @@
     "servoThinDimentionThickness": 12.1
   },
   "hv5932mg": {
+    "cordLength": 27.8,
     "outputShaftDiameter": 5.9,
     "shaftToShortSideDistance": 10.47,
     "source": "https://commonwealthrobotics.com",
