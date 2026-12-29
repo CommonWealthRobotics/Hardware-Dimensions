@@ -1,6 +1,8 @@
 {
   "standardMicro": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 8.271214822016962e-08,
     "cordLength": 9.3,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.343,
@@ -25,6 +27,8 @@
   },
   "standard": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.025831360589492e-07,
     "cordLength": 20.1,
     "cordFlangeOffset": 5.0,
     "outputShaftDiameter": 5.6,
@@ -54,6 +58,8 @@
   },
   "mg92b": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 8.271214822016962e-08,
     "cordLength": 15.1,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.343,
@@ -81,6 +87,8 @@
   },
   "hv6214mg": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.025831360589492e-07,
     "cordLength": 22.4,
     "cordFlangeOffset": 5.0,
     "outputShaftDiameter": 5.9,
@@ -110,6 +118,8 @@
   },
   "DHV56mg_sub_Micro": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.356596265687175e-08,
     "cordLength": 8.65,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.245,
@@ -139,6 +149,8 @@
   },
   "tproSG90": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.356596265687175e-08,
     "cordLength": 8.4,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.245,
@@ -163,6 +175,8 @@
   },
   "towerProMG91": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 8.271214822016962e-08,
     "cordLength": 15.1,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.343,
@@ -187,6 +201,8 @@
   },
   "fs90r": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.356596265687175e-08,
     "cordLength": 9.83,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.245,
@@ -211,6 +227,8 @@
   },
   "tproTG90": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 5.356596265687175e-08,
     "cordLength": 16.7,
     "cordFlangeOffset": 5.0,
     "MaxTorqueNewtonmeters": 0.245,
@@ -235,6 +253,8 @@
   },
   "hv5932mg": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 6.925418579736762e-07,
     "cordLength": 20.8,
     "cordFlangeOffset": 5.0,
     "outputShaftDiameter": 5.9,

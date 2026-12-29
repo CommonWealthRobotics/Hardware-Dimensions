@@ -1,6 +1,8 @@
 {
   "lx_224": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 4.591368227731864e-06,
     "topHoleCornerInset": 3.0,
     "topHoleCircleDiameter": 14.0,
     "source": "https://www.hiwonder.hk/products/hiwonder-lx-224-intelligent-serial-bus-servo",

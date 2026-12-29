@@ -1,6 +1,8 @@
 {
   "2x10mm": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.2956841138659318e-12,
     "MaxTorqueNewtonmeters": 0.001,
     "price": 0.01,
     "shaftSize": "5mm",

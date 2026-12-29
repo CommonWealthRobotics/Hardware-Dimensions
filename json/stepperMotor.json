@@ -1,6 +1,8 @@
 {
   "GenericNEMA11": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "mountScrew": "M3",
     "flangeDiameter": 22.0,
@@ -27,6 +29,8 @@
   },
   "GenericNEMA14": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 1.6112833079717342e-09,
     "MaxTorqueNewtonmeters": 0.098,
     "mountScrew": "M3",
     "flangeDiameter": 22.0,
@@ -48,6 +52,8 @@
   },
   "GenericNEMA17": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 8.176088448482885e-09,
     "MaxTorqueNewtonmeters": 0.3108,
     "mountScrew": "M3",
     "flangeDiameter": 22.0,
@@ -69,6 +75,8 @@
   },
   "Pololu35x26": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 1.6112833079717342e-09,
     "MaxTorqueNewtonmeters": 0.098,
     "mountScrew": "M3",
     "flangeDiameter": 22.0,

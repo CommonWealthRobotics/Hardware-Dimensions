@@ -1,6 +1,8 @@
 {
   "TL2955": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
     "statorBoltSpacing": 19.0,
@@ -26,6 +28,8 @@
   },
   "sunnysky_x2204": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
     "statorBoltSpacing": 31.5,
@@ -46,6 +50,8 @@
   },
   "GB4315": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
     "statorBoltSpacing": 38.5,
@@ -66,6 +72,8 @@
   },
   "GBM2804H_100T": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 16.0,
     "statorBoltSpacing": 16.0,

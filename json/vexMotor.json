@@ -1,6 +1,8 @@
 {
   "269": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 3.354404253858157e-07,
     "MaxTorqueNewtonmeters": 1.53,
     "axleInset": 4.5,
     "massCentroidY": 0.0,
@@ -21,6 +23,8 @@
   },
   "v5_11w": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 4.604084270001392e-07,
     "MaxTorqueNewtonmeters": 2.1,
     "axleInset": 16.26,
     "massCentroidY": 0.0,
@@ -46,6 +50,8 @@
   },
   "393": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 3.5889933095201323e-07,
     "MaxTorqueNewtonmeters": 1.637,
     "axleInset": 7.0,
     "massCentroidY": 0.0,

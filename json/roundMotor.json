@@ -6,6 +6,8 @@
   },
   "WPI-gb37y3530-50en": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 1.5481042228968417e-07,
     "MaxTorqueNewtonmeters": 1.4123,
     "motorBodyRadius": 37.0,
     "totalShaftLength": 21.0,
@@ -31,6 +33,8 @@
   },
   "RF-500TB-18280": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 6.467333367621161e-07,
     "MaxTorqueNewtonmeters": 5.9,
     "motorBodyRadius": 32.0,
     "totalShaftLength": 8.0,

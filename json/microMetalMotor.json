@@ -1,6 +1,8 @@
 {
   "298_to_one_3056_encoder": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 6.753891184573002e-09,
     "MaxTorqueNewtonmeters": 0.32361945,
     "zDimention": 26.0,
     "massCentroidY": 0.0,
@@ -23,6 +25,8 @@
   },
   "298_to_one_3079": {
     "GearRatio": 660.0,
+    "Kp": 0.000006,
+    "Kv": 6.753891184573002e-09,
     "MaxTorqueNewtonmeters": 0.32361945,
     "zDimention": 26.0,
     "massCentroidY": 0.0,
