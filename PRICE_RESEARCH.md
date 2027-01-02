@@ -1,13 +1,43 @@
-# Initial source and price audit
+# Source and price audit
+
+## Complete coverage with labeled estimates
+
+Completed 2027-01-02T02:42:29.234410+00:00 (UTC), following permission to use labeled budget estimates.
+
+- **All 338 options across 52 JSON files now have a supplier URL and positive price.** There are no Commonwealth Robotics placeholder URLs, missing prices, or `$0.01` placeholders.
+- **181 options use McMaster-Carr URLs.** Its product/category links are preferred for unresolved mechanical hardware. Verified supplier listings were retained where they establish a better match than an unverified McMaster alternative.
+- **41 price observations are verified:** 38 live supplier mappings and three dated manual observations. **297 prices are explicitly labeled estimates**, not current supplier quotes.
+- This completion pass changed **274 options**: **245 source fields** and **259 price fields**. Some existing nonplaceholder prices were retained as labeled legacy budgets instead of being represented as freshly verified.
+- All CAD dimensions, mass, performance parameters and metadata are unchanged.
+- The estimate links include **34 particular product URLs, 220 category URLs, 23 searches and 20 references**. A particular product URL is not a guarantee that the CAD geometry matches it; conflicts remain documented.
+
+### Current deliverables
+
+- `price_audit.csv`: all options, source type, previous/result values, estimate/verification status, unit, price basis and assumptions.
+- `price_budget_report.json`: the applied completion pass, including detailed research and budget records.
+- `budget_mechanical.json`, `budget_electronics.json`, `budget_vex.json`: explicit planning records for the 297 estimated options.
+- `update_prices.py --include-estimates`: opt-in application of those records; verified history and live-mapped products take precedence.
+
+### Estimate limitations
+
+McMaster's JavaScript catalog responses did not expose current prices. Its estimates are planning allowances or explicitly identified legacy budgets, never asserted as McMaster quotes. Most allowances are per individual component; minimum package cost, tax, shipping, machining, tooling and waste can increase the actual purchase cost.
+
+Belt estimates assume one metre of open length, generally 10 mm wide (25 mm for T20, AT20 and XH). Ball chain assumes one metre. Cut channel/sheet costs are stock-material allocations; a whole stock piece can cost more. Motor shafts, horns and kit parts have separate allowances, with notes to avoid counting components already included in an assembly twice. Source category and search links require final size, material and SKU selection.
+
+**Budget labels and units are in the sidecar records and reports.** The application-facing hardware JSON preserves its existing numeric `price` / URL `source` schema. These are useful budgeting defaults, not procurement-ready quotations.
+
+The initial audit below preserves the earlier observations and geometric conflicts. Its historical incomplete-coverage counts are superseded by the completion summary above.
+
+## Initial verified-only audit (historical)
 
 Observed through 2027-01-02T02:21:44.234965+00:00 (UTC).
 
-## Results
+### Initial results
 
 - Reviewed all **338 options in 52 JSON files**, including sibling source references. Existing non-placeholder source URLs were requested; bearing alternatives were searched by model and dimensions. This is a completed inventory with partial supplier verification, rather than a claim that every product was found.
 - Applied changes to **48 options in 8 hardware JSON files**: **46 source fields** and **40 price fields**.
 - Verified **41 prices**: 38 using live supplier mappings and three manually from Amazon. The RF-500TB motor price was already correct, so only 40 prices changed.
-- **297 prices remain unverified and unchanged.** Missing prices were not replaced with zero or estimates.
+- In this initial pass, **297 prices were left unverified and unchanged**. The subsequent authorized estimate pass below supersedes that incomplete coverage.
 - Seven source corrections use explicit McMaster part numbers already present in the data. One fixes a duplicated URL scheme. These eight corrections are not independent confirmations of the live listings.
 - Preserved every dimension, mass, performance parameter and `meta` value; checked against the original repository data.
 - No dependencies were installed and no commits were made. All deliverables are in Hardware-Dimensions.
@@ -34,8 +64,8 @@ Observed through 2027-01-02T02:21:44.234965+00:00 (UTC).
 
 ## Data conflicts requiring review
 
-- `linearBallBearing/LM6UU`: JSON length is 20 mm; supplier LM6UU is 19 mm. Source and price withheld.
-- `stepperMotor/GenericNEMA11`: source Pololu 1205 is 28 x 32 mm; JSON is 35.2 x 26 mm. No price update.
+- `linearBallBearing/LM6UU`: JSON length is 20 mm; supplier LM6UU is 19 mm. An exact price was withheld in the initial pass; the current dataset uses a qualified category link and estimate.
+- `stepperMotor/GenericNEMA11`: source Pololu 1205 is 28 x 32 mm; JSON is 35.2 x 26 mm. The current dataset retains a labeled allowance, not a confirmed price for the conflicting geometry.
 - `microMetalMotor/298_to_one_3056_encoder`: linked Pololu 3056 is encoder-compatible but does not include the encoder represented in the option. No bare-motor price assigned.
 - `hobbyServo/fs90r`: model match is confirmed, but the currently listed FS90R version has different nominal measurements and mass from the legacy JSON. Source and price identify that model; geometry needs review before manufacturing.
 - `stepperMotor/Pololu35x26`: nominal body and shaft dimensions match, but supplier holding torque differs from the existing performance field. Only source and price changed.
@@ -109,8 +139,8 @@ Observed through 2027-01-02T02:21:44.234965+00:00 (UTC).
 - `price_sources.json`: 38 exact live product mappings for repeat refreshes.
 - `research_*.json`: one dated research record for each of the 338 options.
 - `price_report.json`: initial applied changes, previous values, evidence and errors.
-- `price_audit.csv`: spreadsheet-friendly snapshot of the initial applied audit.
+- `price_audit.csv`: spreadsheet-friendly snapshot of the latest completed coverage pass.
 - `price_evidence/`: downloaded supplier evidence, compressed page snapshots and request logs.
-- `tests/test_update_prices.py`: 21 offline tests.
+- `tests/`: offline parser, budget, report and catalog-coverage tests.
 
 See [PRICE_UPDATES.md](PRICE_UPDATES.md) for commands and instructions for adding verified supplier mappings.

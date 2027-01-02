@@ -88,7 +88,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_35e64d2b360a8c9d.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_35e64d2b360a8c9d.html.gz",
     "source": "https://www.mcmaster.com/99461A939/",
     "evidence_url": "https://www.mcmaster.com/99461A939/"
   },
@@ -99,7 +99,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_908a6555b8991053.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_908a6555b8991053.html.gz",
     "source": "https://www.mcmaster.com/90380A327/",
     "evidence_url": "https://www.mcmaster.com/90380A327/"
   },
@@ -143,7 +143,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
     "source": "https://www.mcmaster.com/57485k66",
     "evidence_url": "https://www.mcmaster.com/57485k66"
   },
@@ -165,7 +165,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
     "source": "https://www.mcmaster.com/57485k66",
     "evidence_url": "https://www.mcmaster.com/57485k66"
   },
@@ -198,7 +198,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_f9a766a959f31792.html.gz.gz",
+    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_f9a766a959f31792.html.gz",
     "source": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html",
     "evidence_url": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html"
   },
@@ -242,7 +242,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ebed27c3117f872f.html.gz.gz Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ebed27c3117f872f.html.gz Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
     "source": "https://www.mcmaster.com/91290A120/",
     "evidence_url": "https://www.mcmaster.com/91290A120/"
   },
@@ -663,7 +663,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/91294A134/",
     "evidence_url": "https://www.mcmaster.com/91294A134/"
   },
@@ -674,7 +674,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_74ebc1f7651bfea8.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_74ebc1f7651bfea8.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/92125A138/",
     "evidence_url": "https://www.mcmaster.com/92125A138/"
   },
@@ -685,7 +685,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/91294A134/",
     "evidence_url": "https://www.mcmaster.com/91294A134/"
   },
@@ -696,7 +696,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_46d47148346efa8f.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_46d47148346efa8f.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/93395A223/",
     "evidence_url": "https://www.mcmaster.com/93395A223/"
   },
@@ -707,7 +707,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ffb81cc20761c94b.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ffb81cc20761c94b.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/90065A113/",
     "evidence_url": "https://www.mcmaster.com/90065A113/"
   },
@@ -718,7 +718,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_f894799c0137fef5.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_f894799c0137fef5.html.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
     "source": "https://www.mcmaster.com/90065A110/",
     "evidence_url": "https://www.mcmaster.com/90065A110/"
   },
@@ -729,7 +729,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_2d6c27c0eaffc1c0.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_2d6c27c0eaffc1c0.html.gz",
     "source": "https://www.mcmaster.com/91210A101/",
     "evidence_url": "https://www.mcmaster.com/91210A101/"
   },
@@ -740,7 +740,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_066d00b38de1a0f6.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_066d00b38de1a0f6.html.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
     "source": "https://www.pololu.com/product/3079",
     "evidence_url": "https://www.pololu.com/product/3079"
   },
@@ -751,7 +751,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_630844d933338720.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_630844d933338720.html.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
     "source": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW",
     "evidence_url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW"
   },
@@ -762,7 +762,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_c260c48aaac7774d.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_c260c48aaac7774d.html.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
     "source": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg",
     "evidence_url": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg"
   },
@@ -773,7 +773,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
     "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
     "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
   },
@@ -784,7 +784,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
     "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
     "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
   },
@@ -795,7 +795,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_06b3ad7e5dde0e1e.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_06b3ad7e5dde0e1e.html.gz",
     "source": "https://www.mcmaster.com/90910a780",
     "evidence_url": "https://www.mcmaster.com/90910a780"
   },
@@ -806,7 +806,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 page is Access Denied, not a product listing. price_evidence/source_ebfcd68cdd4bffd7.html.gz.gz",
+    "notes": "HTTP200 page is Access Denied, not a product listing. price_evidence/source_ebfcd68cdd4bffd7.html.gz",
     "source": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D",
     "evidence_url": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D"
   },
@@ -817,7 +817,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_48d8eaeb3f74233e.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_48d8eaeb3f74233e.html.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
     "source": "https://www.mcmaster.com/94459a320",
     "evidence_url": "https://www.mcmaster.com/94459a320"
   },
@@ -828,7 +828,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_cd79462b9e49954d.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_cd79462b9e49954d.html.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
     "source": "https://www.mcmaster.com/94510a030",
     "evidence_url": "https://www.mcmaster.com/94510a030"
   },
@@ -839,7 +839,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_9aec7cfb9af0d396.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_9aec7cfb9af0d396.html.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
     "source": "https://www.mcmaster.com/94180A333",
     "evidence_url": "https://www.mcmaster.com/94180A333"
   },
@@ -850,7 +850,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
     "source": "https://www.mcmaster.com/94180a361",
     "evidence_url": "https://www.mcmaster.com/94180a361"
   },
@@ -861,7 +861,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
     "source": "https://www.mcmaster.com/94180a361",
     "evidence_url": "https://www.mcmaster.com/94180a361"
   },
@@ -954,7 +954,7 @@
     "source_verified": true,
     "price_verified": true,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Exact FEETECH FS90R model identified. Supplier current version dimensions22.5x12.1x23.4mm and9g differ from legacy JSON measurements/mass; source/price identify FS90R by model, geometry unchanged and should be reviewed. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_6ba0dcf901713fa8.html.gz.gz",
+    "notes": "Exact FEETECH FS90R model identified. Supplier current version dimensions22.5x12.1x23.4mm and9g differ from legacy JSON measurements/mass; source/price identify FS90R by model, geometry unchanged and should be reviewed. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_6ba0dcf901713fa8.html.gz",
     "source": "https://www.pololu.com/product/2820",
     "price": 9.82,
     "evidence_url": "https://www.pololu.com/product/2820"
@@ -1086,7 +1086,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_30de5e5940e952a5.html.gz.gz",
+    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_30de5e5940e952a5.html.gz",
     "source": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html",
     "evidence_url": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html"
   },
@@ -1225,7 +1225,7 @@
     "source_verified": true,
     "price_verified": true,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Explicit Pololu3079 option and source; encoder=0 matches bare extended-shaft motor. Existing GearRatio660 disagrees with named298:1; untouched. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_066d00b38de1a0f6.html.gz.gz",
+    "notes": "Explicit Pololu3079 option and source; encoder=0 matches bare extended-shaft motor. Existing GearRatio660 disagrees with named298:1; untouched. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_066d00b38de1a0f6.html.gz",
     "source": "https://www.pololu.com/product/3079",
     "evidence_url": "https://www.pololu.com/product/3079",
     "price": 27.45
@@ -1438,7 +1438,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_237010b1fe8659c9.html.gz.gz Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_237010b1fe8659c9.html.gz Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
     "source": "https://www.mcmaster.com/90631a005",
     "evidence_url": "https://www.mcmaster.com/90631a005"
   },
@@ -1449,7 +1449,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz FIT0185 is only a dimensional image and does not establish exact WPI motor identity or purchasable price.",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz FIT0185 is only a dimensional image and does not establish exact WPI motor identity or purchasable price.",
     "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
     "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
   },
@@ -1483,7 +1483,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_8fda578b20f17939.html.gz.gz",
+    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_8fda578b20f17939.html.gz",
     "source": "https://github.com/OperationSmallKat/SmallKat-Motherboard",
     "evidence_url": "https://github.com/OperationSmallKat/SmallKat-Motherboard"
   },
@@ -1494,7 +1494,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_0c16f5e6add3a0bf.html.gz.gz",
+    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_0c16f5e6add3a0bf.html.gz",
     "source": "https://github.com/OperationSmallKat/DJI_Battery_Baord",
     "evidence_url": "https://github.com/OperationSmallKat/DJI_Battery_Baord"
   },
@@ -1505,7 +1505,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_7bf367c4f80296d5.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_7bf367c4f80296d5.html.gz",
     "source": "https://www.mcmaster.com/97259A101/",
     "evidence_url": "https://www.mcmaster.com/97259A101/"
   },
@@ -1547,7 +1547,7 @@
     "source_verified": true,
     "price_verified": true,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "Pololu35x26 model matches supplier1207 35mm nominal frame x26mm length, shaft5mm diameter x21mm length. Supplier holding torque650g-cm differs from JSON; geometry/performance fields unchanged. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_45e362e1e3d8a91a.html.gz.gz",
+    "notes": "Pololu35x26 model matches supplier1207 35mm nominal frame x26mm length, shaft5mm diameter x21mm length. Supplier holding torque650g-cm differs from JSON; geometry/performance fields unchanged. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_45e362e1e3d8a91a.html.gz",
     "source": "https://www.pololu.com/product/1207",
     "price": 30.32,
     "evidence_url": "https://www.pololu.com/product/1207"
@@ -1559,7 +1559,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_642eacc9705564cd.html.gz.gz",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_642eacc9705564cd.html.gz",
     "source": "https://www.mcmaster.com/98965A410",
     "evidence_url": "https://www.mcmaster.com/98965A410"
   },
@@ -2412,7 +2412,7 @@
     "source_verified": false,
     "price_verified": false,
     "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_3b9a2b71ef68cd2d.html.gz.gz M3 and M5 both have hole diameter5.3 in JSON; possible copy/paste error requires geometry review.",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_3b9a2b71ef68cd2d.html.gz M3 and M5 both have hole diameter5.3 in JSON; possible copy/paste error requires geometry review.",
     "source": "https://www.mcmaster.com/93475a240",
     "evidence_url": "https://www.mcmaster.com/93475a240"
   }
