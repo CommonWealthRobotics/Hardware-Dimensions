@@ -26,6 +26,16 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/brushlessMotorShaftCadGenerator.git",
     "scriptFile": "brushlessMotorShaft.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "boltPatternDiameter": "Diameter in mm of the first screw-centre pattern; for four bolts this is the X centre spacing.",
+    "boltPatternDiameterLong": "Diameter in mm of the second screw-centre pattern rotated 90 degrees; for four bolts this is the Y centre spacing.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "numberOfBolts": "Total screw count split equally between two patterns; no shaft solid is generated.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "shaftMountBoltSize": "capScrew size used for the output mounting bolt pattern; Bolt Length is fixed to 5 mm.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
   }
 }

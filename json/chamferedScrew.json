@@ -44,7 +44,19 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/chamferedScrew.git",
     "scriptFile": "chamferedScrew.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "boltLength": "Total axial length in mm; shaft extends from z=-(boltLength-headHeight) to 0 and conical head from 0 to headHeight (chamferedScrew.groovy:48-55); requires boltLength > headHeight.",
+    "headDiameter": "Large end diameter in mm at z=headHeight; frustum expands from outerDiameter at z=0; printerOffset added to both diameters (chamferedScrew.groovy:43-55).",
+    "headHeight": "Head axial height in mm from z=0 to +headHeight (chamferedScrew.groovy:43-55).",
+    "keyDepth": "Nominal drive recess depth in mm; read but unused, no recess is cut (chamferedScrew.groovy:43-55).",
+    "keySize": "Nominal drive-key size in mm; read but unused, no drive recess is modeled (chamferedScrew.groovy:43-55).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "outerDiameter": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (chamferedScrew.groovy:43-55).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   },
   "M3x40": {
     "outerDiameter": 3.0,

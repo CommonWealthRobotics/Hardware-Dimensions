@@ -30,7 +30,19 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/LewanSoulHornCadGenerator.git",
     "scriptFile": "LewanSoulHorn.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "caseHoleDiameter": "Diameter in mm of each positive screw-shank keepaway cylinder.",
+    "caseScrewHeadDiameter": "Screw-head keepaway diameter in mm; heads extend a fixed 10 mm above the shanks.",
+    "caseScrewKeepawayLength": "Screw-shank keepaway height in mm above the horn disk.",
+    "hornDiameter": "Horn disk diameter in mm in XY.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "mountPlateToHornTop": "Horn disk height in mm from Z=0 to the screw keepaway bases.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "topHoleCircleDiameter": "Diameter in mm of the four screw-centre circle in XY."
   },
   "round_m3_bolts": {
     "caseScrewKeepawayLength": "18.0",

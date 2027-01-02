@@ -14,6 +14,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/VexWireless.groovy"
+    "scriptFile": "scripts/VexWireless.groovy",
+    "hShort": "Short-section Z thickness in mm; also sets corner radius and chamfer depth to hShort/3 (VexWireless.groovy:26-31). Final short section is top-aligned after the 180-degree Y rotation; it spans Z=hTall-hShort through hTall (line 43).",
+    "hTall": "Tall-section Z thickness in mm and overall height for the supplied size (VexWireless.groovy:35-40).",
+    "l": "Overall Y housing length in mm; short-height hull spans this length (VexWireless.groovy:17,27-31). Final Y range is -35.19 through l-35.19 after rotation about Y and translation (line 43).",
+    "lTall": "Y extent in mm of the tall housing section measured from its Y=0 construction end; not the overall Y length (VexWireless.groovy:18,35-39).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "wValue": "Overall X housing width in mm (VexWireless.groovy:25-39)."
   }
 }

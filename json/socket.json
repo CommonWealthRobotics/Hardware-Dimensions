@@ -397,7 +397,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/NotOctogonapus/socketCadGenerator.git",
-    "scriptFile": "socket.groovy"
+    "scriptFile": "socket.groovy",
+    "lowerDiameterMM": "Lower solid cylinder outside diameter in mm in XY, z=0 to lowerHeightMM (socket.groovy:81-87).",
+    "lowerHeightMM": "Lower cylinder axial height in mm along +Z from 0 (socket.groovy:83-86).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "upperDiameterMM": "Upper solid cylinder outside diameter in mm in XY, starting at z=lowerHeightMM (socket.groovy:81-87).",
+    "upperHeightMM": "Upper cylinder axial height in mm from z=lowerHeightMM to lowerHeightMM+upperHeightMM (socket.groovy:84-86); no socket recess is modeled."
   },
   "9_32_in": {
     "price": 8.0,

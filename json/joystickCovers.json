@@ -14,6 +14,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/JansenSmith/joystickCoversCadGenerator.git",
-    "scriptFile": "joystickCovers.groovy"
+    "scriptFile": "joystickCovers.groovy",
+    "ballRadius": "Foot Curvature sphere radius in mm; inner radius is this value minus height/6.",
+    "height": "Nominal height input in mm; one third is capThickness and half of that is subtracted from ballRadius for the inner sphere.",
+    "innerRadius": "Arc-length input in mm for curvature angle, also sets neck radius to this value minus 10.5 mm; not the mesh inner radius.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "materialThickness": "Radial shell thickness in mm between the inner and outer construction spheres.",
+    "outerRadius": "Stored outer radius in mm; read but unused by footBallSection.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
   }
 }

@@ -1,7 +1,23 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/encoderCadGenerator.git",
-    "scriptFile": "encoder.groovy"
+    "scriptFile": "encoder.groovy",
+    "bodyX": "Main encoder housing X length in mm.",
+    "bodyY": "Main encoder housing Y width in mm, centred on Y=0.",
+    "bodyZ": "Main encoder housing height in mm above Z=0.",
+    "boltSize": "capScrew size for the two wing bolts; shared Bolt Length is 10 mm.",
+    "centerToX_Edge": "Positive X housing edge coordinate in mm from the shaft axis.",
+    "diameterOfWingsBoltHole": "Centre spacing in mm of the two wing bolts along Y; not a hole diameter.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "shaftDiameter": "Diameter in mm of the axial through-hole at X=Y=0.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "wingsX": "Mounting wing X width in mm, centred on X=0.",
+    "wingsY": "Mounting wing total Y span in mm.",
+    "wingsZ": "Wing thickness in mm above Z=0."
   },
   "AMT102_V": {
     "bodyZ": 9.0,

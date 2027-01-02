@@ -46,7 +46,27 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
     "actuator": "true",
-    "scriptFile": "scripts/Motor.groovy"
+    "scriptFile": "scripts/Motor.groovy",
+    "GearRatio": "Dimensionless catalog transmission ratio; not used by Motor.groovy geometry.",
+    "Kp": "Catalog actuator proportional coefficient; units and control law are not specified by Motor.groovy, which does not use it.",
+    "Kv": "Catalog actuator velocity coefficient; units and control law are not specified by Motor.groovy, which does not use it.",
+    "MaxFreeSpeedRadPerSec": "Catalog maximum no-load angular speed in radians per second; not used by Motor.groovy geometry.",
+    "MaxTorqueNewtonmeters": "Catalog maximum output torque in newton meters; not used by Motor.groovy geometry.",
+    "axleInset": "Y offset in mm of the case positive-Y edge from the output axis at Y=0 (Motor.groovy:32-33,43-49).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "postDiamBottom": "Catalog bottom post diameter in mm; read but unused, so no taper is modeled (Motor.groovy:24,36).",
+    "postDiamTop": "Diameter in mm of two cylindrical post ends hulled into a pad; also changes their Y separation, which is 12.7+postDiamTop/2 mm (Motor.groovy:36-40).",
+    "postInset": "Catalog post inset in mm; read but unused by geometry (Motor.groovy:23,36-40).",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "shaftSize": "Associated shaft size identifier; ignored by CAD. Axle length uses a separate Axle Length parameter defaulting to 50.8 mm (Motor.groovy:42-44).",
+    "shaftType": "Associated shaft vitamin type identifier; ignored by this CAD script, which generates a hardcoded round 7.2 mm axle instead (Motor.groovy:42-44).",
+    "sizeX": "Motor case X width in mm centered on X=0; excludes protruding output features (Motor.groovy:29-33).",
+    "sizeY": "Motor case Y length in mm; case spans axleInset-sizeY through axleInset, not necessarily the full assembly Y bounds (Motor.groovy:29-33).",
+    "sizeZ": "Motor case Z depth in mm; case runs from -14.8-sizeZ to -14.8 mm, excluding post and axle (Motor.groovy:27-33).",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
   },
   "393": {
     "GearRatio": 660.0,

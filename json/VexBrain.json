@@ -1,7 +1,16 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/VexBrain.groovy"
+    "scriptFile": "scripts/VexBrain.groovy",
+    "h": "Overall X case span in mm, despite the height-like key name (VexBrain.groovy:25-29).",
+    "l": "Overall Z case thickness in mm, despite the length-like key name; also sets corner radius and chamfer depth to l/3 (VexBrain.groovy:24-25).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "w": "Overall Y case span in mm (VexBrain.groovy:28)."
   },
   "v5": {
     "price": 362.96,

@@ -21,7 +21,15 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/heatedThreadedInsertCadGenerator.git",
-    "scriptFile": "heatedThreadedInsert.groovy"
+    "scriptFile": "heatedThreadedInsert.groovy",
+    "diameter": "Outside cylinder diameter in mm in XY; solid envelope with no bore, threads or knurling (heatedThreadedInsert.groovy:10-15).",
+    "installLength": "Installation length in mm along +Z from 0; cylinder height (heatedThreadedInsert.groovy:11-15).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   },
   "M3": {
     "diameter": 4.42,

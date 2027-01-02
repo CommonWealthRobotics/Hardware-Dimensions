@@ -56,6 +56,15 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/SeriesElasticActuator.git",
-    "scriptFile": "torsionSpring.groovy"
+    "scriptFile": "torsionSpring.groovy",
+    "deflectionAngle": "Upper-leg rotation magnitude in degrees; applied as negative Z rotation after Y translation, not a simulated load deflection (torsionSpring.groovy:46-50).",
+    "id": "Bore diameter in mm about Z; also participates in outer envelope diameter 2*od-id-wireDiameter+0.5 (torsionSpring.groovy:30-35).",
+    "legLength": "Nominal leg length in mm; each rectangular leg has actual X length legLength+1 before upper-leg rotation (torsionSpring.groovy:20,36-50).",
+    "maxTorqueKgCm": "Catalog maximum torque in kg-equivalent centimeters; physics/rating metadata, unused by the CAD generator.",
+    "numOfCoils": "Dimensionless coil count; determines envelope height wireDiameter*(numOfCoils+1); no individual coils or helix are modeled (torsionSpring.groovy:29-35).",
+    "od": "Nominal outside diameter in mm; envelope diameter actually equals 2*od-id-wireDiameter+0.5; also locates legs in Y (torsionSpring.groovy:20,30-48).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "wireDiameter": "Nominal wire diameter in mm; core height is wireDiameter*(numOfCoils+1); rectangular leg thickness is wireDiameter+0.5; also changes outer diameter (torsionSpring.groovy:29-38)."
   }
 }

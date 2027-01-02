@@ -199,7 +199,16 @@
   },
   "meta": {
     "scriptGit": "https://gist.github.com/cedee4d39342798ac7a88771dd91d7d6.git",
-    "scriptFile": "nutGen.groovy"
+    "scriptFile": "nutGen.groovy",
+    "diameter": "Through-bore diameter in mm about Z; smooth cylinder, no thread (nutGen.groovy:48-56).",
+    "height": "Total axial height in mm along +Z from 0 (nutGen.groovy:48-56).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "width": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (nutGen.groovy:48-56; Cylinder.java:247-263)."
   },
   "Inch-1_4-20": {
     "diameter": 6.3,

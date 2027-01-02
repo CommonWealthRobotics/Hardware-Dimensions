@@ -1,7 +1,20 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/SeriesElasticActuator.git",
-    "scriptFile": "compressionSpring.groovy"
+    "scriptFile": "compressionSpring.groovy",
+    "compressedLength": "Catalog compressed length in mm; unused by the CAD generator, which always uses relaxedLength.",
+    "id": "Nominal inside diameter in mm; modeled bore diameter is id-0.5 mm due to printerOffset (compressionSpring.groovy:20,29-35).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "maxLoadKg": "Catalog maximum load in kg-equivalent; physics/rating metadata, unused by CAD; not a geometric measurement.",
+    "mmcPN": "McMaster-Carr part-number identifier; sourcing metadata, unused by CAD.",
+    "od": "Nominal outside diameter in mm; modeled annular envelope diameter is od+0.5 mm due to printerOffset (compressionSpring.groovy:20,29-35).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "relaxedLength": "Unloaded spring length in mm; directly sets modeled envelope extent along +Z from 0 (compressionSpring.groovy:29-35).",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "springRateKg_mm": "Catalog spring rate in kg-equivalent per mm of compression; physics/rating metadata, unused by CAD."
   },
   "GhostSpring": {
     "mmcPN": "9434k134",

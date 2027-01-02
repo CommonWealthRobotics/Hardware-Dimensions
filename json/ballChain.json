@@ -1,7 +1,16 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/ballChainCadGenerator.git",
-    "scriptFile": "ballChain.groovy"
+    "scriptFile": "ballChain.groovy",
+    "ballDiameter": "Diameter in mm of each of three spheres at x=-centerToCenter, 0, +centerToCenter; y=z=0 (ballChain.groovy:28-36).",
+    "centerToCenter": "Adjacent ball center spacing in mm along X; also the length of the connector cylinder. roty(-90) puts the cord at x=-centerToCenter..0; toXMax leaves it there, duplicating the negative-side cord rather than connecting the positive ball (ballChain.groovy:29-36; CSG.java:664-665).",
+    "cordDiameter": "Connector cylinder diameter in mm perpendicular to X (ballChain.groovy:29-35).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   },
   "4point5mm": {
     "price": 8.0,

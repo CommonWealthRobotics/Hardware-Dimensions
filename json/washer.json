@@ -1,7 +1,16 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/washerCadGenerator.git",
-    "scriptFile": "washer.groovy"
+    "scriptFile": "washer.groovy",
+    "id": "Through-hole diameter in mm about Z (washer.groovy:16-17).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "od": "Outer diameter in mm in XY of the annular cylinder (washer.groovy:16-17).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "thickness": "Axial thickness in mm along +Z from z=0 (washer.groovy:16-17)."
   },
   "M3": {
     "od": 10.0,

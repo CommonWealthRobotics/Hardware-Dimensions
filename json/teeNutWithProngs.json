@@ -1,7 +1,18 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/teeNutWithProngsCadGenerator.git",
-    "scriptFile": "teeNutWithProngs.groovy"
+    "scriptFile": "teeNutWithProngs.groovy",
+    "barrelDiameter": "Solid central barrel diameter in mm in XY; no thread or bore (teeNutWithProngs.groovy:31).",
+    "flangeDiameter": "Circular flange diameter in mm in XY; also sets four prong radial positions and widths (teeNutWithProngs.groovy:30-38); prong corners can exceed the circular radial envelope.",
+    "flangeThickness": "Flange height in mm from z=0; also tangential thickness of each rectangular prong (teeNutWithProngs.groovy:30,33).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "prongLength": "Each rectangular prong height in mm from z=0, not from the flange top; four prongs at 90 degree intervals (teeNutWithProngs.groovy:33-41).",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "totalHeight": "Barrel cylinder height in mm along +Z from 0; total model height only if prongs and flange are no taller (teeNutWithProngs.groovy:30-43)."
   },
   "M8": {
     "totalHeight": 12.75,

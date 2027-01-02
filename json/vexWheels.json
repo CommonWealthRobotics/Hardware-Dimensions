@@ -37,7 +37,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/Wheels.groovy"
+    "scriptFile": "scripts/Wheels.groovy",
+    "diameter": "Wheel cylinder diameter in mm across X and Y; 40 facets, not a nominal inch-size conversion (Wheels.groovy:23-27).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "squareOrRound": "Catalog edge-profile selector; round-edge activation is commented out, so both values produce the same square-edged cylinder (Wheels.groovy:18-21).",
+    "tireWidth": "Catalog tire width in mm; ignored by the wheel generator, so no separate tread width is modeled (Wheels.groovy:17-51).",
+    "totalHeight": "Axial wheel thickness in mm along Z, from Z=0 (Wheels.groovy:23-27)."
   },
   "2.75inchSmooth": {
     "totalHeight": 19.59,

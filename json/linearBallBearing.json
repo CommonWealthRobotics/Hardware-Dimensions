@@ -29,7 +29,12 @@
   },
   "meta": {
     "scriptGit": "https://gist.github.com/9d0be0588d5c65e9b3f4399569971be2.git",
-    "scriptFile": "LinearBearing.groovy"
+    "scriptFile": "LinearBearing.groovy",
+    "innerDiameter": "Bore diameter in mm about Z; subtracted through cylinder (LinearBearing.groovy:31-43).",
+    "length": "Body length in mm along +Z from z=0; smooth annular envelope, no balls or grooves (LinearBearing.groovy:33-43).",
+    "outerDiameter": "Outer body diameter in mm in XY (LinearBearing.groovy:31-43).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   },
   "LM5UU": {
     "outerDiameter": 10.0,

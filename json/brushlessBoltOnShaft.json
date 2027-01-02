@@ -18,7 +18,21 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/brushlessBoltOnShaftCadGenerator.git",
     "scriptFile": "brushlessBoltOnShaft.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "boltLength": "Nominal screw length in mm; shared Bolt Length parameter is set to this value plus 1 mm.",
+    "boltSize": "capScrew size for the two opposing radial screws.",
+    "colarHeight": "Collar height in mm along positive Z; original key spelling retained.",
+    "collarDiameter": "Collar cylinder diameter in mm in XY.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "motorTopToCenterOfBolt": "Radial screw axis height in mm above Z=0.",
+    "numberOfBolts": "Stored bolt count; read but ignored, the generator always produces two opposing screws.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "shaftDiameter": "Coaxial shaft cylinder diameter in mm.",
+    "shaftLength": "Shaft length in mm from Z=0, including the section within the collar.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
   },
   "sunnysky_x2204": {
     "colarHeight": 7.5,

@@ -78,6 +78,11 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/standoff.groovy"
+    "scriptFile": "scripts/standoff.groovy",
+    "diameter": "Catalog bore diameter in mm; ignored. Generated bore diameter is hardcoded to 3.75 mm (standoff.groovy:18,21).",
+    "length": "Axial standoff length in mm along Z from Z=0 (standoff.groovy:16-21).",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "width": "Catalog width in mm; ignored. Generator hardcodes a 7.15 mm vertex-circle diameter for the six-sided outside cylinder, not the listed width (standoff.groovy:17,20)."
   }
 }

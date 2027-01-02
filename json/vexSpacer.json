@@ -36,6 +36,11 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/vexSpacer.groovy"
+    "scriptFile": "scripts/vexSpacer.groovy",
+    "innerDiameter": "Circular through-bore diameter in mm in XY; 30-sided cylinder subtraction (vexSpacer.groovy:18-22).",
+    "outerDiameter": "Outside cylinder diameter in mm in XY; 30 facets (vexSpacer.groovy:17-20).",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "thickness": "Axial spacer thickness in mm along Z from Z=0 (vexSpacer.groovy:20-21)."
   }
 }

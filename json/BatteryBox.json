@@ -1,7 +1,16 @@
 {
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/BatteryBoxCadGenerator.git",
-    "scriptFile": "BatteryBox.groovy"
+    "scriptFile": "BatteryBox.groovy",
+    "height": "Nominal box height in mm; the main solid is height + 1 mm high and centred on Z.",
+    "length": "Main box Y length in mm; the lip extends another 2 mm toward negative Y.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "width": "Main box X width in mm."
   },
   "9vbattery": {
     "price": 3.0,

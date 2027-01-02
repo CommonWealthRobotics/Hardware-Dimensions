@@ -21,7 +21,15 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/vex_Hex_Nut_Retainer.groovy"
+    "scriptFile": "scripts/vex_Hex_Nut_Retainer.groovy",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "numberOfBearingFlats": "Bearing-layout count selector: 1 adds a bearing at X=12.7 mm; 3 replaces the nut pocket with a three-bearing strip at X=-12.7,0,12.7 mm; other values keep only the nut pocket (vex_Hex_Nut_Retainer.groovy:69-85).",
+    "numberOfPosts": "Post-layout selector, expressed as a count: 4 places four square posts at XY=(+/-6.35,+/-6.35) mm; all other values initially create one at X=-12.7 mm. Bearing-flat mode 3 replaces the plate and discards these posts (vex_Hex_Nut_Retainer.groovy:54-61,74-82).",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
   },
   "1_Post_Hex_Nut_Retainer": {
     "numberOfPosts": 1.0,

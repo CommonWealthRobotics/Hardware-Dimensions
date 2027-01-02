@@ -50,7 +50,12 @@
   },
   "meta": {
     "scriptGit": "https://gist.github.com/825433db965d3150de0e7a1fa8430a65.git",
-    "scriptFile": "TimingBelt.groovy"
+    "scriptFile": "TimingBelt.groovy",
+    "height": "Overall belt thickness in mm along +Z from 0 when at least one tooth is generated; backing thickness is height-toothHeight (TimingBelt.groovy:41-57).",
+    "pitch": "Tooth repeat spacing in mm along +X; tooth length is pitch/3 and count is integer(runtime belt length/pitch) (TimingBelt.groovy:40-57).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "toothHeight": "Rectangular tooth height in mm along Z above backing z=height-toothHeight (TimingBelt.groovy:41-55)."
   },
   "H": {
     "pitch": 12.7,

@@ -578,7 +578,23 @@
   "meta": {
     "scriptGit": "https://gist.github.com/ace0bc0c07499df3a45381c70d63527b.git",
     "actuator": "true",
-    "scriptFile": "bearing.groovy"
+    "scriptFile": "bearing.groovy",
+    "GearRatio": "Dimensionless actuator gear ratio; legacy actuator/physics metadata, unused by this CAD generator.",
+    "Kp": "Actuator proportional-control coefficient; legacy physics metadata, unused by this CAD generator; units are not defined here.",
+    "Kv": "Actuator velocity coefficient; legacy physics metadata, unused by this CAD generator; units are not defined here.",
+    "MaxFreeSpeedRadPerSec": "Maximum unloaded angular speed in radians per second; actuator/physics metadata, unused by this CAD generator.",
+    "MaxTorqueNewtonmeters": "Maximum torque in newton meters; actuator/physics metadata, unused by this CAD generator.",
+    "innerDiameter": "Bore diameter in mm about Z; subtracted cylinder, z=0 to width (bearing.groovy:31-43).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "outerDiameter": "Outer cylinder diameter in mm in XY; z=0 to width (bearing.groovy:31-43).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "shaftSize": "Referenced shaft size identifier, not a numeric dimension; actuator metadata, unused by this CAD generator.",
+    "shaftType": "Referenced shaft vitamin type identifier; actuator metadata, unused by this CAD generator; no shaft feature is generated from it.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "width": "Axial thickness in mm along +Z from z=0 (bearing.groovy:33-43); no rolling elements are modeled."
   },
   "603zz": {
     "GearRatio": 660.0,

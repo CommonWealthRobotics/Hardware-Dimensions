@@ -14,6 +14,16 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/conePointSetScrew.git",
     "scriptFile": "conePointSetScrew.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "boltLength": "Shaft length in mm from z=-boltLength to z=0 (conePointSetScrew.groovy:41-49); optional size value overrides the 10 mm runtime default.",
+    "keyDepth": "Nominal drive recess depth in mm; read but unused, no recess is cut (conePointSetScrew.groovy:41-49).",
+    "keySize": "Nominal drive-key size in mm; read but unused, no drive recess is modeled (conePointSetScrew.groovy:41-49).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "outerDiameter": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (conePointSetScrew.groovy:41-49).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   }
 }

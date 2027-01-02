@@ -12,6 +12,15 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/oRingCadGenerator.git",
-    "scriptFile": "oRing.groovy"
+    "scriptFile": "oRing.groovy",
+    "ID": "Nominal inside diameter in mm; used only with OD to set sweep center radius (OD+ID)/4, not independently enforced as a bore extent (oRing.groovy:28-38).",
+    "OD": "Nominal outside diameter in mm; used only with ID to set sweep center radius (OD+ID)/4, not independently enforced as an outer extent (oRing.groovy:28-38).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "width": "Circular profile diameter in mm; radius width/2 is swept in 30 increments, ring axis is final X after roty(90) (oRing.groovy:31-38; Extrude.java:682-708)."
   }
 }

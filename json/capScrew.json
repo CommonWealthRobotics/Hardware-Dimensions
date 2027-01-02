@@ -590,6 +590,18 @@
   "meta": {
     "scriptGit": "https://gist.github.com/cf5578c406644e7e4fe5447a698f85d5.git",
     "scriptFile": "capScrew.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "boltLength": "Shaft length in mm from z=-boltLength to z=0 (capScrew.groovy:38-50); optional size value overrides the 10 mm runtime default.",
+    "headDiameter": "Head diameter in mm in XY, with printerOffset added (default 0); head extends above z=0 (capScrew.groovy:38-50).",
+    "headHeight": "Head axial height in mm from z=0 to +headHeight (capScrew.groovy:38-50).",
+    "keyDepth": "Nominal drive recess depth in mm; read but unused, no recess is cut (capScrew.groovy:38-50).",
+    "keySize": "Nominal drive-key size in mm; read but unused, no drive recess is modeled (capScrew.groovy:38-50).",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "outerDiameter": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (capScrew.groovy:38-50).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
   }
 }

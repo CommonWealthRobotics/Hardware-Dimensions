@@ -2,7 +2,16 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/omniWheelRollerCadGenerator.git",
     "scriptFile": "omniWheelRoller.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "massCentroidX": "Center-of-mass X coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidY": "Center-of-mass Y coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massCentroidZ": "Center-of-mass Z coordinate in mm in the vitamin local frame; physics metadata stored by Vitamins.java:178-186, not a translation or dimension of the CAD solid.",
+    "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "rollerHeight": "Cylinder axial length in mm along Z, centered at z=0 (omniWheelRoller.groovy:28-29).",
+    "rollerthickDiameter": "Cylinder diameter in mm in XY; retained original key spelling; roller is straight, not crowned (omniWheelRoller.groovy:28-29).",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "wheelDiameter": "Nominal parent wheel diameter in mm; read but unused by this straight-cylinder roller generator (omniWheelRoller.groovy:23,28-29)."
   },
   "4inch13Roller": {
     "wheelDiameter": 101.6,

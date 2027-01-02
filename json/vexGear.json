@@ -81,6 +81,12 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/Gear.groovy"
+    "scriptFile": "scripts/Gear.groovy",
+    "diameter": "Root-body cylinder diameter in mm in XY, not tooth-tip outside diameter; tooth blanks are centered on radius diameter/2 (Gear.groovy:20,29-40).",
+    "height": "Gear axial thickness in mm along Z from Z=0 (Gear.groovy:20,29,43).",
+    "numTeeth": "Tooth repetition count; copies rotate by 360/count degrees about Z. Teeth are approximate clipped blocks, not involutes (Gear.groovy:29-40,47-49).",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "toothLen": "Side length in mm of each square XY tooth blank before fixed angled clipping; not a radial addendum or final outside-diameter increment (Gear.groovy:29-40)."
   }
 }

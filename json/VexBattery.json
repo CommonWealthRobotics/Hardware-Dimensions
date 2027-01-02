@@ -14,6 +14,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/VexBattery.groovy"
+    "scriptFile": "scripts/VexBattery.groovy",
+    "hShort": "Short-section Z thickness in mm; also sets corner radius and chamfer depth to hShort/3 (VexBattery.groovy:26-31).",
+    "hTall": "Tall-section Z thickness in mm and overall height for the supplied size (VexBattery.groovy:35-40).",
+    "l": "Overall Y housing length in mm; short-height hull spans this length (VexBattery.groovy:17,27-31).",
+    "lTall": "Y extent in mm of the tall housing section measured from its Y=0 construction end; not the overall Y length (VexBattery.groovy:18,35-39).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "w": "Overall X housing width in mm (VexBattery.groovy:25-39)."
   }
 }

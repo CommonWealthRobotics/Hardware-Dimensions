@@ -25,7 +25,13 @@
   },
   "meta": {
     "scriptGit": "https://gist.github.com/8d15db45599814667f8be1f3910806eb.git",
-    "scriptFile": "lockNut.groovy"
+    "scriptFile": "lockNut.groovy",
+    "diameter": "Through-bore diameter in mm about Z; smooth cylinder, no thread (lockNut.groovy:30-46).",
+    "height": "Total axial height in mm along +Z from 0 (lockNut.groovy:30-46).",
+    "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "width": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (lockNut.groovy:30-46; Cylinder.java:247-263).",
+    "wrenchingHeight": "Hexagonal wrenching section height in mm from z=0; tapered round cap occupies z=wrenchingHeight to height (lockNut.groovy:32-46)."
   },
   "M3": {
     "wrenchingHeight": 2.4,

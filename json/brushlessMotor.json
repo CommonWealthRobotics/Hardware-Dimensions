@@ -24,7 +24,27 @@
   "meta": {
     "actuator": "true",
     "scriptGit": "https://github.com/madhephaestus/brushlessMotorCadGenerator.git",
-    "scriptFile": "brushlessMotor.groovy"
+    "scriptFile": "brushlessMotor.groovy",
+    "GearRatio": "Motor gear reduction ratio; actuator metadata, not used by this CAD generator.",
+    "Kp": "Proportional controller gain; stored actuator tuning value, not a geometric parameter.",
+    "Kv": "Velocity controller gain; stored actuator tuning value, not a geometric parameter.",
+    "MaxFreeSpeedRadPerSec": "Maximum unloaded angular speed in radians per second; not used to construct this mesh.",
+    "MaxTorqueNewtonmeters": "Maximum actuator torque in newton metres; not used to construct this mesh.",
+    "boltSize": "capScrew size for the underside stator mounting bolts.",
+    "diameter": "Motor case cylinder diameter in mm.",
+    "height": "Motor case height in mm above Z=0; mounting bolts extend below the case.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "rotorSpacingLong": "Stored long rotor bolt spacing in mm; read but unused in this case-only generator.",
+    "rotorSpacingShort": "Stored short rotor bolt spacing in mm; read but unused in this case-only generator.",
+    "shaftSize": "Size identifier in the associated shaft vitamin type.",
+    "shaftType": "Vitamin type identifying the associated output shaft or horn.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "statorBoltSpacing": "Diameter in mm of the stator bolt-centre circle, not adjacent-bolt spacing.",
+    "statorNumberOfBolts": "Count of equally spaced stator mounting bolts."
   },
   "sunnysky_x2204": {
     "GearRatio": 660.0,

@@ -29,7 +29,14 @@
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
     "scriptFile": "scripts/vexShaft.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "length": "Square-shaft length in mm along Z from Z=0; XY section is hardcoded to 3.175 mm square, independent of size label (vexShaft.groovy:14-17).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
   },
   "2-inch": {
     "price": 3.0,

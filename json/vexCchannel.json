@@ -109,7 +109,17 @@
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-    "scriptFile": "scripts/Cchannel.groovy"
+    "scriptFile": "scripts/Cchannel.groovy",
+    "holeCountHeight": "Side hole-row count; side plate width is count times 12.7 mm minus thickness, rotated toward negative Z. Final lower side edge is Z=2*thickness-count*12.7 (Cchannel.groovy:22-24,95).",
+    "holeCountLength": "Integer hole stations along X; count times 12.7 mm gives overall X length (Cchannel.groovy:20-24,61-63).",
+    "holeCountWidth": "Base hole-row count; base Y span is count times 12.7 mm minus thickness. Joined channel outer Y span is count times 12.7 mm plus thickness (Cchannel.groovy:61-63,95-106).",
+    "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
+    "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
+    "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "thickness": "Sheet thickness in mm; base occupies Z=0 through thickness, sides extend toward negative Z (Cchannel.groovy:63-64,95-106)."
   },
   "Steel 2x35": {
     "holeCountHeight": 1.0,

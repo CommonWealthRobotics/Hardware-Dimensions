@@ -50,6 +50,28 @@
   "meta": {
     "actuator": "true",
     "scriptGit": "https://github.com/madhephaestus/microMetalMotorCadGenerator.git",
-    "scriptFile": "microMetalMotor.groovy"
+    "scriptFile": "microMetalMotor.groovy",
+    "GearRatio": "Motor gear reduction ratio; actuator metadata, not used by this CAD generator.",
+    "Kp": "Proportional controller gain; stored actuator tuning value, not a geometric parameter.",
+    "Kv": "Velocity controller gain; stored actuator tuning value, not a geometric parameter.",
+    "MaxFreeSpeedRadPerSec": "Maximum unloaded angular speed in radians per second; not used to construct this mesh.",
+    "MaxTorqueNewtonmeters": "Maximum actuator torque in newton metres; not used to construct this mesh.",
+    "boltDistanceFromShaft": "Y offset in mm from the shaft axis to each mounting screw centre.",
+    "boltSize": "capScrew size for the two front mounting screws; Bolt Length is set to 3 mm.",
+    "encoder": "Encoder envelope enable flag; any value greater than zero adds the rear block.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "shaftSize": "Size identifier in the associated shaft vitamin type.",
+    "shaftType": "Vitamin type identifying the associated output shaft or horn.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "xDimention": "Case X width in mm.",
+    "xEncoder": "Rear encoder block X width in mm when encoder is enabled.",
+    "yDimention": "Case Y width in mm.",
+    "yEncoder": "Rear encoder block Y width in mm when encoder is enabled.",
+    "zDimention": "Case length in mm below Z=0.",
+    "zEncoder": "Rear encoder block Z depth in mm below the case rear face when enabled."
   }
 }

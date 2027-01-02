@@ -54,7 +54,18 @@
   "meta": {
     "scriptGit": "https://gist.github.com/0c31993200bb48a12613ce9b48a29b22.git",
     "scriptFile": "servoHorn.groovy",
-    "shaft": "true"
+    "shaft": "true",
+    "hornBaseDiameter": "Nominal central hub diameter in mm; rendered diameter adds printerOffset, default 0.5 mm.",
+    "hornLength": "Arm centre-to-tip-centre length in mm along initial positive Y; adds half printerOffset before construction.",
+    "hornThickness": "Arm Z thickness in mm; hub height is this value plus 0.5 mm, before final flip and Z alignment.",
+    "hornTipDiameter": "Nominal rounded arm-tip diameter in mm; rendered diameter adds printerOffset.",
+    "massCentroidX": "Centre of mass X coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidY": "Centre of mass Y coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massCentroidZ": "Centre of mass Z coordinate in mm in the component frame; physical metadata, not a mesh translation.",
+    "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
+    "numberOfHornArms": "Requested radial arm count; loop unions the accumulated horn at each angular increment.",
+    "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
   },
   "standardMicro2": {
     "hornLength": 16.7,
