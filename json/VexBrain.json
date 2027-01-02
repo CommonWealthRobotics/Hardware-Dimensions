@@ -10,7 +10,12 @@
     "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "w": "Overall Y case span in mm (VexBrain.groovy:28)."
+    "w": "Overall Y case span in mm (VexBrain.groovy:28).",
+    "illustrationTop": "documentation/images/VexBrain/top.png",
+    "illustrationFront": "documentation/images/VexBrain/front.png",
+    "illustrationLeft": "documentation/images/VexBrain/left.png",
+    "illustrationIsometric": "documentation/images/VexBrain/isometric.png",
+    "illustrationSize": "v5"
   },
   "v5": {
     "price": 362.96,

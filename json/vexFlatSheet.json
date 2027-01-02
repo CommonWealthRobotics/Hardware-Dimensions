@@ -97,6 +97,11 @@
     "holeCountWidth": "Integer hole rows along Y; full Y width is count times 12.7 mm minus thickness, not count times pitch alone (OneByFlatSheet.groovy:24-26).",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "thickness": "Plate Z thickness in mm from Z=0; also subtracted from nominal Y width (OneByFlatSheet.groovy:18,26-27)."
+    "thickness": "Plate Z thickness in mm from Z=0; also subtracted from nominal Y width (OneByFlatSheet.groovy:18,26-27).",
+    "illustrationTop": "documentation/images/vexFlatSheet/top.png",
+    "illustrationFront": "documentation/images/vexFlatSheet/front.png",
+    "illustrationLeft": "documentation/images/vexFlatSheet/left.png",
+    "illustrationIsometric": "documentation/images/vexFlatSheet/isometric.png",
+    "illustrationSize": "Steel 1x5"
   }
 }

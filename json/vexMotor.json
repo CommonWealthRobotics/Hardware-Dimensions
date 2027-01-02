@@ -66,7 +66,12 @@
     "sizeX": "Motor case X width in mm centered on X=0; excludes protruding output features (Motor.groovy:29-33).",
     "sizeY": "Motor case Y length in mm; case spans axleInset-sizeY through axleInset, not necessarily the full assembly Y bounds (Motor.groovy:29-33).",
     "sizeZ": "Motor case Z depth in mm; case runs from -14.8-sizeZ to -14.8 mm, excluding post and axle (Motor.groovy:27-33).",
-    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "illustrationTop": "documentation/images/vexMotor/top.png",
+    "illustrationFront": "documentation/images/vexMotor/front.png",
+    "illustrationLeft": "documentation/images/vexMotor/left.png",
+    "illustrationIsometric": "documentation/images/vexMotor/isometric.png",
+    "illustrationSize": "v5_11w"
   },
   "393": {
     "GearRatio": 660.0,

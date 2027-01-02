@@ -6,7 +6,7 @@
   "notes": [
     "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
     "VexBattery.groovy:27-40 constructs a stepped two-height hull with X and Y minima at zero and no final rotation. Short section starts at Z=0; tall section occupies Y=0 through lTall.",
-    "ChamferedCylinder is an external helper absent from the linked repository; confirm its axial-height convention when executing. Bounds are used only for parameters that explicitly set full housing extents."
+    "Exported representative mesh confirms ChamferedCylinder axial height and aligned housing extents: X=0..46.45, Y=0..160.45, Z=0..30.33 mm. Chamfers inset the top and bottom face outlines; overall bounds are not those face-edge lengths."
   ],
   "dimensions": [
     {
@@ -120,12 +120,12 @@
       "start": [
         23.225,
         0,
-        30.33
+        15.165
       ],
       "end": [
         23.225,
         96.11,
-        30.33
+        15.165
       ],
       "views": [
         "top",
@@ -133,7 +133,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length."
+      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length. Witnesses use the full-width middle-height construction section, not the chamfered end face; the section junction can lie inside the union with the short housing."
     },
     {
       "key": "lTall",
@@ -141,13 +141,13 @@
       "start": [
         23.225,
         96.11,
-        30.33
+        15.165
       ],
       "views": [
         "front"
       ],
       "unit": "mm",
-      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length. End-on view uses a leader rather than a collapsed dimension line."
+      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length. End-on view uses a leader rather than a collapsed dimension line. Witnesses use the full-width middle-height construction section, not the chamfered end face; the section junction can lie inside the union with the short housing."
     }
   ]
 }

@@ -14,7 +14,12 @@
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "relaxedLength": "Unloaded spring length in mm; directly sets modeled envelope extent along +Z from 0 (compressionSpring.groovy:29-35).",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "springRateKg_mm": "Catalog spring rate in kg-equivalent per mm of compression; physics/rating metadata, unused by CAD."
+    "springRateKg_mm": "Catalog spring rate in kg-equivalent per mm of compression; physics/rating metadata, unused by CAD.",
+    "illustrationTop": "documentation/images/compressionSpring/top.png",
+    "illustrationFront": "documentation/images/compressionSpring/front.png",
+    "illustrationLeft": "documentation/images/compressionSpring/left.png",
+    "illustrationIsometric": "documentation/images/compressionSpring/isometric.png",
+    "illustrationSize": "GhostSpring"
   },
   "GhostSpring": {
     "mmcPN": "9434k134",

@@ -55,7 +55,12 @@
     "pitch": "Tooth repeat spacing in mm along +X; tooth length is pitch/3 and count is integer(runtime belt length/pitch) (TimingBelt.groovy:40-57).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "toothHeight": "Rectangular tooth height in mm along Z above backing z=height-toothHeight (TimingBelt.groovy:41-55)."
+    "toothHeight": "Rectangular tooth height in mm along Z above backing z=height-toothHeight (TimingBelt.groovy:41-55).",
+    "illustrationTop": "documentation/images/timingBelt/top.png",
+    "illustrationFront": "documentation/images/timingBelt/front.png",
+    "illustrationLeft": "documentation/images/timingBelt/left.png",
+    "illustrationIsometric": "documentation/images/timingBelt/isometric.png",
+    "illustrationSize": "GT2"
   },
   "H": {
     "pitch": 12.7,

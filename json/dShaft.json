@@ -44,7 +44,12 @@
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "shaftDSectionDiameter": "Nominal depth in mm from the negative Y cylinder side to the D flat; cutter depth adds half printerOffset.",
     "shaftDiameter": "Nominal shaft diameter in mm; rendered cylinder diameter adds printerOffset, default 0.25 mm.",
-    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "illustrationTop": "documentation/images/dShaft/top.png",
+    "illustrationFront": "documentation/images/dShaft/front.png",
+    "illustrationLeft": "documentation/images/dShaft/left.png",
+    "illustrationIsometric": "documentation/images/dShaft/isometric.png",
+    "illustrationSize": "5mm"
   },
   "6mm": {
     "shaftDSectionDiameter": 5.3,

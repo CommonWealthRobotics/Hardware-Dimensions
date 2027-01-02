@@ -25,6 +25,11 @@
     "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "w": "Overall X housing width in mm (VexBattery.groovy:25-39)."
+    "w": "Overall X housing width in mm (VexBattery.groovy:25-39).",
+    "illustrationTop": "documentation/images/VexBattery/top.png",
+    "illustrationFront": "documentation/images/VexBattery/front.png",
+    "illustrationLeft": "documentation/images/VexBattery/left.png",
+    "illustrationIsometric": "documentation/images/VexBattery/isometric.png",
+    "illustrationSize": "v5_14wh"
   }
 }

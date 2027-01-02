@@ -25,6 +25,11 @@
     "materialThickness": "Radial shell thickness in mm between the inner and outer construction spheres.",
     "outerRadius": "Stored outer radius in mm; read but unused by footBallSection.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
-    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "illustrationTop": "documentation/images/joystickCovers/top.png",
+    "illustrationFront": "documentation/images/joystickCovers/front.png",
+    "illustrationLeft": "documentation/images/joystickCovers/left.png",
+    "illustrationIsometric": "documentation/images/joystickCovers/isometric.png",
+    "illustrationSize": "nintendoSwitch"
   }
 }

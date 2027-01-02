@@ -21,6 +21,11 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "width": "Circular profile diameter in mm; radius width/2 is swept in 30 increments, ring axis is final X after roty(90) (oRing.groovy:31-38; Extrude.java:682-708)."
+    "width": "Circular profile diameter in mm; radius width/2 is swept in 30 increments, ring axis is final X after roty(90) (oRing.groovy:31-38; Extrude.java:682-708).",
+    "illustrationTop": "documentation/images/oRing/top.png",
+    "illustrationFront": "documentation/images/oRing/front.png",
+    "illustrationLeft": "documentation/images/oRing/left.png",
+    "illustrationIsometric": "documentation/images/oRing/isometric.png",
+    "illustrationSize": "2inchOD"
   }
 }

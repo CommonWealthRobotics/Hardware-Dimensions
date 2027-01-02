@@ -72,6 +72,11 @@
     "yDimention": "Case Y width in mm.",
     "yEncoder": "Rear encoder block Y width in mm when encoder is enabled.",
     "zDimention": "Case length in mm below Z=0.",
-    "zEncoder": "Rear encoder block Z depth in mm below the case rear face when enabled."
+    "zEncoder": "Rear encoder block Z depth in mm below the case rear face when enabled.",
+    "illustrationTop": "documentation/images/microMetalMotor/top.png",
+    "illustrationFront": "documentation/images/microMetalMotor/front.png",
+    "illustrationLeft": "documentation/images/microMetalMotor/left.png",
+    "illustrationIsometric": "documentation/images/microMetalMotor/isometric.png",
+    "illustrationSize": "298_to_one_3056_encoder"
   }
 }

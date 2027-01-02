@@ -47,7 +47,12 @@
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
     "squareOrRound": "Catalog edge-profile selector; round-edge activation is commented out, so both values produce the same square-edged cylinder (Wheels.groovy:18-21).",
     "tireWidth": "Catalog tire width in mm; ignored by the wheel generator, so no separate tread width is modeled (Wheels.groovy:17-51).",
-    "totalHeight": "Axial wheel thickness in mm along Z, from Z=0 (Wheels.groovy:23-27)."
+    "totalHeight": "Axial wheel thickness in mm along Z, from Z=0 (Wheels.groovy:23-27).",
+    "illustrationTop": "documentation/images/vexWheels/top.png",
+    "illustrationFront": "documentation/images/vexWheels/front.png",
+    "illustrationLeft": "documentation/images/vexWheels/left.png",
+    "illustrationIsometric": "documentation/images/vexWheels/isometric.png",
+    "illustrationSize": "4inchStandard"
   },
   "2.75inchSmooth": {
     "totalHeight": 19.59,

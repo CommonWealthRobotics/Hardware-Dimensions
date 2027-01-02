@@ -36,6 +36,11 @@
     "numberOfBolts": "Total screw count split equally between two patterns; no shaft solid is generated.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "shaftMountBoltSize": "capScrew size used for the output mounting bolt pattern; Bolt Length is fixed to 5 mm.",
-    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "illustrationTop": "documentation/images/brushlessMotorShaft/top.png",
+    "illustrationFront": "documentation/images/brushlessMotorShaft/front.png",
+    "illustrationLeft": "documentation/images/brushlessMotorShaft/left.png",
+    "illustrationIsometric": "documentation/images/brushlessMotorShaft/isometric.png",
+    "illustrationSize": "TL2955"
   }
 }

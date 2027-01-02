@@ -208,7 +208,12 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "width": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (nutGen.groovy:48-56; Cylinder.java:247-263)."
+    "width": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (nutGen.groovy:48-56; Cylinder.java:247-263).",
+    "illustrationTop": "documentation/images/nut/top.png",
+    "illustrationFront": "documentation/images/nut/front.png",
+    "illustrationLeft": "documentation/images/nut/left.png",
+    "illustrationIsometric": "documentation/images/nut/isometric.png",
+    "illustrationSize": "M2"
   },
   "Inch-1_4-20": {
     "diameter": 6.3,

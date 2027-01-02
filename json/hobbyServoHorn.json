@@ -65,7 +65,12 @@
     "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
     "numberOfHornArms": "Requested radial arm count; loop unions the accumulated horn at each angular increment.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
-    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "illustrationTop": "documentation/images/hobbyServoHorn/top.png",
+    "illustrationFront": "documentation/images/hobbyServoHorn/front.png",
+    "illustrationLeft": "documentation/images/hobbyServoHorn/left.png",
+    "illustrationIsometric": "documentation/images/hobbyServoHorn/isometric.png",
+    "illustrationSize": "tproSG90_1"
   },
   "standardMicro2": {
     "hornLength": 16.7,

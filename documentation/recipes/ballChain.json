@@ -6,7 +6,7 @@
   "notes": [
     "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
     "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
-    "ballChain.groovy:28-36 creates three spheres. The cord rotated -90 about Y runs along negative X; cord.toXMax() leaves its maxX at zero and duplicates that cord. The positive-X ball is disconnected for this size. Center spacing arrows terminate on ball centers, not surfaces."
+    "ballChain.groovy:28-36 creates three spheres. CSG roty(-90) sends the cord along positive X; cord.toXMax() shifts a copy to negative X. Both adjacent ball pairs are connected. Centre-spacing arrows terminate on ball centres, not surfaces."
   ],
   "dimensions": [
     {
@@ -48,7 +48,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "Adjacent ball center spacing in mm along X; also the length of the connector cylinder. roty(-90) puts the cord at x=-centerToCenter..0; toXMax leaves it there, duplicating the negative-side cord rather than connecting the positive ball (ballChain.groovy:29-36; CSG.java:664-665)."
+      "explanation": "Adjacent ball centre spacing in mm along X; also connector cylinder length. CSG roty(-90) places the first cord at X=0..centerToCenter; toXMax shifts a copy to X=-centerToCenter..0, connecting both adjacent pairs (ballChain.groovy:29-36)."
     },
     {
       "key": "cordDiameter",

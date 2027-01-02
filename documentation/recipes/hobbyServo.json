@@ -117,7 +117,7 @@
       "kind": "leader",
       "start": [
         3,
-        0,
+        9.05,
         -11.6
       ],
       "views": [
@@ -126,7 +126,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "Cable keepaway extends from Z=-15.8 to -7.4 mm; it may overlap the case."
+      "explanation": "Cable keepaway extends X=-3..3, Y=3.05..15.05 and Z=-15.8..-7.4 mm after CSG rotz(-90), translations and final flange shift; it partly overlaps the case."
     }
   ]
 }

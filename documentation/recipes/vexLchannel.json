@@ -6,7 +6,7 @@
   "notes": [
     "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
     "Lchannel.groovy:26 reads holeCountHeight but line 63 copies the width-controlled base for the side; height is ignored.",
-    "Lchannel.groovy:63-70 rotates the mirrored side toward negative Z, then translates X by -6.35 and Y by -7.4609 mm. The base runs Y=thickness-7.4609 through holeCountWidth*12.7-7.4609.",
+    "Lchannel.groovy:63-70 rotates the mirrored side toward positive Z (side Z=thickness through holeCountWidth*12.7), then translates X by -6.35 and Y by -7.4609 mm. The base runs Y=thickness-7.4609 through holeCountWidth*12.7-7.4609.",
     "Catalog size 3x3x25_Aluminum stores holeCountLength=35; the numeric configuration, not the name, controls geometry.",
     "Count labels remain counts; the dimension endpoints encode the converted millimeter span."
   ],

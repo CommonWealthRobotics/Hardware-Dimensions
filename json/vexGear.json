@@ -87,6 +87,11 @@
     "numTeeth": "Tooth repetition count; copies rotate by 360/count degrees about Z. Teeth are approximate clipped blocks, not involutes (Gear.groovy:29-40,47-49).",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "toothLen": "Side length in mm of each square XY tooth blank before fixed angled clipping; not a radial addendum or final outside-diameter increment (Gear.groovy:29-40)."
+    "toothLen": "Side length in mm of each square XY tooth blank before fixed angled clipping; not a radial addendum or final outside-diameter increment (Gear.groovy:29-40).",
+    "illustrationTop": "documentation/images/vexGear/top.png",
+    "illustrationFront": "documentation/images/vexGear/front.png",
+    "illustrationLeft": "documentation/images/vexGear/left.png",
+    "illustrationIsometric": "documentation/images/vexGear/isometric.png",
+    "illustrationSize": "12T"
   }
 }

@@ -177,7 +177,12 @@
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
     "tipOfShaftToBottomOfFlange": "Nominal shaft-tip to flange-bottom distance in mm; temporary shaft is not included in returned geometry.",
     "topLevelInsetY": "Y length in mm of the upper case notch at the negative Y end.",
-    "topLevelInsetZ": "Z depth in mm of the upper case notch from the assembled maximum Z before final translation."
+    "topLevelInsetZ": "Z depth in mm of the upper case notch from the assembled maximum Z before final translation.",
+    "illustrationTop": "documentation/images/hobbyServo/top.png",
+    "illustrationFront": "documentation/images/hobbyServo/front.png",
+    "illustrationLeft": "documentation/images/hobbyServo/left.png",
+    "illustrationIsometric": "documentation/images/hobbyServo/isometric.png",
+    "illustrationSize": "tproSG90"
   },
   "tproSG90": {
     "GearRatio": 660.0,

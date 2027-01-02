@@ -11,7 +11,12 @@
     "rollerHeight": "Cylinder axial length in mm along Z, centered at z=0 (omniWheelRoller.groovy:28-29).",
     "rollerthickDiameter": "Cylinder diameter in mm in XY; retained original key spelling; roller is straight, not crowned (omniWheelRoller.groovy:28-29).",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "wheelDiameter": "Nominal parent wheel diameter in mm; read but unused by this straight-cylinder roller generator (omniWheelRoller.groovy:23,28-29)."
+    "wheelDiameter": "Nominal parent wheel diameter in mm; read but unused by this straight-cylinder roller generator (omniWheelRoller.groovy:23,28-29).",
+    "illustrationTop": "documentation/images/omniWheelRoller/top.png",
+    "illustrationFront": "documentation/images/omniWheelRoller/front.png",
+    "illustrationLeft": "documentation/images/omniWheelRoller/left.png",
+    "illustrationIsometric": "documentation/images/omniWheelRoller/isometric.png",
+    "illustrationSize": "4inch13Roller"
   },
   "4inch13Roller": {
     "wheelDiameter": 101.6,

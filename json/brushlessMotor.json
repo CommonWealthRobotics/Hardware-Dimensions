@@ -44,7 +44,12 @@
     "shaftType": "Vitamin type identifying the associated output shaft or horn.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
     "statorBoltSpacing": "Diameter in mm of the stator bolt-centre circle, not adjacent-bolt spacing.",
-    "statorNumberOfBolts": "Count of equally spaced stator mounting bolts."
+    "statorNumberOfBolts": "Count of equally spaced stator mounting bolts.",
+    "illustrationTop": "documentation/images/brushlessMotor/top.png",
+    "illustrationFront": "documentation/images/brushlessMotor/front.png",
+    "illustrationLeft": "documentation/images/brushlessMotor/left.png",
+    "illustrationIsometric": "documentation/images/brushlessMotor/isometric.png",
+    "illustrationSize": "TL2955"
   },
   "sunnysky_x2204": {
     "GearRatio": 660.0,

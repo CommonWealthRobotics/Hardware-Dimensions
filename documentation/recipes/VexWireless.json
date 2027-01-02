@@ -6,7 +6,7 @@
   "notes": [
     "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
     "VexWireless.groovy:43 rotates 180 degrees about Y, centers X, brings minZ to zero and translates Y by -35.19 mm. Final X is +/-wValue/2; short-section Z starts at hTall-hShort, not at zero.",
-    "ChamferedCylinder is an external helper absent from the linked repository; confirm its axial-height convention when executing. Bounds are used only for parameters that explicitly set full housing extents."
+    "Exported representative mesh confirms ChamferedCylinder axial height and aligned housing extents: X=-12.62..12.62, Y=-35.19..49.22, Z=0..21.45 mm. Chamfers inset the top and bottom face outlines; overall bounds are not those face-edge lengths."
   ],
   "dimensions": [
     {
@@ -14,12 +14,12 @@
       "kind": "linear",
       "start": [
         "minX",
-        "midY",
+        -13.69,
         "midZ"
       ],
       "end": [
         "maxX",
-        "midY",
+        -13.69,
         "midZ"
       ],
       "views": [
@@ -28,21 +28,21 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:25-39: full X housing width."
+      "explanation": "VexWireless.groovy:25-39: full X housing width. Witnesses use the tall-section Y centre to avoid its rounded corner and the short-section lower chamfer."
     },
     {
       "key": "wValue",
       "kind": "leader",
       "start": [
         "maxX",
-        "midY",
+        -13.69,
         "midZ"
       ],
       "views": [
         "left"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:25-39: full X housing width. End-on view uses a leader rather than a collapsed dimension line."
+      "explanation": "VexWireless.groovy:25-39: full X housing width. End-on view uses a leader rather than a collapsed dimension line. Witnesses use the tall-section Y centre to avoid its rounded corner and the short-section lower chamfer."
     },
     {
       "key": "l",
@@ -50,12 +50,12 @@
       "start": [
         "midX",
         "minY",
-        "midZ"
+        15
       ],
       "end": [
         "midX",
         "maxY",
-        "midZ"
+        15
       ],
       "views": [
         "top",
@@ -63,7 +63,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull."
+      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull. Witness plane Z=15 mm crosses the straight short-section walls, above its lower chamfer."
     },
     {
       "key": "l",
@@ -71,25 +71,25 @@
       "start": [
         "midX",
         "maxY",
-        "midZ"
+        15
       ],
       "views": [
         "front"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull. End-on view uses a leader rather than a collapsed dimension line."
+      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull. End-on view uses a leader rather than a collapsed dimension line. Witness plane Z=15 mm crosses the straight short-section walls, above its lower chamfer."
     },
     {
       "key": "hTall",
       "kind": "linear",
       "start": [
         "midX",
-        "midY",
+        -13.69,
         "minZ"
       ],
       "end": [
         "midX",
-        "midY",
+        -13.69,
         "maxZ"
       ],
       "views": [
@@ -98,21 +98,21 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size."
+      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size. Witnesses are at the tall-section Y centre, away from its bottom chamfer."
     },
     {
       "key": "hTall",
       "kind": "leader",
       "start": [
         "midX",
-        "midY",
+        -13.69,
         "maxZ"
       ],
       "views": [
         "top"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size. End-on view uses a leader rather than a collapsed dimension line."
+      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size. End-on view uses a leader rather than a collapsed dimension line. Witnesses are at the tall-section Y centre, away from its bottom chamfer."
     },
     {
       "key": "lTall",
@@ -120,12 +120,12 @@
       "start": [
         0,
         -35.19,
-        0
+        10.725
       ],
       "end": [
         0,
         7.810000000000002,
-        0
+        10.725
       ],
       "views": [
         "top",
@@ -133,7 +133,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation."
+      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation. Witnesses use the full-width middle-height construction section, not the chamfered end face; the section junction can lie inside the union with the short housing."
     },
     {
       "key": "lTall",
@@ -141,13 +141,13 @@
       "start": [
         0,
         7.810000000000002,
-        0
+        10.725
       ],
       "views": [
         "front"
       ],
       "unit": "mm",
-      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation. End-on view uses a leader rather than a collapsed dimension line."
+      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation. End-on view uses a leader rather than a collapsed dimension line. Witnesses use the full-width middle-height construction section, not the chamfered end face; the section junction can lie inside the union with the short housing."
     }
   ]
 }

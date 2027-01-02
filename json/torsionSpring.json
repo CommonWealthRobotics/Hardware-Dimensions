@@ -65,6 +65,11 @@
     "od": "Nominal outside diameter in mm; envelope diameter actually equals 2*od-id-wireDiameter+0.5; also locates legs in Y (torsionSpring.groovy:20,30-48).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "wireDiameter": "Nominal wire diameter in mm; core height is wireDiameter*(numOfCoils+1); rectangular leg thickness is wireDiameter+0.5; also changes outer diameter (torsionSpring.groovy:29-38)."
+    "wireDiameter": "Nominal wire diameter in mm; core height is wireDiameter*(numOfCoils+1); rectangular leg thickness is wireDiameter+0.5; also changes outer diameter (torsionSpring.groovy:29-38).",
+    "illustrationTop": "documentation/images/torsionSpring/top.png",
+    "illustrationFront": "documentation/images/torsionSpring/front.png",
+    "illustrationLeft": "documentation/images/torsionSpring/left.png",
+    "illustrationIsometric": "documentation/images/torsionSpring/isometric.png",
+    "illustrationSize": "Torsion-9271K621"
   }
 }

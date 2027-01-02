@@ -1,0 +1,78 @@
+test_board_identity_currency_and_fetch_failure (test_assembly_prices.AssemblyPriceTests.test_board_identity_currency_and_fetch_failure) ... ok
+test_invalid_component_and_top_level_fields (test_assembly_prices.AssemblyPriceTests.test_invalid_component_and_top_level_fields) ... ok
+test_missing_wrong_and_duplicate_product (test_assembly_prices.AssemblyPriceTests.test_missing_wrong_and_duplicate_product) ... ok
+test_missing_wrong_currency_and_fetch_failure (test_assembly_prices.AssemblyPriceTests.test_missing_wrong_currency_and_fetch_failure) ... ok
+test_missing_wrong_duplicate_and_invalid_variant (test_assembly_prices.AssemblyPriceTests.test_missing_wrong_duplicate_and_invalid_variant) ... ok
+test_partial_failure_retains_old_price_even_with_research (test_assembly_prices.AssemblyPriceTests.test_partial_failure_retains_old_price_even_with_research) ... ok
+test_product_and_catalog_currency_mismatch (test_assembly_prices.AssemblyPriceTests.test_product_and_catalog_currency_mismatch) ... ok
+test_quantities_and_pack_normalization (test_assembly_prices.AssemblyPriceTests.test_quantities_and_pack_normalization) ... ok
+test_report_preserves_both_component_sources (test_assembly_prices.AssemblyPriceTests.test_report_preserves_both_component_sources) ... ok
+test_saved_evidence_complete_total (test_assembly_prices.AssemblyPriceTests.test_saved_evidence_complete_total) ... ok
+test_apply_preserves_geometry_and_meta (test_budget_estimates.BudgetTests.test_apply_preserves_geometry_and_meta) ... ok
+test_conflicting_verified_source_keeps_price (test_budget_estimates.BudgetTests.test_conflicting_verified_source_keeps_price) ... ok
+test_duplicate_estimates_rejected (test_budget_estimates.BudgetTests.test_duplicate_estimates_rejected) ... ok
+test_estimate_never_replaces_failed_live_mapping (test_budget_estimates.BudgetTests.test_estimate_never_replaces_failed_live_mapping) ... ok
+test_estimate_never_replaces_verified_history (test_budget_estimates.BudgetTests.test_estimate_never_replaces_verified_history) ... ok
+test_estimates_require_opt_in_and_dry_run_does_not_write (test_budget_estimates.BudgetTests.test_estimates_require_opt_in_and_dry_run_does_not_write) ... ok
+test_explicit_budget_schema (test_budget_estimates.BudgetTests.test_explicit_budget_schema) ... ok
+test_invalid_budget_cannot_write (test_budget_estimates.BudgetTests.test_invalid_budget_cannot_write) ... ok
+test_invalid_estimates_rejected (test_budget_estimates.BudgetTests.test_invalid_estimates_rejected) ... ok
+test_manual_change_is_not_mislabeled_as_curated_estimate (test_budget_estimates.BudgetTests.test_manual_change_is_not_mislabeled_as_curated_estimate) ... ok
+test_missing_source_and_price_filled (test_budget_estimates.BudgetTests.test_missing_source_and_price_filled) ... ok
+test_rerun_retains_estimate_label_without_opt_in (test_budget_estimates.BudgetTests.test_rerun_retains_estimate_label_without_opt_in) ... ok
+test_unknown_budget_option_is_reported (test_budget_estimates.BudgetTests.test_unknown_budget_option_is_reported) ... ok
+test_all_catalog_options_have_supplier_and_positive_price (test_catalog_coverage.CatalogCoverageTests.test_all_catalog_options_have_supplier_and_positive_price) ... ok
+test_estimates_exactly_cover_options_without_verified_prices (test_catalog_coverage.CatalogCoverageTests.test_estimates_exactly_cover_options_without_verified_prices) ... ok
+test_live_mappings_do_not_overlap_budget_estimates (test_catalog_coverage.CatalogCoverageTests.test_live_mappings_do_not_overlap_budget_estimates) ... ok
+test_cli_exports_both_formats (test_price_reports.ReportTests.test_cli_exports_both_formats) ... ok
+test_csv_keeps_estimate_units_and_quoted_notes (test_price_reports.ReportTests.test_csv_keeps_estimate_units_and_quoted_notes) ... ok
+test_new_report_cannot_use_reserved_input_names (test_price_reports.ReportTests.test_new_report_cannot_use_reserved_input_names) ... ok
+test_report_paths_cannot_overwrite_budget_inputs_or_each_other (test_price_reports.ReportTests.test_report_paths_cannot_overwrite_budget_inputs_or_each_other) ... ok
+test_catalog_horns_use_user_requested_included_cost (test_servo_prices.ServoPricingTests.test_catalog_horns_use_user_requested_included_cost) ... ok
+test_included_cost_overrides_replacement_quotes_without_network (test_servo_prices.ServoPricingTests.test_included_cost_overrides_replacement_quotes_without_network) ... ok
+test_included_cost_requires_parent_description (test_servo_prices.ServoPricingTests.test_included_cost_requires_parent_description) ... ok
+test_mg92b_uses_live_supplier_instead_of_legacy_estimate (test_servo_prices.ServoPricingTests.test_mg92b_uses_live_supplier_instead_of_legacy_estimate) ... ok
+test_conflicting_research_retains_original (test_update_prices.AuditTests.test_conflicting_research_retains_original) ... ok
+test_dry_run_and_apply_preserve_other_fields (test_update_prices.AuditTests.test_dry_run_and_apply_preserve_other_fields) ... ok
+test_empty_repository_is_error (test_update_prices.AuditTests.test_empty_repository_is_error) ... ok
+test_historical_price_requires_explicit_opt_in (test_update_prices.AuditTests.test_historical_price_requires_explicit_opt_in) ... ok
+test_live_price_conflicts_with_historical_price (test_update_prices.AuditTests.test_live_price_conflicts_with_historical_price) ... ok
+test_missing_sources_still_reported (test_update_prices.AuditTests.test_missing_sources_still_reported) ... ok
+test_network_error_keeps_old_price (test_update_prices.AuditTests.test_network_error_keeps_old_price) ... ok
+test_reject_unknown_options (test_update_prices.AuditTests.test_reject_unknown_options) ... ok
+test_report_cannot_overwrite_inputs (test_update_prices.AuditTests.test_report_cannot_overwrite_inputs) ... usage: python -m unittest [-h] [--apply] [--use-research]
+                          [--include-estimates] [--root ROOT]
+                          [--report REPORT] [--csv-report CSV_REPORT]
+python -m unittest: error: report path uses a reserved hardware or evidence input filename
+ok
+test_unverified_research_does_not_apply (test_update_prices.AuditTests.test_unverified_research_does_not_apply) ... ok
+test_duplicate_json_keys (test_update_prices.PriceParsingTests.test_duplicate_json_keys) ... ok
+test_exact_product_not_recommendation (test_update_prices.PriceParsingTests.test_exact_product_not_recommendation) ... ok
+test_fetch_failure_cached (test_update_prices.PriceParsingTests.test_fetch_failure_cached) ... ok
+test_pololu_requires_matching_sku_and_url (test_update_prices.PriceParsingTests.test_pololu_requires_matching_sku_and_url) ... ok
+test_price_validation (test_update_prices.PriceParsingTests.test_price_validation) ... ok
+test_reject_ambiguous_products_and_offers (test_update_prices.PriceParsingTests.test_reject_ambiguous_products_and_offers) ... ok
+test_reject_malformed_urls (test_update_prices.PriceParsingTests.test_reject_malformed_urls) ... ok
+test_reject_wrong_currency_ranges_and_tiers (test_update_prices.PriceParsingTests.test_reject_wrong_currency_ranges_and_tiers) ... ok
+test_shopify_currency_and_ambiguous_variant (test_update_prices.PriceParsingTests.test_shopify_currency_and_ambiguous_variant) ... ok
+test_shopify_exact_variant_and_pack_conversion (test_update_prices.PriceParsingTests.test_shopify_exact_variant_and_pack_conversion) ... ok
+test_shopify_wrong_product_variant_and_quantity (test_update_prices.PriceParsingTests.test_shopify_wrong_product_variant_and_quantity) ... ok
+test_anchor_tokens_and_finiteness (test_vitamin_views.ProjectionTests.test_anchor_tokens_and_finiteness) ... ok
+test_axes_and_aliases (test_vitamin_views.ProjectionTests.test_axes_and_aliases) ... ok
+test_count_label_separates_span_and_prefix (test_vitamin_views.ProjectionTests.test_count_label_separates_span_and_prefix) ... ok
+test_derived_extents_not_catalog_keys (test_vitamin_views.ProjectionTests.test_derived_extents_not_catalog_keys) ... ok
+test_end_on_linear_becomes_leader (test_vitamin_views.ProjectionTests.test_end_on_linear_becomes_leader) ... ok
+test_every_view_has_truthful_callouts (test_vitamin_views.ProjectionTests.test_every_view_has_truthful_callouts) ... ok
+test_z_buffer_independent_of_triangle_order (test_vitamin_views.RasterTests.test_z_buffer_independent_of_triangle_order) ... ok
+test_zero_area_triangle_is_skipped (test_vitamin_views.RasterTests.test_zero_area_triangle_is_skipped) ... ok
+test_bad_geometry_and_anchors (test_vitamin_views.ValidationTests.test_bad_geometry_and_anchors) ... ok
+test_missing_invalid_keys (test_vitamin_views.ValidationTests.test_missing_invalid_keys) ... ok
+test_missing_mesh (test_vitamin_views.ValidationTests.test_missing_mesh) ... ok
+test_string_leader_parameter (test_vitamin_views.ValidationTests.test_string_leader_parameter) ... ok
+test_type_size_mismatch (test_vitamin_views.ValidationTests.test_type_size_mismatch) ... ok
+test_valid (test_vitamin_views.ValidationTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 69 tests in 1.628s
+
+OK

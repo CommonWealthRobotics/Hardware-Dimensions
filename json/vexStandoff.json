@@ -83,6 +83,11 @@
     "length": "Axial standoff length in mm along Z from Z=0 (standoff.groovy:16-21).",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "width": "Catalog width in mm; ignored. Generator hardcodes a 7.15 mm vertex-circle diameter for the six-sided outside cylinder, not the listed width (standoff.groovy:17,20)."
+    "width": "Catalog width in mm; ignored. Generator hardcodes a 7.15 mm vertex-circle diameter for the six-sided outside cylinder, not the listed width (standoff.groovy:17,20).",
+    "illustrationTop": "documentation/images/vexStandoff/top.png",
+    "illustrationFront": "documentation/images/vexStandoff/front.png",
+    "illustrationLeft": "documentation/images/vexStandoff/left.png",
+    "illustrationIsometric": "documentation/images/vexStandoff/isometric.png",
+    "illustrationSize": "0.5 inch"
   }
 }

@@ -64,6 +64,11 @@
     "shoulderHeight": "Axial height in mm of each shoulder.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
     "topHoleCircleDiameter": "Top screw-centre circle diameter in mm; three positions around Y=-20 mm are generated.",
-    "topHoleCornerInset": "Stored top corner inset in mm; participates only in an unused topHoleCenter calculation."
+    "topHoleCornerInset": "Stored top corner inset in mm; participates only in an unused topHoleCenter calculation.",
+    "illustrationTop": "documentation/images/LewanSoulMotor/top.png",
+    "illustrationFront": "documentation/images/LewanSoulMotor/front.png",
+    "illustrationLeft": "documentation/images/LewanSoulMotor/left.png",
+    "illustrationIsometric": "documentation/images/LewanSoulMotor/isometric.png",
+    "illustrationSize": "lx_224"
   }
 }

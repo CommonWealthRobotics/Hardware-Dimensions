@@ -602,6 +602,11 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "outerDiameter": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (capScrew.groovy:38-50).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
-    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "illustrationTop": "documentation/images/capScrew/top.png",
+    "illustrationFront": "documentation/images/capScrew/front.png",
+    "illustrationLeft": "documentation/images/capScrew/left.png",
+    "illustrationIsometric": "documentation/images/capScrew/isometric.png",
+    "illustrationSize": "M3x16"
   }
 }

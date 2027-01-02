@@ -12,7 +12,12 @@
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "prongLength": "Each rectangular prong height in mm from z=0, not from the flange top; four prongs at 90 degree intervals (teeNutWithProngs.groovy:33-41).",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "totalHeight": "Barrel cylinder height in mm along +Z from 0; total model height only if prongs and flange are no taller (teeNutWithProngs.groovy:30-43)."
+    "totalHeight": "Barrel cylinder height in mm along +Z from 0; total model height only if prongs and flange are no taller (teeNutWithProngs.groovy:30-43).",
+    "illustrationTop": "documentation/images/teeNutWithProngs/top.png",
+    "illustrationFront": "documentation/images/teeNutWithProngs/front.png",
+    "illustrationLeft": "documentation/images/teeNutWithProngs/left.png",
+    "illustrationIsometric": "documentation/images/teeNutWithProngs/isometric.png",
+    "illustrationSize": "M8"
   },
   "M8": {
     "totalHeight": 12.75,

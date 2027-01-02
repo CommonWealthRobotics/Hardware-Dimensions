@@ -1,0 +1,1106 @@
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/home/hephaestus/git/CaDoodle-Application/build/libs/CaDoodle-Application.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.cadoodlecad.manifold.ManifoldBindings in an unnamed module (file:/home/hephaestus/git/CaDoodle-Application/build/libs/CaDoodle-Application.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+EXPORT START BatteryBox/AA_4Pack
+BatteryBox value height 17.5
+BatteryBox value length 51.0
+BatteryBox value massCentroidX 0.0
+BatteryBox value massCentroidY 0.0
+BatteryBox value massCentroidZ 0.0
+BatteryBox value massKg 0.001
+BatteryBox value price 5.0
+BatteryBox value source https://www.pololu.com/search?query=4%20AA%20battery%20holder
+BatteryBox value width 100.0
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.glass.utils.NativeLibLoader in module javafx.graphics (jrt:/javafx.graphics)
+WARNING: Use --enable-native-access=javafx.graphics to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+EXPORT OK {"type":"BatteryBox","size":"AA_4Pack","status":"generated","polygons":20,"bounds":{"minX":-50.0,"maxX":50.0,"minY":-27.5,"maxY":25.5,"minZ":-9.25,"maxZ":9.25},"elapsedMs":1721}
+EXPORT START ElecFreakPin/RoundRound
+EXPORT OK {"type":"ElecFreakPin","size":"RoundRound","status":"generated","polygons":316,"bounds":{"minX":-3.2,"maxX":3.2,"minY":-3.2,"maxY":3.2,"minZ":0.0,"maxZ":15.2},"elapsedMs":148}
+EXPORT START ElecFreakShaft/40mm
+EXPORT OK {"type":"ElecFreakShaft","size":"40mm","status":"generated","polygons":156,"bounds":{"minX":-2.425,"maxX":2.425,"minY":-2.425,"maxY":2.425,"minZ":0.0,"maxZ":40.0},"elapsedMs":40}
+EXPORT START LewanSoulHorn/round
+Union All Load  cur:0 of 5
+Union All Load  cur:1 of 5
+Union All Load  cur:2 of 5
+Union All Load  cur:3 of 5
+Run Union All  cur:4 of 5
+Finishing Union All  cur:5 of 5
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+EXPORT OK {"type":"LewanSoulHorn","size":"round","status":"generated","polygons":636,"bounds":{"minX":-10.5,"maxX":10.5,"minY":-10.5,"maxY":10.5,"minZ":0.0,"maxZ":18.130000000000003},"elapsedMs":89}
+EXPORT START LewanSoulMotor/lx_224
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+Union All Load  cur:0 of 5
+Union All Load  cur:1 of 5
+Union All Load  cur:2 of 5
+Union All Load  cur:3 of 5
+Run Union All  cur:4 of 5
+Finishing Union All  cur:5 of 5
+Union All Load  cur:0 of 11
+Union All Load  cur:1 of 11
+Union All Load  cur:2 of 11
+Union All Load  cur:3 of 11
+Union All Load  cur:4 of 11
+Union All Load  cur:5 of 11
+Union All Load  cur:6 of 11
+Union All Load  cur:7 of 11
+Union All Load  cur:8 of 11
+Union All Load  cur:9 of 11
+Run Union All  cur:10 of 11
+Finishing Union All  cur:11 of 11
+EXPORT OK {"type":"LewanSoulMotor","size":"lx_224","status":"generated","polygons":1212,"bounds":{"minX":-19.32,"maxX":19.32,"minY":-30.18,"maxY":19.32,"minZ":-50.0,"maxZ":5.5},"elapsedMs":221}
+EXPORT START PhillipsRoundedHeadThreadFormingScrews/M3x6
+EXPORT OK {"type":"PhillipsRoundedHeadThreadFormingScrews","size":"M3x6","status":"generated","polygons":76,"bounds":{"minX":-2.65,"maxX":2.65,"minY":-2.520299768182157,"maxY":2.520299768182157,"minZ":-6.0,"maxZ":2.0},"elapsedMs":59}
+EXPORT START VexBattery/v5_14wh
+EXPORT OK {"type":"VexBattery","size":"v5_14wh","status":"generated","polygons":220,"bounds":{"minX":0.0,"maxX":46.45,"minY":0.0,"maxY":160.45,"minZ":0.0,"maxZ":30.33},"elapsedMs":84}
+EXPORT START VexBrain/v5
+EXPORT OK {"type":"VexBrain","size":"v5","status":"generated","polygons":156,"bounds":{"minX":0.0,"maxX":139.7,"minY":0.0,"maxY":101.6,"minZ":0.0,"maxZ":33.02},"elapsedMs":54}
+EXPORT START VexWireless/v5_Vexnet
+EXPORT OK {"type":"VexWireless","size":"v5_Vexnet","status":"generated","polygons":220,"bounds":{"minX":-12.620000000000003,"maxX":12.620000000000003,"minY":-35.19,"maxY":49.22,"minZ":0.0,"maxZ":21.450000000000003},"elapsedMs":72}
+EXPORT START ballBearing/696zz
+EXPORT OK {"type":"ballBearing","size":"696zz","status":"generated","polygons":256,"bounds":{"minX":-7.5,"maxX":7.5,"minY":-7.458914215262051,"maxY":7.45891421526205,"minZ":0.0,"maxZ":5.0},"elapsedMs":56}
+EXPORT START ballChain/4point5mm
+ballChain value ballDiameter 4.5
+ballChain value centerToCenter 6.5
+ballChain value cordDiameter 1.5
+ballChain value massCentroidX 0.0
+ballChain value massCentroidY 0.0
+ballChain value massCentroidZ 0.0
+ballChain value massKg 0.001
+ballChain value price 8.0
+ballChain value source https://www.mcmaster.com/ball-chain/
+EXPORT OK {"type":"ballChain","size":"4point5mm","status":"generated","polygons":800,"bounds":{"minX":-8.75,"maxX":8.75,"minY":-2.25,"maxY":2.25,"minZ":-2.25,"maxZ":2.25},"elapsedMs":49}
+EXPORT START brushlessBoltOnShaft/sunnysky_x2204
+Measurment boltLengthValue =  5.25
+Measurment colarHeightValue =  7.5
+Measurment collarDiameterValue =  8.5
+Measurment boltSizeValue =  M2.5
+Measurment motorTopToCenterOfBoltValue =  4.25
+Measurment numberOfBoltsValue =  2.0
+EXPORT OK {"type":"brushlessBoltOnShaft","size":"sunnysky_x2204","status":"generated","polygons":292,"bounds":{"minX":-4.25,"maxX":4.25,"minY":-21.75,"maxY":21.75,"minZ":0.0,"maxZ":50.0},"elapsedMs":76}
+EXPORT START brushlessMotor/TL2955
+EXPORT OK {"type":"brushlessMotor","size":"TL2955","status":"generated","polygons":380,"bounds":{"minX":-22.25,"maxX":22.25,"minY":-22.25,"maxY":22.25,"minZ":-19.0,"maxZ":13.0},"elapsedMs":88}
+EXPORT START brushlessMotorShaft/TL2955
+EXPORT OK {"type":"brushlessMotorShaft","size":"TL2955","status":"generated","polygons":304,"bounds":{"minX":-7.75,"maxX":7.75,"minY":-8.75,"maxY":8.75,"minZ":0.0,"maxZ":19.0},"elapsedMs":68}
+EXPORT START capScrew/M3x16
+EXPORT OK {"type":"capScrew","size":"M3x16","status":"generated","polygons":76,"bounds":{"minX":-3.0,"maxX":3.0,"minY":-2.853169548885461,"maxY":2.853169548885461,"minZ":-16.0,"maxZ":1.7},"elapsedMs":28}
+EXPORT START chamferedScrew/M3x16
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/home/hephaestus/git/CaDoodle-Application/build/libs/CaDoodle-Application.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+EXPORT OK {"type":"chamferedScrew","size":"M3x16","status":"generated","polygons":380,"bounds":{"minX":-3.0,"maxX":3.0,"minY":-3.0,"maxY":3.0,"minZ":-14.3,"maxZ":1.7},"elapsedMs":97}
+EXPORT START compressionSpring/GhostSpring
+EXPORT OK {"type":"compressionSpring","size":"GhostSpring","status":"generated","polygons":256,"bounds":{"minX":-7.87,"maxX":7.87,"minY":-7.826887316548312,"maxY":7.826887316548311,"minZ":0.0,"maxZ":47.0},"elapsedMs":49}
+EXPORT START conePointSetScrew/M3x8
+EXPORT OK {"type":"conePointSetScrew","size":"M3x8","status":"generated","polygons":36,"bounds":{"minX":-1.5,"maxX":1.5,"minY":-1.4265847744427305,"maxY":1.4265847744427305,"minZ":-8.0,"maxZ":0.0},"elapsedMs":20}
+EXPORT START dShaft/5mm
+EXPORT OK {"type":"dShaft","size":"5mm","status":"generated","polygons":92,"bounds":{"minX":-2.625,"maxX":2.625,"minY":-2.610619975341718,"maxY":1.854380024658282,"minZ":0.0,"maxZ":24.1},"elapsedMs":32}
+EXPORT START domeHeadScrew/Imp8
+Measurment headHeightValue =  2.2098
+Measurment headDiameterValue =  7.9248
+Measurment priceValue =  0.469
+Measurment massCentroidYValue =  0.0
+Measurment massCentroidXValue =  0.0
+Measurment sourceValue =  https://www.mcmaster.com/90910a780
+Measurment massCentroidZValue =  0.0
+Measurment massKgValue =  0.001
+Measurment boltDiameterValue =  4.1656
+EXPORT OK {"type":"domeHeadScrew","size":"Imp8","status":"generated","polygons":8254,"bounds":{"minX":-3.9624,"maxX":3.9624,"minY":-3.9624,"maxY":3.9624,"minZ":-10.0,"maxZ":2.2098000000000004},"elapsedMs":182}
+EXPORT START encoder/AMT102_V
+Measurment bodyZValue =  9.0
+Measurment diameterOfWingsBoltHoleValue =  46.025
+Measurment centerToX_EdgeValue =  15.34
+Measurment wingsZValue =  5.0
+Measurment wingsYValue =  52.5
+Measurment boltSizeValue =  M2.5
+Measurment wingsXValue =  9.0
+Measurment bodyXValue =  43.38
+Measurment shaftDiameterValue =  8.0
+Measurment bodyYValue =  28.6
+EXPORT OK {"type":"encoder","size":"AMT102_V","status":"generated","polygons":304,"bounds":{"minX":-28.040000000000003,"maxX":15.34,"minY":-26.25,"maxY":26.25,"minZ":-11.0,"maxZ":9.0},"elapsedMs":62}
+EXPORT START heatedThreadedInsert/8#32
+EXPORT OK {"type":"heatedThreadedInsert","size":"8#32","status":"generated","polygons":60,"bounds":{"minX":-3.16,"maxX":3.16,"minY":-3.16,"maxY":3.16,"minZ":0.0,"maxZ":6.35},"elapsedMs":17}
+EXPORT START hobbyServo/tproSG90
+Union All Load  cur:0 of 3
+Union All Load  cur:1 of 3
+Run Union All  cur:2 of 3
+Finishing Union All  cur:3 of 3
+EXPORT OK {"type":"hobbyServo","size":"tproSG90","status":"generated","polygons":92,"bounds":{"minX":-6.05,"maxX":6.05,"minY":-21.4,"maxY":15.05,"minZ":-17.799999999999997,"maxZ":8.9},"elapsedMs":171}
+EXPORT START hobbyServoHorn/tproSG90_1
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+EXPORT OK {"type":"hobbyServoHorn","size":"tproSG90_1","status":"generated","polygons":376,"bounds":{"minX":-3.7,"maxX":3.7,"minY":-3.7,"maxY":18.45,"minZ":0.0,"maxZ":6.200000000000029},"elapsedMs":72}
+EXPORT START joystickCovers/nintendoSwitch
+joystickCovers value ballRadius 10.0
+joystickCovers value height 6.75
+joystickCovers value innerRadius 16.5
+joystickCovers value massCentroidX 0.0
+joystickCovers value massCentroidY 0.0
+joystickCovers value massCentroidZ 0.0
+joystickCovers value massKg 0.005
+joystickCovers value materialThickness 2.0
+joystickCovers value outerRadius 21.0
+joystickCovers value price 0.15
+joystickCovers value source https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980750949], [-0.7564790206 , -7.9421876195 , 1.994300447]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980750949], [-0.7564790206 , -7.9421876195 , 1.994300447]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980751049], [-0.7564790206 , -7.9421876195 , 1.994300547]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980751049], [-0.7564790206 , -7.9421876195 , 1.994300547]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943004402], [0 , -7.9399942958 , 2.0729105474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943004402], [0 , -7.9399942958 , 2.0729105474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943005402], [0 , -7.9399942958 , 2.0729106474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943005402], [0 , -7.9399942958 , 2.0729106474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807509517], [-0.7564790192 , 7.9421876232 , 1.9943004402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807509517], [-0.7564790192 , 7.9421876232 , 1.9943004402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807510517], [-0.7564790192 , 7.9421876232 , 1.9943005402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807510517], [-0.7564790192 , 7.9421876232 , 1.9943005402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943004402], [0.00000005 , 7.9399942994 , 2.0729105457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943004402], [0.00000005 , 7.9399942994 , 2.0729105457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943005402], [0.00000005 , 7.9399942994 , 2.0729106457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943005402], [0.00000005 , 7.9399942994 , 2.0729106457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:62)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980750949], [-0.7564790206 , -7.9421876195 , 1.994300447]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980750949], [-0.7564790206 , -7.9421876195 , 1.994300447]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980751049], [-0.7564790206 , -7.9421876195 , 1.994300547]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342155876 , -7.93703166 , 1.980751049], [-0.7564790206 , -7.9421876195 , 1.994300547]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943004402], [0 , -7.9399942958 , 2.0729105474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943004402], [0 , -7.9399942958 , 2.0729105474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943005402], [0 , -7.9399942958 , 2.0729106474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , -7.9421876232 , 1.9943005402], [0 , -7.9399942958 , 2.0729106474]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807509517], [-0.7564790192 , 7.9421876232 , 1.9943004402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807509517], [-0.7564790192 , 7.9421876232 , 1.9943004402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807510517], [-0.7564790192 , 7.9421876232 , 1.9943005402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.8342156124 , 7.9370316547 , 1.9807510517], [-0.7564790192 , 7.9421876232 , 1.9943005402]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943004402], [0.00000005 , 7.9399942994 , 2.0729105457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943004402], [0.00000005 , 7.9399942994 , 2.0729105457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943005402], [0.00000005 , 7.9399942994 , 2.0729106457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+eu.mihosoft.vrl.v3d.ColinearPointsException: Can not find normal without at least 3 points [[-0.7564790192 , 7.9421876232 , 1.9943005402], [0.00000005 , 7.9399942994 , 2.0729106457]]
+	at eu.mihosoft.vrl.v3d.Plane.computeNormal(Plane.java:182)
+	at eu.mihosoft.vrl.v3d.Plane.<init>(Plane.java:108)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:172)
+	at eu.mihosoft.vrl.v3d.Plane.createFromPoints(Plane.java:155)
+	at eu.mihosoft.vrl.v3d.Polygon.setVertices(Polygon.java:895)
+	at eu.mihosoft.vrl.v3d.Polygon.<init>(Polygon.java:125)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygonByIndex(CSG.java:335)
+	at eu.mihosoft.vrl.v3d.CSG.generatePolygonsFromMesh(CSG.java:280)
+	at eu.mihosoft.vrl.v3d.CSG.getPolygons(CSG.java:422)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:89)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+EXPORT OK {"type":"joystickCovers","size":"nintendoSwitch","status":"generated","polygons":1270,"bounds":{"minX":-10.696851053367093,"maxX":10.69685105336709,"minY":-10.696851053367093,"maxY":10.69685105336709,"minZ":0.0,"maxZ":9.06622339046304},"elapsedMs":184}
+EXPORT START linearBallBearing/LME20UU
+EXPORT OK {"type":"linearBallBearing","size":"LME20UU","status":"generated","polygons":256,"bounds":{"minX":-16.0,"maxX":16.0,"minY":-15.912350325892374,"maxY":15.912350325892373,"minZ":0.0,"maxZ":45.0},"elapsedMs":40}
+EXPORT START lockNut/M14
+EXPORT OK {"type":"lockNut","size":"M14","status":"generated","polygons":240,"bounds":{"minX":-12.124355652982143,"maxX":12.124355652982143,"minY":-10.500000000000002,"maxY":10.5,"minZ":0.0,"maxZ":14.0},"elapsedMs":78}
+EXPORT START microMetalMotor/298_to_one_3056_encoder
+Measurment MaxTorqueNewtonmetersValue =  0.32361945
+Measurment zDimentionValue =  26.0
+Measurment massCentroidYValue =  0.0
+Measurment yDimentionValue =  12.0
+Measurment massCentroidXValue =  0.0
+Measurment boltSizeValue =  M1.6
+Measurment sourceValue =  https://www.pololu.com/product/3056
+Measurment massCentroidZValue =  -13.0
+Measurment encoderValue =  1.0
+Measurment xEncoderValue =  30.0
+Measurment priceValue =  40.0
+Measurment xDimentionValue =  10.0
+Measurment boltDistanceFromShaftValue =  4.5
+Measurment shaftSizeValue =  3mm
+Measurment shaftTypeValue =  dShaft
+Measurment MaxFreeSpeedRadPerSecValue =  110.0
+Measurment yEncoderValue =  12.0
+Measurment zEncoderValue =  10.0
+Measurment massKgValue =  0.011
+EXPORT OK {"type":"microMetalMotor","size":"298_to_one_3056_encoder","status":"generated","polygons":188,"bounds":{"minX":-15.0,"maxX":15.0,"minY":-6.0,"maxY":6.0,"minZ":-36.0,"maxZ":17.6},"elapsedMs":86}
+EXPORT START microbit/joystickBitV2Kit
+Union All Load  cur:0 of 5
+Union All Load  cur:1 of 5
+Union All Load  cur:2 of 5
+Union All Load  cur:3 of 5
+Run Union All  cur:4 of 5
+Finishing Union All  cur:5 of 5
+Union All Load  cur:0 of 5
+Union All Load  cur:1 of 5
+Union All Load  cur:2 of 5
+Union All Load  cur:3 of 5
+Run Union All  cur:4 of 5
+Finishing Union All  cur:5 of 5
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+Union All Load  cur:0 of 6
+Union All Load  cur:1 of 6
+Union All Load  cur:2 of 6
+Union All Load  cur:3 of 6
+Union All Load  cur:4 of 6
+Run Union All  cur:5 of 6
+Finishing Union All  cur:6 of 6
+Union All Load  cur:0 of 106
+Union All Load  cur:1 of 106
+Union All Load  cur:2 of 106
+Union All Load  cur:3 of 106
+Union All Load  cur:4 of 106
+Union All Load  cur:5 of 106
+Union All Load  cur:6 of 106
+Union All Load  cur:7 of 106
+Union All Load  cur:8 of 106
+Union All Load  cur:9 of 106
+Union All Load  cur:10 of 106
+Union All Load  cur:11 of 106
+Union All Load  cur:12 of 106
+Union All Load  cur:13 of 106
+Union All Load  cur:14 of 106
+Union All Load  cur:15 of 106
+Union All Load  cur:16 of 106
+Union All Load  cur:17 of 106
+Union All Load  cur:18 of 106
+Union All Load  cur:19 of 106
+Union All Load  cur:20 of 106
+Union All Load  cur:21 of 106
+Union All Load  cur:22 of 106
+Union All Load  cur:23 of 106
+Union All Load  cur:24 of 106
+Union All Load  cur:25 of 106
+Union All Load  cur:26 of 106
+Union All Load  cur:27 of 106
+Union All Load  cur:28 of 106
+Union All Load  cur:29 of 106
+Union All Load  cur:30 of 106
+Union All Load  cur:31 of 106
+Union All Load  cur:32 of 106
+Union All Load  cur:33 of 106
+Union All Load  cur:34 of 106
+Union All Load  cur:35 of 106
+Union All Load  cur:36 of 106
+Union All Load  cur:37 of 106
+Union All Load  cur:38 of 106
+Union All Load  cur:39 of 106
+Union All Load  cur:40 of 106
+Union All Load  cur:41 of 106
+Union All Load  cur:42 of 106
+Union All Load  cur:43 of 106
+Union All Load  cur:44 of 106
+Union All Load  cur:45 of 106
+Union All Load  cur:46 of 106
+Union All Load  cur:47 of 106
+Union All Load  cur:48 of 106
+Union All Load  cur:49 of 106
+Union All Load  cur:50 of 106
+Union All Load  cur:51 of 106
+Union All Load  cur:52 of 106
+Union All Load  cur:53 of 106
+Union All Load  cur:54 of 106
+Union All Load  cur:55 of 106
+Union All Load  cur:56 of 106
+Union All Load  cur:57 of 106
+Union All Load  cur:58 of 106
+Union All Load  cur:59 of 106
+Union All Load  cur:60 of 106
+Union All Load  cur:61 of 106
+Union All Load  cur:62 of 106
+Union All Load  cur:63 of 106
+Union All Load  cur:64 of 106
+Union All Load  cur:65 of 106
+Union All Load  cur:66 of 106
+Union All Load  cur:67 of 106
+Union All Load  cur:68 of 106
+Union All Load  cur:69 of 106
+Union All Load  cur:70 of 106
+Union All Load  cur:71 of 106
+Union All Load  cur:72 of 106
+Union All Load  cur:73 of 106
+Union All Load  cur:74 of 106
+Union All Load  cur:75 of 106
+Union All Load  cur:76 of 106
+Union All Load  cur:77 of 106
+Union All Load  cur:78 of 106
+Union All Load  cur:79 of 106
+Union All Load  cur:80 of 106
+Union All Load  cur:81 of 106
+Union All Load  cur:82 of 106
+Union All Load  cur:83 of 106
+Union All Load  cur:84 of 106
+Union All Load  cur:85 of 106
+Union All Load  cur:86 of 106
+Union All Load  cur:87 of 106
+Union All Load  cur:88 of 106
+Union All Load  cur:89 of 106
+Union All Load  cur:90 of 106
+Union All Load  cur:91 of 106
+Union All Load  cur:92 of 106
+Union All Load  cur:93 of 106
+Union All Load  cur:94 of 106
+Union All Load  cur:95 of 106
+Union All Load  cur:96 of 106
+Union All Load  cur:97 of 106
+Union All Load  cur:98 of 106
+Union All Load  cur:99 of 106
+Union All Load  cur:100 of 106
+Union All Load  cur:101 of 106
+Union All Load  cur:102 of 106
+Union All Load  cur:103 of 106
+Union All Load  cur:104 of 106
+Run Union All  cur:105 of 106
+Finishing Union All  cur:106 of 106
+EXPORT OK {"type":"microbit","size":"joystickBitV2Kit","status":"generated","polygons":8996,"bounds":{"minX":-69.05,"maxX":69.05,"minY":-46.72,"maxY":24.78,"minZ":-13.5,"maxZ":13.7},"elapsedMs":1051}
+EXPORT START nut/M2
+EXPORT OK {"type":"nut","size":"M2","status":"generated","polygons":160,"bounds":{"minX":-2.3094010767585034,"maxX":2.3094010767585034,"minY":-2.0000000000000004,"maxY":2.0,"minZ":0.0,"maxZ":1.6},"elapsedMs":28}
+EXPORT START oRing/2inchOD
+Union All Load  cur:0 of 32
+Union All Load  cur:1 of 32
+Union All Load  cur:2 of 32
+Union All Load  cur:3 of 32
+Union All Load  cur:4 of 32
+Union All Load  cur:5 of 32
+Union All Load  cur:6 of 32
+Union All Load  cur:7 of 32
+Union All Load  cur:8 of 32
+Union All Load  cur:9 of 32
+Union All Load  cur:10 of 32
+Union All Load  cur:11 of 32
+Union All Load  cur:12 of 32
+Union All Load  cur:13 of 32
+Union All Load  cur:14 of 32
+Union All Load  cur:15 of 32
+Union All Load  cur:16 of 32
+Union All Load  cur:17 of 32
+Union All Load  cur:18 of 32
+Union All Load  cur:19 of 32
+Union All Load  cur:20 of 32
+Union All Load  cur:21 of 32
+Union All Load  cur:22 of 32
+Union All Load  cur:23 of 32
+Union All Load  cur:24 of 32
+Union All Load  cur:25 of 32
+Union All Load  cur:26 of 32
+Union All Load  cur:27 of 32
+Union All Load  cur:28 of 32
+Union All Load  cur:29 of 32
+Union All Load  cur:30 of 32
+Run Union All  cur:31 of 32
+Finishing Union All  cur:32 of 32
+EXPORT OK {"type":"oRing","size":"2inchOD","status":"generated","polygons":2636,"bounds":{"minX":-2.3812500000000014,"maxX":2.3812500000000014,"minY":-25.4,"maxY":25.4,"minZ":-25.365384605621795,"maxZ":25.36538460562179},"elapsedMs":90}
+EXPORT START omniWheelRoller/4inch13Roller
+EXPORT OK {"type":"omniWheelRoller","size":"4inch13Roller","status":"generated","polygons":60,"bounds":{"minX":-4.0,"maxX":4.0,"minY":-4.0,"maxY":4.0,"minZ":-6.25,"maxZ":6.25},"elapsedMs":17}
+EXPORT START roundMotor/WPI-gb37y3530-50en
+[WPI-gb37y3530-50en, RF-500TB-18280]
+Type = dShaft size null
+Union All Load  cur:0 of 3
+Union All Load  cur:1 of 3
+Run Union All  cur:2 of 3
+Finishing Union All  cur:3 of 3
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+EXPORT OK {"type":"roundMotor","size":"WPI-gb37y3530-50en","status":"generated","polygons":1236,"bounds":{"minX":-18.647285538155124,"maxX":18.64728553815513,"minY":-25.75,"maxY":11.75,"minZ":-75.0,"maxZ":11.0},"elapsedMs":65}
+EXPORT START smallKatElectronics/motherboard
+EXPORT FAILED {"type":"smallKatElectronics","size":"motherboard","status":"failed","error":"java.lang.IllegalArgumentException: Unsupported CAD repository URL hhttps://github.com/OperationSmallKat/SmallKatElectronicsCad.git"}
+java.lang.IllegalArgumentException: Unsupported CAD repository URL hhttps://github.com/OperationSmallKat/SmallKatElectronicsCad.git
+	at export_vitamin_meshes$_run_closure5.doCall(export_vitamin_meshes.groovy:37)
+	at export_vitamin_meshes$_run_closure8.doCall(export_vitamin_meshes.groovy:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:338)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:274)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:270)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1024)
+	at groovy.lang.Closure.call(Closure.java:471)
+	at org.codehaus.groovy.runtime.metaclass.ClosureStaticMetaMethod.invoke(ClosureStaticMetaMethod.java:62)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:274)
+	at Script1.getNut(Script1.groovy:46)
+	at Script1.run(Script1.groovy:56)
+	at com.neuronrobotics.bowlerstudio.scripting.GroovyHelper.inline(GroovyHelper.java:97)
+	at com.neuronrobotics.bowlerstudio.scripting.GroovyHelper.inlineScriptRun(GroovyHelper.java:121)
+	at com.neuronrobotics.bowlerstudio.scripting.ScriptingEngine.inlineScriptRun(ScriptingEngine.java:514)
+	at com.neuronrobotics.bowlerstudio.scripting.ScriptingEngine.inlineFileScriptRun(ScriptingEngine.java:1188)
+	at export_vitamin_meshes$_run_closure10.doCall(export_vitamin_meshes.groovy:61)
+	at export_vitamin_meshes.run(export_vitamin_meshes.groovy:85)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:290)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:422)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:411)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:649)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:389)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:313)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:141)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:114)
+EXPORT START socket/3_8_in
+EXPORT OK {"type":"socket","size":"3_8_in","status":"generated","polygons":124,"bounds":{"minX":-9.5,"maxX":9.5,"minY":-9.5,"maxY":9.5,"minZ":0.0,"maxZ":23.35},"elapsedMs":18}
+EXPORT START squareNut/M3
+EXPORT OK {"type":"squareNut","size":"M3","status":"generated","polygons":12,"bounds":{"minX":-2.75,"maxX":2.75,"minY":-2.75,"maxY":2.75,"minZ":0.0,"maxZ":1.8},"elapsedMs":17}
+EXPORT START steelPin/2x10mm
+EXPORT OK {"type":"steelPin","size":"2x10mm","status":"generated","polygons":60,"bounds":{"minX":-1.0,"maxX":1.0,"minY":-1.0,"maxY":1.0,"minZ":-5.0,"maxZ":5.0},"elapsedMs":31}
+EXPORT START stepperMotor/GenericNEMA17
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+EXPORT OK {"type":"stepperMotor","size":"GenericNEMA17","status":"generated","polygons":548,"bounds":{"minX":-21.15,"maxX":21.15,"minY":-21.15,"maxY":21.15,"minZ":-48.0,"maxZ":19.0},"elapsedMs":82}
+EXPORT START teeNutWithProngs/M8
+Union All Load  cur:0 of 5
+Union All Load  cur:1 of 5
+Union All Load  cur:2 of 5
+Union All Load  cur:3 of 5
+Run Union All  cur:4 of 5
+Finishing Union All  cur:5 of 5
+Union All Load  cur:0 of 4
+Union All Load  cur:1 of 4
+Union All Load  cur:2 of 4
+Run Union All  cur:3 of 4
+Finishing Union All  cur:4 of 4
+EXPORT OK {"type":"teeNutWithProngs","size":"M8","status":"generated","polygons":196,"bounds":{"minX":-11.0,"maxX":11.0,"minY":-11.0,"maxY":11.0,"minZ":0.0,"maxZ":12.75},"elapsedMs":29}
+EXPORT START timingBelt/GT2
+EXPORT OK {"type":"timingBelt","size":"GT2","status":"generated","polygons":324,"bounds":{"minX":0.0,"maxX":40.0,"minY":-3.1,"maxY":3.1,"minZ":0.0,"maxZ":1.38},"elapsedMs":43}
+EXPORT START torsionSpring/Torsion-9271K621
+EXPORT OK {"type":"torsionSpring","size":"Torsion-9271K621","status":"generated","polygons":288,"bounds":{"minX":-51.8,"maxX":51.8,"minY":-12.677568409017526,"maxY":12.677568409017526,"minZ":0.0,"maxZ":15.84},"elapsedMs":47}
+EXPORT START vexCchannel/Aluminum 3x5
+EXPORT OK {"type":"vexCchannel","size":"Aluminum 3x5","status":"generated","polygons":530,"bounds":{"minX":-6.35,"maxX":57.15,"minY":-7.1501,"maxY":32.55009999999999,"minZ":0.0,"maxZ":12.7},"elapsedMs":83}
+EXPORT START vexFlatSheet/Steel 1x5
+EXPORT OK {"type":"vexFlatSheet","size":"Steel 1x5","status":"generated","polygons":112,"bounds":{"minX":-5.63045,"maxX":57.869550000000004,"minY":-5.63045,"maxY":5.9011499999999995,"minZ":0.0,"maxZ":1.1684},"elapsedMs":31}
+EXPORT START vexGear/12T
+EXPORT OK {"type":"vexGear","size":"12T","status":"generated","polygons":162,"bounds":{"minX":-7.25,"maxX":7.25,"minY":-7.25,"maxY":7.25,"minZ":0.0,"maxZ":6.4},"elapsedMs":45}
+EXPORT START vexLchannel/Aluminum 5
+EXPORT OK {"type":"vexLchannel","size":"Aluminum 5","status":"generated","polygons":220,"bounds":{"minX":-6.35,"maxX":57.15,"minY":-7.4609000000000005,"maxY":5.2391,"minZ":0.0,"maxZ":12.7},"elapsedMs":50}
+EXPORT START vexMotor/v5_11w
+Generating vexMotor size v5_11w
+Union All Load  cur:0 of 3
+Union All Load  cur:1 of 3
+Run Union All  cur:2 of 3
+Finishing Union All  cur:3 of 3
+EXPORT OK {"type":"vexMotor","size":"v5_11w","status":"generated","polygons":204,"bounds":{"minX":-16.5,"maxX":16.5,"minY":-41.03999999999999,"maxY":16.26,"minZ":-72.11,"maxZ":36.0},"elapsedMs":41}
+EXPORT START vexShaft/2-inch
+EXPORT OK {"type":"vexShaft","size":"2-inch","status":"generated","polygons":12,"bounds":{"minX":-1.5875,"maxX":1.5875,"minY":-1.5875,"maxY":1.5875,"minZ":0.0,"maxZ":50.8},"elapsedMs":42}
+EXPORT START vexSpacer/oneEighth
+EXPORT OK {"type":"vexSpacer","size":"oneEighth","status":"generated","polygons":256,"bounds":{"minX":-6.35,"maxX":6.35,"minY":-6.315214035588536,"maxY":6.315214035588535,"minZ":0.0,"maxZ":3.18},"elapsedMs":33}
+EXPORT START vexStandoff/0.5 inch
+EXPORT OK {"type":"vexStandoff","size":"0.5 inch","status":"generated","polygons":160,"bounds":{"minX":-3.575,"maxX":3.575,"minY":-3.0960408185293686,"maxY":3.096040818529368,"minZ":0.0,"maxZ":12.7},"elapsedMs":29}
+EXPORT START vexWheels/4inchStandard
+EXPORT OK {"type":"vexWheels","size":"4inchStandard","status":"generated","polygons":176,"bounds":{"minX":-51.77,"maxX":51.77,"minY":-51.77,"maxY":51.77,"minZ":0.0,"maxZ":21.58},"elapsedMs":21}
+EXPORT START vex_Hex_Nut_Retainer/1_Post_Hex_Nut_Retainer_With_Bearing
+EXPORT OK {"type":"vex_Hex_Nut_Retainer","size":"1_Post_Hex_Nut_Retainer_With_Bearing","status":"generated","polygons":356,"bounds":{"minX":-15.030449999999998,"maxX":17.03045,"minY":-5.3656250000000005,"maxY":5.365625,"minZ":-2.0,"maxZ":6.0},"elapsedMs":68}
+EXPORT START washer/M3
+Measurment odValue =  10.0
+Measurment idValue =  5.3
+EXPORT OK {"type":"washer","size":"M3","status":"generated","polygons":160,"bounds":{"minX":-5.0,"maxX":5.0,"minY":-5.0,"maxY":5.0,"minZ":0.0,"maxZ":1.1},"elapsedMs":20}
+EXPORT COMPLETE 51/52

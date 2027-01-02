@@ -29,7 +29,12 @@
     "numberOfBearingFlats": "Bearing-layout count selector: 1 adds a bearing at X=12.7 mm; 3 replaces the nut pocket with a three-bearing strip at X=-12.7,0,12.7 mm; other values keep only the nut pocket (vex_Hex_Nut_Retainer.groovy:69-85).",
     "numberOfPosts": "Post-layout selector, expressed as a count: 4 places four square posts at XY=(+/-6.35,+/-6.35) mm; all other values initially create one at X=-12.7 mm. Bearing-flat mode 3 replaces the plate and discards these posts (vex_Hex_Nut_Retainer.groovy:54-61,74-82).",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
-    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "illustrationTop": "documentation/images/vex_Hex_Nut_Retainer/top.png",
+    "illustrationFront": "documentation/images/vex_Hex_Nut_Retainer/front.png",
+    "illustrationLeft": "documentation/images/vex_Hex_Nut_Retainer/left.png",
+    "illustrationIsometric": "documentation/images/vex_Hex_Nut_Retainer/isometric.png",
+    "illustrationSize": "1_Post_Hex_Nut_Retainer_With_Bearing"
   },
   "1_Post_Hex_Nut_Retainer": {
     "numberOfPosts": 1.0,

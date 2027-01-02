@@ -20,6 +20,11 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "width": "Square side length in mm along both X and Y, centered in XY; printerOffset is added (default 0); solid block without bore (squareNut.groovy:37-42)."
+    "width": "Square side length in mm along both X and Y, centered in XY; printerOffset is added (default 0); solid block without bore (squareNut.groovy:37-42).",
+    "illustrationTop": "documentation/images/squareNut/top.png",
+    "illustrationFront": "documentation/images/squareNut/front.png",
+    "illustrationLeft": "documentation/images/squareNut/left.png",
+    "illustrationIsometric": "documentation/images/squareNut/isometric.png",
+    "illustrationSize": "M3"
   }
 }

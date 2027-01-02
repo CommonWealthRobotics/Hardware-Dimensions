@@ -17,7 +17,12 @@
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
     "wingsX": "Mounting wing X width in mm, centred on X=0.",
     "wingsY": "Mounting wing total Y span in mm.",
-    "wingsZ": "Wing thickness in mm above Z=0."
+    "wingsZ": "Wing thickness in mm above Z=0.",
+    "illustrationTop": "documentation/images/encoder/top.png",
+    "illustrationFront": "documentation/images/encoder/front.png",
+    "illustrationLeft": "documentation/images/encoder/left.png",
+    "illustrationIsometric": "documentation/images/encoder/isometric.png",
+    "illustrationSize": "AMT102_V"
   },
   "AMT102_V": {
     "bodyZ": 9.0,

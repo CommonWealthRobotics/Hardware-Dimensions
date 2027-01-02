@@ -40,14 +40,19 @@
     "scriptFile": "scripts/Lchannel.groovy",
     "holeCountHeight": "Intended side-leg hole count; read but ignored. The side is copied from the width-controlled plate (Lchannel.groovy:26,63).",
     "holeCountLength": "Integer hole stations along X; count times 12.7 mm gives overall X length (Lchannel.groovy:22-28,54-55).",
-    "holeCountWidth": "Integer hole rows across the starting plate; both legs use this count. Each plate starts with width count*12.7 mm minus thickness; the side is mirrored and rotated toward negative Z (Lchannel.groovy:25-28,63-68).",
+    "holeCountWidth": "Integer hole rows across the starting plate; both legs use this count. Each plate starts with width count*12.7 mm minus thickness; CSG mirrory().rotx(90) maps the side toward positive Z, from thickness through count*12.7 (Lchannel.groovy:25-28,63-68).",
     "massCentroidX": "Catalog center-of-mass X coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
     "massCentroidY": "Catalog center-of-mass Y coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
     "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
     "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "thickness": "Sheet thickness in mm; controls base Z thickness and side-wall thickness (Lchannel.groovy:19,28,63-68)."
+    "thickness": "Sheet thickness in mm; controls base Z thickness and side-wall thickness (Lchannel.groovy:19,28,63-68).",
+    "illustrationTop": "documentation/images/vexLchannel/top.png",
+    "illustrationFront": "documentation/images/vexLchannel/front.png",
+    "illustrationLeft": "documentation/images/vexLchannel/left.png",
+    "illustrationIsometric": "documentation/images/vexLchannel/isometric.png",
+    "illustrationSize": "Aluminum 5"
   },
   "Steel 15": {
     "holeCountHeight": 1.0,

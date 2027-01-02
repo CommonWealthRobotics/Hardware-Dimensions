@@ -10,7 +10,12 @@
     "od": "Outer diameter in mm in XY of the annular cylinder (washer.groovy:16-17).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "thickness": "Axial thickness in mm along +Z from z=0 (washer.groovy:16-17)."
+    "thickness": "Axial thickness in mm along +Z from z=0 (washer.groovy:16-17).",
+    "illustrationTop": "documentation/images/washer/top.png",
+    "illustrationFront": "documentation/images/washer/front.png",
+    "illustrationLeft": "documentation/images/washer/left.png",
+    "illustrationIsometric": "documentation/images/washer/isometric.png",
+    "illustrationSize": "M3"
   },
   "M3": {
     "od": 10.0,

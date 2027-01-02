@@ -1,0 +1,13 @@
+{
+    "primaryKeyId": 543985584,
+    "key": [{
+        "keyData": {
+            "typeUrl": "type.googleapis.com/google.crypto.tink.AesGcmKey",
+            "keyMaterialType": "SYMMETRIC",
+            "value": "GhC5wjD4fadutOJA2NiXSTqF"
+        },
+        "outputPrefixType": "TINK",
+        "keyId": 543985584,
+        "status": "ENABLED"
+    }]
+}

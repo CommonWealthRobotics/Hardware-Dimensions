@@ -594,7 +594,12 @@
     "shaftSize": "Referenced shaft size identifier, not a numeric dimension; actuator metadata, unused by this CAD generator.",
     "shaftType": "Referenced shaft vitamin type identifier; actuator metadata, unused by this CAD generator; no shaft feature is generated from it.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
-    "width": "Axial thickness in mm along +Z from z=0 (bearing.groovy:33-43); no rolling elements are modeled."
+    "width": "Axial thickness in mm along +Z from z=0 (bearing.groovy:33-43); no rolling elements are modeled.",
+    "illustrationTop": "documentation/images/ballBearing/top.png",
+    "illustrationFront": "documentation/images/ballBearing/front.png",
+    "illustrationLeft": "documentation/images/ballBearing/left.png",
+    "illustrationIsometric": "documentation/images/ballBearing/isometric.png",
+    "illustrationSize": "696zz"
   },
   "603zz": {
     "GearRatio": 660.0,

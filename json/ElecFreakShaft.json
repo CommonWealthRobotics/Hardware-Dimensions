@@ -24,6 +24,11 @@
     "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
-    "widthOfFin": "Nominal cross-fin thickness in mm; CAD subtracts 0.2 mm before intersecting the cylinder."
+    "widthOfFin": "Nominal cross-fin thickness in mm; CAD subtracts 0.2 mm before intersecting the cylinder.",
+    "illustrationTop": "documentation/images/ElecFreakShaft/top.png",
+    "illustrationFront": "documentation/images/ElecFreakShaft/front.png",
+    "illustrationLeft": "documentation/images/ElecFreakShaft/left.png",
+    "illustrationIsometric": "documentation/images/ElecFreakShaft/isometric.png",
+    "illustrationSize": "40mm"
   }
 }

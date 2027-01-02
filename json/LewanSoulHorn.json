@@ -42,7 +42,12 @@
     "mountPlateToHornTop": "Horn disk height in mm from Z=0 to the screw keepaway bases.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
-    "topHoleCircleDiameter": "Diameter in mm of the four screw-centre circle in XY."
+    "topHoleCircleDiameter": "Diameter in mm of the four screw-centre circle in XY.",
+    "illustrationTop": "documentation/images/LewanSoulHorn/top.png",
+    "illustrationFront": "documentation/images/LewanSoulHorn/front.png",
+    "illustrationLeft": "documentation/images/LewanSoulHorn/left.png",
+    "illustrationIsometric": "documentation/images/LewanSoulHorn/isometric.png",
+    "illustrationSize": "round"
   },
   "round_m3_bolts": {
     "caseScrewKeepawayLength": "18.0",

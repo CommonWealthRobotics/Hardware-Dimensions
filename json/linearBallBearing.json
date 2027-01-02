@@ -34,7 +34,12 @@
     "length": "Body length in mm along +Z from z=0; smooth annular envelope, no balls or grooves (LinearBearing.groovy:33-43).",
     "outerDiameter": "Outer body diameter in mm in XY (LinearBearing.groovy:31-43).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
-    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "illustrationTop": "documentation/images/linearBallBearing/top.png",
+    "illustrationFront": "documentation/images/linearBallBearing/front.png",
+    "illustrationLeft": "documentation/images/linearBallBearing/left.png",
+    "illustrationIsometric": "documentation/images/linearBallBearing/isometric.png",
+    "illustrationSize": "LME20UU"
   },
   "LM5UU": {
     "outerDiameter": 10.0,

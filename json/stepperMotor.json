@@ -46,7 +46,12 @@
     "shaftSize": "Size identifier in the associated shaft vitamin type.",
     "shaftType": "Vitamin type identifying the associated output shaft or horn.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
-    "width": "Square motor case X and Y width in mm."
+    "width": "Square motor case X and Y width in mm.",
+    "illustrationTop": "documentation/images/stepperMotor/top.png",
+    "illustrationFront": "documentation/images/stepperMotor/front.png",
+    "illustrationLeft": "documentation/images/stepperMotor/left.png",
+    "illustrationIsometric": "documentation/images/stepperMotor/isometric.png",
+    "illustrationSize": "GenericNEMA17"
   },
   "GenericNEMA14": {
     "GearRatio": 660.0,

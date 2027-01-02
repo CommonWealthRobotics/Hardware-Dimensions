@@ -56,7 +56,12 @@
     "rearVerticalSlotY": "Vertical rear slot centre Y coordinate in mm; joystickBitV2Kit only.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
     "upperHoleInset": "Distance down from positive Y PCB edge to upper hole centres in mm; joystickBitV2Kit only.",
-    "upperHoleSpacing": "X centre spacing of the upper mounting holes in mm; joystickBitV2Kit only."
+    "upperHoleSpacing": "X centre spacing of the upper mounting holes in mm; joystickBitV2Kit only.",
+    "illustrationTop": "documentation/images/microbit/top.png",
+    "illustrationFront": "documentation/images/microbit/front.png",
+    "illustrationLeft": "documentation/images/microbit/left.png",
+    "illustrationIsometric": "documentation/images/microbit/isometric.png",
+    "illustrationSize": "joystickBitV2Kit"
   },
   "elecfreak": {
     "price": 41.09,

@@ -407,7 +407,12 @@
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
     "upperDiameterMM": "Upper solid cylinder outside diameter in mm in XY, starting at z=lowerHeightMM (socket.groovy:81-87).",
-    "upperHeightMM": "Upper cylinder axial height in mm from z=lowerHeightMM to lowerHeightMM+upperHeightMM (socket.groovy:84-86); no socket recess is modeled."
+    "upperHeightMM": "Upper cylinder axial height in mm from z=lowerHeightMM to lowerHeightMM+upperHeightMM (socket.groovy:84-86); no socket recess is modeled.",
+    "illustrationTop": "documentation/images/socket/top.png",
+    "illustrationFront": "documentation/images/socket/front.png",
+    "illustrationLeft": "documentation/images/socket/left.png",
+    "illustrationIsometric": "documentation/images/socket/isometric.png",
+    "illustrationSize": "3_8_in"
   },
   "9_32_in": {
     "price": 8.0,

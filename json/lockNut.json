@@ -31,7 +31,12 @@
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
     "width": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (lockNut.groovy:30-46; Cylinder.java:247-263).",
-    "wrenchingHeight": "Hexagonal wrenching section height in mm from z=0; tapered round cap occupies z=wrenchingHeight to height (lockNut.groovy:32-46)."
+    "wrenchingHeight": "Hexagonal wrenching section height in mm from z=0; tapered round cap occupies z=wrenchingHeight to height (lockNut.groovy:32-46).",
+    "illustrationTop": "documentation/images/lockNut/top.png",
+    "illustrationFront": "documentation/images/lockNut/front.png",
+    "illustrationLeft": "documentation/images/lockNut/left.png",
+    "illustrationIsometric": "documentation/images/lockNut/isometric.png",
+    "illustrationSize": "M14"
   },
   "M3": {
     "wrenchingHeight": 2.4,

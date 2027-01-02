@@ -34,6 +34,11 @@
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
     "shaftSize": "Referenced shaft size identifier, not a numeric dimension; actuator metadata, unused by this CAD generator.",
     "shaftType": "Referenced shaft vitamin type identifier; actuator metadata, unused by this CAD generator; no shaft feature is generated from it.",
-    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "illustrationTop": "documentation/images/steelPin/top.png",
+    "illustrationFront": "documentation/images/steelPin/front.png",
+    "illustrationLeft": "documentation/images/steelPin/left.png",
+    "illustrationIsometric": "documentation/images/steelPin/isometric.png",
+    "illustrationSize": "2x10mm"
   }
 }

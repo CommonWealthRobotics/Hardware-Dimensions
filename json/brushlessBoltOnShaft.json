@@ -32,7 +32,12 @@
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "shaftDiameter": "Coaxial shaft cylinder diameter in mm.",
     "shaftLength": "Shaft length in mm from Z=0, including the section within the collar.",
-    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh."
+    "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
+    "illustrationTop": "documentation/images/brushlessBoltOnShaft/top.png",
+    "illustrationFront": "documentation/images/brushlessBoltOnShaft/front.png",
+    "illustrationLeft": "documentation/images/brushlessBoltOnShaft/left.png",
+    "illustrationIsometric": "documentation/images/brushlessBoltOnShaft/isometric.png",
+    "illustrationSize": "sunnysky_x2204"
   },
   "sunnysky_x2204": {
     "colarHeight": 7.5,

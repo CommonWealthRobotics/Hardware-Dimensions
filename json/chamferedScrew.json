@@ -56,7 +56,12 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "outerDiameter": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (chamferedScrew.groovy:43-55).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
-    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "illustrationTop": "documentation/images/chamferedScrew/top.png",
+    "illustrationFront": "documentation/images/chamferedScrew/front.png",
+    "illustrationLeft": "documentation/images/chamferedScrew/left.png",
+    "illustrationIsometric": "documentation/images/chamferedScrew/isometric.png",
+    "illustrationSize": "M3x16"
   },
   "M3x40": {
     "outerDiameter": 3.0,

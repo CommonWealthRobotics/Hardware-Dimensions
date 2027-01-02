@@ -4,7 +4,7 @@
   "scriptGit": "https://github.com/madhephaestus/RoundMotorVitamin.git",
   "scriptFile": "roundMotor.groovy",
   "notes": [
-    "roundMotor.groovy:26-29 reads config[shaftType], which is config.dShaft; the data instead supplies dshaft and shaftSize. Rendering may fail until this upstream mismatch is handled; no CAD script or size data was changed. Intended final frame from lines 65-73 has shaft axis at XY=0 and case centre Y=7. Coordinates below describe that source-defined frame with default printerOffset=0.25 mm. MotorBodyRadius is actually a diameter."
+    "roundMotor.groovy:65-73 shifts the case by -shaftCenterOffset in X, then CSG rotz(-90) maps that displacement toward negative Y. Shaft axis remains at XY=0; case centre is Y=-7 mm for this representative. Default printerOffset=0.25 mm adds radial clearance. motorBodyRadius is actually a nominal diameter."
   ],
   "dimensions": [
     {
@@ -12,12 +12,12 @@
       "kind": "linear",
       "start": [
         0,
-        7,
+        -7,
         -75
       ],
       "end": [
         0,
-        7,
+        -7,
         0
       ],
       "views": [
@@ -33,7 +33,7 @@
       "kind": "leader",
       "start": [
         0,
-        25.75,
+        -25.75,
         -30
       ],
       "views": [
@@ -55,7 +55,7 @@
       ],
       "end": [
         0,
-        7,
+        -7,
         0
       ],
       "views": [
@@ -64,7 +64,7 @@
         "isometric"
       ],
       "unit": "mm",
-      "explanation": "Shaft axis to case centre along final Y."
+      "explanation": "Shaft axis to case centre along final negative Y after CSG rotz(-90)."
     },
     {
       "key": "shaftCollarDiameter",
@@ -109,12 +109,12 @@
       "kind": "linear",
       "start": [
         -15.5,
-        7,
+        -7,
         0
       ],
       "end": [
         15.5,
-        7,
+        -7,
         0
       ],
       "views": [

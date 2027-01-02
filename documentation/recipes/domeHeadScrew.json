@@ -6,7 +6,7 @@
   "notes": [
     "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
     "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
-    "Parabola.java:83-98 sweeps positive y=a*x*x around Y; rotx(90) places the wide rim at +headHeight. The shape is pointed at z=0 rather than a conventional dome. Runtime Bolt Length defaults to 10 mm and is not a size key."
+    "Parabola.java:83-98 sweeps positive y=a*x*x around Y; CSG rotx(90) maps positive Y to negative Z. After toZMin, the wide rim is at Z=0 and apex at headHeight, confirmed by the exported mesh. Runtime Bolt Length defaults to 10 mm and is not a size key."
   ],
   "dimensions": [
     {
@@ -15,30 +15,30 @@
       "start": [
         -3.9624,
         0,
-        2.2098
+        0
       ],
       "end": [
         3.9624,
         0,
-        2.2098
+        0
       ],
       "views": [
         "top"
       ],
       "unit": "mm",
-      "explanation": "Parabolic head rim diameter in mm at z=headHeight; coneByHeight(radius=headDiameter/2,height=headHeight), then rotx(90), toZMin (domeHeadScrew.groovy:31-34; Parabola.java:83-98).",
+      "explanation": "Parabolic head rim diameter in mm at Z=0; coneByHeight(radius=headDiameter/2,height=headHeight), then CSG rotx(90) and toZMin (domeHeadScrew.groovy:31-34).",
       "prefix": "diameter "
     },
     {
       "key": "headHeight",
       "kind": "linear",
       "start": [
-        3.9624,
+        0,
         0,
         0
       ],
       "end": [
-        3.9624,
+        0,
         0,
         2.2098
       ],
@@ -47,7 +47,7 @@
         "left"
       ],
       "unit": "mm",
-      "explanation": "Head axial extent in mm along +Z from 0; parabolic convex hull widens toward the top rim, not a conventional dome orientation (domeHeadScrew.groovy:31-34; Parabola.java:83-98)."
+      "explanation": "Head axial extent in mm from the wide rim at Z=0 to the apex at Z=headHeight (domeHeadScrew.groovy:31-34)."
     },
     {
       "key": "boltDiameter",

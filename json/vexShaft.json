@@ -36,7 +36,12 @@
     "massCentroidZ": "Catalog center-of-mass Z coordinate in mm in the vitamin frame; physical metadata, not a shape translation. Zero entries are retained as supplied, not recomputed from the solid.",
     "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
-    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input."
+    "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
+    "illustrationTop": "documentation/images/vexShaft/top.png",
+    "illustrationFront": "documentation/images/vexShaft/front.png",
+    "illustrationLeft": "documentation/images/vexShaft/left.png",
+    "illustrationIsometric": "documentation/images/vexShaft/isometric.png",
+    "illustrationSize": "2-inch"
   },
   "2-inch": {
     "price": 3.0,

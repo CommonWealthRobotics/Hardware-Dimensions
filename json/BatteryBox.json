@@ -10,7 +10,12 @@
     "massKg": "Item mass in kilograms; physical metadata, not used to construct this mesh.",
     "price": "Purchase price per item in USD; catalog metadata, not a CAD dimension.",
     "source": "Supplier or reference URL; catalog metadata, not used to construct the mesh.",
-    "width": "Main box X width in mm."
+    "width": "Main box X width in mm.",
+    "illustrationTop": "documentation/images/BatteryBox/top.png",
+    "illustrationFront": "documentation/images/BatteryBox/front.png",
+    "illustrationLeft": "documentation/images/BatteryBox/left.png",
+    "illustrationIsometric": "documentation/images/BatteryBox/isometric.png",
+    "illustrationSize": "AA_4Pack"
   },
   "9vbattery": {
     "price": 3.0,

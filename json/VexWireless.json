@@ -25,6 +25,11 @@
     "massKg": "Catalog mass in kilograms; physical metadata, not used to construct the CAD solid.",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "wValue": "Overall X housing width in mm (VexWireless.groovy:25-39)."
+    "wValue": "Overall X housing width in mm (VexWireless.groovy:25-39).",
+    "illustrationTop": "documentation/images/VexWireless/top.png",
+    "illustrationFront": "documentation/images/VexWireless/front.png",
+    "illustrationLeft": "documentation/images/VexWireless/left.png",
+    "illustrationIsometric": "documentation/images/VexWireless/isometric.png",
+    "illustrationSize": "v5_Vexnet"
   }
 }

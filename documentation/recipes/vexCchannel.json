@@ -5,7 +5,7 @@
   "scriptFile": "scripts/Cchannel.groovy",
   "notes": [
     "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
-    "Cchannel.groovy:95 rotates side plates -90 degrees about X, so their long cross-section direction is negative Z, not positive Z.",
+    "Cchannel.groovy:95 uses CSG rotx(-90), mapping the side plate positive Y direction to positive Z, then translates by thickness. Exported side Z runs from 1.6002 to 12.7 mm; base minimum Z is 0.",
     "Count dimensions show actual millimeter spans through their endpoints while preserving count labels: X=N*12.7, outer Y=W*12.7+thickness, side Z span=H*12.7-thickness."
   ],
   "dimensions": [
@@ -89,12 +89,12 @@
       "start": [
         -6.35,
         -5.5499,
-        -9.4996
+        1.6002
       ],
       "end": [
         -6.35,
         -5.5499,
-        1.6002
+        12.7
       ],
       "views": [
         "front",
@@ -102,7 +102,7 @@
         "isometric"
       ],
       "unit": "count",
-      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend toward negative Z; label is a count.",
+      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend from Z=thickness toward positive Z; label is a count.",
       "prefix": "Side rows: "
     },
     {
@@ -111,13 +111,13 @@
       "start": [
         -6.35,
         -5.5499,
-        1.6002
+        12.7
       ],
       "views": [
         "top"
       ],
       "unit": "count",
-      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend toward negative Z; label is a count. End-on view uses a leader rather than a collapsed dimension line.",
+      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend from Z=thickness toward positive Z; label is a count. End-on view uses a leader rather than a collapsed dimension line.",
       "prefix": "Side rows: "
     },
     {

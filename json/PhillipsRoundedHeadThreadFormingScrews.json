@@ -45,6 +45,11 @@
     "massKg": "Mass in kilograms; physics metadata consumed by Vitamins.java:178-186, not used to size the CAD solid.",
     "outerDiameter": "Catalog thread outside diameter in mm; ignored by CAD, which uses drillDiameter instead (PhillipsRoundedHeadThreadFormingScrews.groovy:41-53).",
     "price": "Catalog purchase price; purchasing metadata, not geometry; currency and pack basis are not specified by the CAD generator.",
-    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter."
+    "source": "Supplier or reference URL; sourcing metadata, not a geometric parameter.",
+    "illustrationTop": "documentation/images/PhillipsRoundedHeadThreadFormingScrews/top.png",
+    "illustrationFront": "documentation/images/PhillipsRoundedHeadThreadFormingScrews/front.png",
+    "illustrationLeft": "documentation/images/PhillipsRoundedHeadThreadFormingScrews/left.png",
+    "illustrationIsometric": "documentation/images/PhillipsRoundedHeadThreadFormingScrews/isometric.png",
+    "illustrationSize": "M3x6"
   }
 }

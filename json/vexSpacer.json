@@ -41,6 +41,11 @@
     "outerDiameter": "Outside cylinder diameter in mm in XY; 30 facets (vexSpacer.groovy:17-20).",
     "price": "Catalog per-item budget price in USD; commercial metadata, not a geometry input or a verified current vendor quote.",
     "source": "Catalog source or purchasing-reference URL; commercial metadata, not a geometry input.",
-    "thickness": "Axial spacer thickness in mm along Z from Z=0 (vexSpacer.groovy:20-21)."
+    "thickness": "Axial spacer thickness in mm along Z from Z=0 (vexSpacer.groovy:20-21).",
+    "illustrationTop": "documentation/images/vexSpacer/top.png",
+    "illustrationFront": "documentation/images/vexSpacer/front.png",
+    "illustrationLeft": "documentation/images/vexSpacer/left.png",
+    "illustrationIsometric": "documentation/images/vexSpacer/isometric.png",
+    "illustrationSize": "oneEighth"
   }
 }
