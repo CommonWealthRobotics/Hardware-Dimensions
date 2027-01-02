@@ -1,6 +1,15 @@
 # Source and price audit
 
-## Complete coverage with labeled estimates
+## Servo pricing corrections
+
+- MG92B is now **$11.95 USD per servo** from [Adafruit product 2307](https://www.adafruit.com/product/2307), using its live SKU-specific offer instead of the old $9.49 legacy estimate. The listing includes horns and hardware. TowerPro's manufacturer page also states that arms and screws are included.
+- All **13 hobby-servo and LewanSoul horn options are $0.01 each**, following the user's included-component costing convention. They are separate from replacement-purchase estimates. The updater preserves this policy even if a replacement-horn quote is configured.
+- Current coverage: **42 verified observations** (39 live mappings and three dated manual observations), **283 estimates**, and **13 included-component costs**. The other prices were not revised in this correction pass.
+- `price_servo_corrections.json` records the 14 corrected options; `price_audit.csv` contains the updated audit. Evidence is saved in `price_evidence/mg92b_adafruit2307.html.gz` and `price_evidence/mg92b_current.html.gz`.
+
+The earlier completion report below is historical. Its $2/$4 replacement-horn allowances and $9.49 MG92B estimate were incorrect for the intended assembly-cost model and are superseded above. An intentional one-penny included-part cost is valid.
+
+## Earlier complete-coverage pass (historical)
 
 Completed 2027-01-02T02:42:29.234410+00:00 (UTC), following permission to use labeled budget estimates.
 
@@ -136,7 +145,7 @@ Observed through 2027-01-02T02:21:44.234965+00:00 (UTC).
 ## Files
 
 - `update_prices.py`: default dry-run; `--apply` writes reviewed changes.
-- `price_sources.json`: 38 exact live product mappings for repeat refreshes.
+- `price_sources.json`: 39 reviewed live product mappings for repeat refreshes.
 - `research_*.json`: one dated research record for each of the 338 options.
 - `price_report.json`: initial applied changes, previous values, evidence and errors.
 - `price_audit.csv`: spreadsheet-friendly snapshot of the latest completed coverage pass.

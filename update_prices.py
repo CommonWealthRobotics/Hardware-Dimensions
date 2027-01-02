@@ -229,9 +229,10 @@ def audit(root, apply=False, use_research=False, fetch=None, include_estimates=F
             entry["current"] = {k: data[k] for k in ("source", "price") if k in data}
             candidates = {"source": [], "price": []}
             invalid = set()
+            included_component = any(r.get("price_kind") == "included_component" for r, _ in budgets.get(key, []))
             for record, origin in research.get(key, []):
                 entry["research"].append({"record": origin, **record})
-                proposed, errors = research_candidates(record, use_research)
+                proposed, errors = research_candidates(record, use_research and not included_component)
                 entry["errors"].extend(f"{origin}: {e}" for e in errors)
                 invalid.update(e.split(":", 1)[0] for e in errors)
                 for field, value in proposed.items():
@@ -239,7 +240,9 @@ def audit(root, apply=False, use_research=False, fetch=None, include_estimates=F
                     if field == "price":
                         entry["price_status"] = "historical_research"
             configured = mappings.get(key, [])
-            if len(configured) > 1:
+            if included_component:
+                entry["live_status"] = "included with parent; replacement prices do not apply"
+            elif len(configured) > 1:
                 entry["errors"].append("conflicting duplicate live source mappings")
                 invalid.add("price")
             elif configured:
@@ -268,23 +271,23 @@ def audit(root, apply=False, use_research=False, fetch=None, include_estimates=F
                     budget = budget_candidate(budgets[key])
                     entry["budget"] = budget
                     has_verified_history = any(r.get("price_verified") is True for r, _ in research.get(key, []))
-                    if configured or has_verified_history:
+                    if (configured or has_verified_history) and not included_component:
                         entry["budget_status"] = "not_applicable_verified_product"
                     elif entry["errors"]:
                         entry["budget_status"] = "blocked_by_errors"
                     elif candidates["source"] and any(s != budget["source"] for s in candidates["source"]):
                         raise EvidenceError("budget source conflicts with an approved source; review the budget record")
-                    elif include_estimates:
+                    elif include_estimates or included_component:
                         for field in ("source", "price"):
                             if data.get(field) != budget[field]:
                                 entry["changes"][field] = budget[field]
                                 updated[option][field] = budget[field]
                         entry["budget_status"] = "applied" if apply else "would_apply"
-                        entry["price_status"] = "estimate"
+                        entry["price_status"] = budget["price_kind"]
                         entry["source_kind"] = budget["source_kind"]
                     elif all(data.get(field) == budget[field] for field in ("source", "price")):
                         entry["budget_status"] = "retained_estimate"
-                        entry["price_status"] = "estimate"
+                        entry["price_status"] = budget["price_kind"]
                         entry["source_kind"] = budget["source_kind"]
                     else:
                         entry["budget_status"] = "requires_opt_in"
@@ -306,6 +309,7 @@ def audit(root, apply=False, use_research=False, fetch=None, include_estimates=F
                          "live_verified_prices": sum(e["price_status"] == "live_verified" for e in report["options"]),
                          "historical_research_prices": sum(e["price_status"] == "historical_research" for e in report["options"]),
                          "estimated_prices": sum(e["price_status"] == "estimate" for e in report["options"]),
+                         "included_components": sum(e["price_status"] == "included_component" for e in report["options"]),
                          "unverified_prices": sum(e["price_status"] not in ("live_verified", "historical_research") for e in report["options"]),
                          "unclassified_prices": sum(e["price_status"] in ("unverified", "conflict_or_invalid") for e in report["options"]),
                          "global_errors": len(report["errors"]), "fetched_urls": len(cache.cache)}
@@ -348,6 +352,7 @@ def main(argv=None):
               f"{summary['live_verified_prices']} live prices verified; "
               f"{summary['historical_research_prices']} dated observations; "
               f"{summary['estimated_prices']} estimates; "
+              f"{summary['included_components']} included components; "
               f"{summary['unclassified_prices']} prices unclassified. Report: {args.report}")
     else:
         print(text, end="")

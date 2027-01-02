@@ -377,5 +377,18 @@
     "currency": "USD",
     "pack_quantity": 1,
     "product_id": "1207"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "mg92b",
+    "provider": "jsonld",
+    "url": "https://www.adafruit.com/product/2307",
+    "identifier": {
+      "field": "sku",
+      "value": "2307"
+    },
+    "currency": "USD",
+    "pack_quantity": 1,
+    "notes": "Adafruit product2307 names TowerPro MG92B; base one-servo price includes supplied horns/hardware. Excludes volume tiers, tax and shipping."
   }
 ]

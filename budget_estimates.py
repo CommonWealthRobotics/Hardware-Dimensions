@@ -1,4 +1,4 @@
-"""Explicit planning estimates; never supplier quotes or automatic SKU guesses."""
+"""Explicit planning estimates and included-component costing policies."""
 
 from datetime import datetime
 from pathlib import Path
@@ -22,8 +22,11 @@ def budget_candidate(records):
     if len(records) != 1:
         raise EvidenceError("expected one budget record per option; duplicate estimates require review")
     record, origin = records[0]
-    if record.get("price_kind") != "estimate" or record.get("currency") != "USD":
-        raise EvidenceError("budget record must explicitly identify an estimate in USD")
+    if record.get("price_kind") not in ("estimate", "included_component") or record.get("currency") != "USD":
+        raise EvidenceError("budget record must identify a USD estimate or included-component cost")
+    if record["price_kind"] == "included_component":
+        if not isinstance(record.get("included_with"), str) or not record["included_with"].strip():
+            raise EvidenceError("included-component cost requires an included_with parent description")
     if record.get("source_kind") not in SOURCE_KINDS:
         raise EvidenceError("budget source_kind must identify an exact product, category, search, or reference")
     for field in ("unit", "basis", "assumptions", "checked_at"):

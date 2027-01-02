@@ -898,13 +898,14 @@
   {
     "file": "hobbyServo.json",
     "option": "mg92b",
-    "status": "blocked",
-    "source_verified": false,
-    "price_verified": false,
-    "checked_at": "2027-01-02T02:18:44.255093+00:00",
-    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily",
-    "source": "https://www.aliexpress.us/item/3256801883704529.html?spm=a2g0o.detail.1000014.1.7a771b29SLCuHw",
-    "evidence_url": "https://www.aliexpress.us/item/3256801883704529.html?spm=a2g0o.detail.1000014.1.7a771b29SLCuHw"
+    "status": "verified_model",
+    "source_verified": true,
+    "price_verified": true,
+    "checked_at": "2027-01-02T03:18:32.941241+00:00",
+    "notes": "Adafruit product2307 explicitly names TowerPro MG92B in its title. Current exact SKU2307 JSON-LD USD single-unit offer is 11.95; visible 1-9 quantity tier agrees. 10-99 price10.76 and 100+ price9.56 are not single-unit prices. Product description says horns and hardware included; manufacturer https://towerpro.com.tw/product/mg92b/ also says servo arms and screws included. Manufacturer dimensions22.8x12x31mm differ slightly from legacy CAD; only price/source updated. Evidence: price_evidence/mg92b_adafruit2307.html.gz and price_evidence/mg92b_current.html.gz.",
+    "source": "https://www.adafruit.com/product/2307",
+    "evidence_url": "https://www.adafruit.com/product/2307",
+    "price": 11.95
   },
   {
     "file": "hobbyServo.json",

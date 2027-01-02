@@ -23,7 +23,7 @@ def write_csv_report(report, path):
                 "basis": "Price not verified in this run; see JSON research records",
                 "assumptions": "Confirm product identity and purchase quantity before ordering",
             }
-            if entry["price_status"] == "estimate":
+            if entry["price_status"] in ("estimate", "included_component"):
                 notes = {key: entry["budget"][key] for key in notes}
             elif entry["price_status"] == "live_verified":
                 source = entry["live"][0]

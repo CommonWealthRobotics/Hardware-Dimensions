@@ -1,7 +1,7 @@
 {
   "tproSG90_1": {
     "hornLength": 16.0,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 6.9,
@@ -14,7 +14,7 @@
   },
   "standard4": {
     "hornLength": 20.0,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 12.6,
@@ -27,7 +27,7 @@
   },
   "fs90r_1": {
     "hornLength": 16.0,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 6.8,
@@ -40,7 +40,7 @@
   },
   "DHV56mg_sub_Micro_4": {
     "hornLength": 11.59,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 7.26,
@@ -58,7 +58,7 @@
   },
   "standardMicro2": {
     "hornLength": 16.7,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 7.3,
@@ -71,7 +71,7 @@
   },
   "standardMicro1": {
     "hornLength": 16.7,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 7.3,
@@ -84,7 +84,7 @@
   },
   "DHV56mg_sub_Micro_1": {
     "hornLength": 17.07,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 5.87,
@@ -97,7 +97,7 @@
   },
   "DHV56mg_sub_Micro_2": {
     "hornLength": 17.81,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 7.26,
@@ -110,7 +110,7 @@
   },
   "hv6214mg_6": {
     "hornLength": 13.125,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 8.24,
@@ -123,7 +123,7 @@
   },
   "hv6214mg_1": {
     "hornLength": 23.0,
-    "price": 2.0,
+    "price": 0.01,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "hornBaseDiameter": 13.48,

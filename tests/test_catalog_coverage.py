@@ -37,7 +37,6 @@ class CatalogCoverageTests(unittest.TestCase):
                 valid_url(record["source"])
                 self.assertNotIn("commonwealthrobotics.com", urlsplit(record["source"]).hostname)
                 self.assertGreater(amount(record["price"]), 0)
-                self.assertNotEqual(record["price"], 0.01)
 
     def test_estimates_exactly_cover_options_without_verified_prices(self):
         self.assertEqual(set(self.catalog) - self.verified, set(self.budgets))
