@@ -1,0 +1,72 @@
+{
+  "type": "washer",
+  "size": "M3",
+  "scriptGit": "https://github.com/madhephaestus/washerCadGenerator.git",
+  "scriptFile": "washer.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "od",
+      "kind": "linear",
+      "start": [
+        -5.0,
+        0,
+        1.1
+      ],
+      "end": [
+        5.0,
+        0,
+        1.1
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Outer diameter in mm in XY of the annular cylinder (washer.groovy:16-17).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "id",
+      "kind": "linear",
+      "start": [
+        -2.65,
+        0,
+        1.1
+      ],
+      "end": [
+        2.65,
+        0,
+        1.1
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Through-hole diameter in mm about Z (washer.groovy:16-17).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "thickness",
+      "kind": "linear",
+      "start": [
+        5.0,
+        0,
+        0
+      ],
+      "end": [
+        5.0,
+        0,
+        1.1
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Axial thickness in mm along +Z from z=0 (washer.groovy:16-17)."
+    }
+  ]
+}

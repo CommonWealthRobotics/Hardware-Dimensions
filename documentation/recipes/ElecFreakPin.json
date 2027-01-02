@@ -1,0 +1,45 @@
+{
+  "type": "ElecFreakPin",
+  "size": "RoundRound",
+  "scriptGit": "https://github.com/madhephaestus/ElecFreakPinCadGenerator.git",
+  "scriptFile": "ElecFreakPin.groovy",
+  "notes": [
+    "ElecFreakPin.groovy:14-19 borrows cross-profile dimensions from ElecFreakShaft/40mm. Lines 36-57 use fixed 5 mm round pin diameter, 6.4 mm flange diameter and 8 mm section height, overlapping sections by 0.8 mm. No numeric geometry keys exist in this size."
+  ],
+  "dimensions": [
+    {
+      "key": "BottomType",
+      "kind": "leader",
+      "start": [
+        2.5,
+        0,
+        4
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Lower round profile, Z=0 to 8 mm."
+    },
+    {
+      "key": "TopType",
+      "kind": "leader",
+      "start": [
+        2.5,
+        0,
+        11.2
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Upper round profile, Z=7.2 to 15.2 mm."
+    }
+  ]
+}

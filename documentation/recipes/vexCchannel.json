@@ -1,0 +1,159 @@
+{
+  "type": "vexCchannel",
+  "size": "Aluminum 3x5",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/Cchannel.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Cchannel.groovy:95 rotates side plates -90 degrees about X, so their long cross-section direction is negative Z, not positive Z.",
+    "Count dimensions show actual millimeter spans through their endpoints while preserving count labels: X=N*12.7, outer Y=W*12.7+thickness, side Z span=H*12.7-thickness."
+  ],
+  "dimensions": [
+    {
+      "key": "holeCountLength",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        -7.1501,
+        1.6002
+      ],
+      "end": [
+        57.15,
+        -7.1501,
+        1.6002
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:61-64,105-106: 5 stations give 63.5 mm overall X span. Label is a count.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountLength",
+      "kind": "leader",
+      "start": [
+        57.15,
+        -7.1501,
+        1.6002
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:61-64,105-106: 5 stations give 63.5 mm overall X span. Label is a count. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        -7.1501,
+        1.6002
+      ],
+      "end": [
+        -6.35,
+        32.55009999999999,
+        1.6002
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:63,95-106: 3 base rows produce 39.7002 mm outer Y span including both side sheets. Label is a count.",
+      "prefix": "Base rows: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "leader",
+      "start": [
+        -6.35,
+        32.55009999999999,
+        1.6002
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:63,95-106: 3 base rows produce 39.7002 mm outer Y span including both side sheets. Label is a count. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Base rows: "
+    },
+    {
+      "key": "holeCountHeight",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        -5.5499,
+        -9.4996
+      ],
+      "end": [
+        -6.35,
+        -5.5499,
+        1.6002
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend toward negative Z; label is a count.",
+      "prefix": "Side rows: "
+    },
+    {
+      "key": "holeCountHeight",
+      "kind": "leader",
+      "start": [
+        -6.35,
+        -5.5499,
+        1.6002
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "count",
+      "explanation": "Cchannel.groovy:22-24,95: 1 side rows give 11.0998 mm side Z span. Sides extend toward negative Z; label is a count. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Side rows: "
+    },
+    {
+      "key": "thickness",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        12.699999999999998,
+        0
+      ],
+      "end": [
+        -6.35,
+        12.699999999999998,
+        1.6002
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Cchannel.groovy:63-64: base Z thickness only, not channel height."
+    },
+    {
+      "key": "thickness",
+      "kind": "leader",
+      "start": [
+        -6.35,
+        12.699999999999998,
+        1.6002
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Cchannel.groovy:63-64: base Z thickness only, not channel height. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

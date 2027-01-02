@@ -1,0 +1,87 @@
+{
+  "type": "brushlessMotorShaft",
+  "size": "TL2955",
+  "scriptGit": "https://github.com/madhephaestus/brushlessMotorShaftCadGenerator.git",
+  "scriptFile": "brushlessMotorShaft.groovy",
+  "notes": [
+    "brushlessMotorShaft.groovy:18-36 returns only four separated cap-screw solids, not a continuous shaft. X pattern is 10 mm, Y pattern 12 mm; Bolt Length is set to 5 mm. capScrew.groovy:27-52 supplies actual screws."
+  ],
+  "dimensions": [
+    {
+      "key": "boltPatternDiameter",
+      "kind": "linear",
+      "start": [
+        -5,
+        0,
+        0
+      ],
+      "end": [
+        5,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "X screw-centre spacing."
+    },
+    {
+      "key": "boltPatternDiameterLong",
+      "kind": "linear",
+      "start": [
+        0,
+        -6,
+        0
+      ],
+      "end": [
+        0,
+        6,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Y screw-centre spacing."
+    },
+    {
+      "key": "numberOfBolts",
+      "kind": "leader",
+      "start": [
+        5,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Four screws in two opposing pairs."
+    },
+    {
+      "key": "shaftMountBoltSize",
+      "kind": "leader",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Size of each positive mounting screw."
+    }
+  ]
+}

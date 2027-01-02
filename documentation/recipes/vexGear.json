@@ -1,0 +1,121 @@
+{
+  "type": "vexGear",
+  "size": "12T",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/Gear.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Gear.groovy:29-40 uses fixed clipping blocks and angles, not involute geometry. The diameter key excludes tooth extension.",
+    "The 15T catalog entry uses the same 10 mm body diameter as 12T; no module or pitch-diameter interpretation is asserted."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -5,
+        0,
+        3.2
+      ],
+      "end": [
+        5,
+        0,
+        3.2
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Gear.groovy:20,40: 10 mm root-body cylinder diameter; these are construction-circle witnesses, not tooth-tip bounds.",
+      "prefix": "Root diameter: "
+    },
+    {
+      "key": "diameter",
+      "kind": "leader",
+      "start": [
+        5,
+        0,
+        3.2
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Gear.groovy:20,40: 10 mm root-body cylinder diameter; these are construction-circle witnesses, not tooth-tip bounds. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Root diameter: "
+    },
+    {
+      "key": "height",
+      "kind": "linear",
+      "start": [
+        0,
+        -5,
+        0
+      ],
+      "end": [
+        0,
+        -5,
+        6.4
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Gear.groovy:20,29: axial thickness is 6.4 mm."
+    },
+    {
+      "key": "height",
+      "kind": "leader",
+      "start": [
+        0,
+        -5,
+        6.4
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Gear.groovy:20,29: axial thickness is 6.4 mm. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "toothLen",
+      "kind": "leader",
+      "start": [
+        0,
+        -7.25,
+        3.2
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Gear.groovy:29-40: 4.5 mm square tooth blank before clipping; leader avoids claiming that the clipped flank is 4.5 mm long.",
+      "prefix": "Tooth blank: "
+    },
+    {
+      "key": "numTeeth",
+      "kind": "leader",
+      "start": [
+        0,
+        -7.25,
+        6.4
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Gear.groovy:47-49: twelve copies at 30-degree intervals about Z; this is a count, not a length.",
+      "prefix": "Teeth: "
+    }
+  ]
+}

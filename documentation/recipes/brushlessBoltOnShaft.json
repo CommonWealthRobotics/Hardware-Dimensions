@@ -1,0 +1,128 @@
+{
+  "type": "brushlessBoltOnShaft",
+  "size": "sunnysky_x2204",
+  "scriptGit": "https://github.com/madhephaestus/brushlessBoltOnShaftCadGenerator.git",
+  "scriptFile": "brushlessBoltOnShaft.groovy",
+  "notes": [
+    "brushlessBoltOnShaft.groovy:23-34 always unions two opposing cap screws; numberOfBolts does not control geometry. Shaft starts at Z=0 within collar. capScrew.groovy:27-52 uses shared Bolt Length and printerOffset parameters; isolate parameter state for rendering."
+  ],
+  "dimensions": [
+    {
+      "key": "collarDiameter",
+      "kind": "linear",
+      "start": [
+        -4.25,
+        0,
+        0
+      ],
+      "end": [
+        4.25,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Collar diameter, not total screw envelope."
+    },
+    {
+      "key": "colarHeight",
+      "kind": "linear",
+      "start": [
+        4.25,
+        0,
+        0
+      ],
+      "end": [
+        4.25,
+        0,
+        7.5
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Collar Z height."
+    },
+    {
+      "key": "shaftDiameter",
+      "kind": "linear",
+      "start": [
+        -1.5,
+        0,
+        50
+      ],
+      "end": [
+        1.5,
+        0,
+        50
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Coaxial shaft diameter."
+    },
+    {
+      "key": "shaftLength",
+      "kind": "linear",
+      "start": [
+        1.5,
+        0,
+        0
+      ],
+      "end": [
+        1.5,
+        0,
+        50
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Shaft length including collar overlap."
+    },
+    {
+      "key": "motorTopToCenterOfBolt",
+      "kind": "leader",
+      "start": [
+        0,
+        -4.25,
+        4.25
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Radial screw axis lies 4.25 mm above the collar base."
+    },
+    {
+      "key": "boltSize",
+      "kind": "leader",
+      "start": [
+        0,
+        -4.25,
+        4.25
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Two opposing radial cap screws."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "type": "VexBrain",
+  "size": "v5",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/VexBrain.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "VexBrain.groovy:31 explicitly identifies this as a CAD stub; no connectors, screen, holes or buttons are modeled.",
+    "The linked repository does not include the ChamferedCylinder implementation. Bounds witnesses follow the explicit hull alignment and requested dimensions; verify the helper axial-height convention during rendering."
+  ],
+  "dimensions": [
+    {
+      "key": "h",
+      "kind": "linear",
+      "start": [
+        "minX",
+        "midY",
+        "midZ"
+      ],
+      "end": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:25-29: h controls the full X housing span, 139.7 mm, not Z height."
+    },
+    {
+      "key": "h",
+      "kind": "leader",
+      "start": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:25-29: h controls the full X housing span, 139.7 mm, not Z height. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "w",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "minY",
+        "midZ"
+      ],
+      "end": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:28: w controls full Y span, 101.6 mm."
+    },
+    {
+      "key": "w",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:28: w controls full Y span, 101.6 mm. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "l",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "midY",
+        "minZ"
+      ],
+      "end": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:24-25: l is cylinder height and overall Z thickness, 33.02 mm."
+    },
+    {
+      "key": "l",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "VexBrain.groovy:24-25: l is cylinder height and overall Z thickness, 33.02 mm. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

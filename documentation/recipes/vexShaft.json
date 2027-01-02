@@ -1,0 +1,48 @@
+{
+  "type": "vexShaft",
+  "size": "2-inch",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/vexShaft.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Only length is a geometry parameter; this recipe intentionally has one relevant callout per view rather than fabricating a second label from mass or price metadata.",
+    "vexShaft.groovy:15-17 hardcodes a 3.175 mm square centered in XY. Its no-argument default is 0.5 inch, which is not a catalog size; explicit 2-inch is used."
+  ],
+  "dimensions": [
+    {
+      "key": "length",
+      "kind": "linear",
+      "start": [
+        1.5875,
+        0,
+        0
+      ],
+      "end": [
+        1.5875,
+        0,
+        50.8
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "vexShaft.groovy:14-17: length is 50.8 mm along positive Z."
+    },
+    {
+      "key": "length",
+      "kind": "leader",
+      "start": [
+        1.5875,
+        0,
+        50.8
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "vexShaft.groovy:14-17: length is 50.8 mm along positive Z. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

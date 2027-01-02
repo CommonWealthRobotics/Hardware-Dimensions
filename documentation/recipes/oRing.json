@@ -1,0 +1,62 @@
+{
+  "type": "oRing",
+  "size": "2inchOD",
+  "scriptGit": "https://github.com/madhephaestus/oRingCadGenerator.git",
+  "scriptFile": "oRing.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "oRing.groovy:31-38 and Extrude.java:682-708 revolve a 1 mm long cylinder profile, not an ideal analytic torus; final ring axis is X. OD/ID only jointly control center radius; leaders indicate outer/inner profile at the initial sweep station, not independent measured mesh diameters. Sweep faceting and the finite 1 mm profile extrusion affect radial bounds."
+  ],
+  "dimensions": [
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        "minX",
+        23.018749999999997,
+        0
+      ],
+      "end": [
+        "maxX",
+        23.018749999999997,
+        0
+      ],
+      "views": [
+        "front",
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Circular profile diameter in mm; radius width/2 is swept in 30 increments, ring axis is final X after roty(90) (oRing.groovy:31-38; Extrude.java:682-708). Final X extent is the profile diameter; bounds avoid assuming a library profile facet count."
+    },
+    {
+      "key": "OD",
+      "kind": "leader",
+      "start": [
+        0,
+        25.4,
+        0
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal outside diameter in mm; used only with ID to set sweep center radius (OD+ID)/4, not independently enforced as an outer extent (oRing.groovy:28-38)."
+    },
+    {
+      "key": "ID",
+      "kind": "leader",
+      "start": [
+        0,
+        20.637499999999996,
+        0
+      ],
+      "views": [
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal inside diameter in mm; used only with OD to set sweep center radius (OD+ID)/4, not independently enforced as a bore extent (oRing.groovy:28-38)."
+    }
+  ]
+}

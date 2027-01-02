@@ -1,0 +1,132 @@
+{
+  "type": "hobbyServo",
+  "size": "tproSG90",
+  "scriptGit": "https://gist.github.com/3f9fef17b23acfadf3f7.git",
+  "scriptFile": "servo.groovy",
+  "notes": [
+    "servo.groovy:32 overrides shaftToShortSideDistance with X width/2. Lines 39-43 build a shaft but lines 94-97 omit it from returned geometry. Lines 162-163 shift everything down by flangeThickness. This representative avoids optional mounting-bolt and top-notch branches; all variants were reviewed for metadata."
+  ],
+  "dimensions": [
+    {
+      "key": "servoThinDimentionThickness",
+      "kind": "linear",
+      "start": [
+        -6.05,
+        0,
+        0
+      ],
+      "end": [
+        6.05,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Case X width."
+    },
+    {
+      "key": "servoThickDimentionThickness",
+      "kind": "linear",
+      "start": [
+        -6.05,
+        -16.55,
+        -10
+      ],
+      "end": [
+        -6.05,
+        6.05,
+        -10
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case Y length."
+    },
+    {
+      "key": "servoShaftSideHeight",
+      "kind": "linear",
+      "start": [
+        -6.05,
+        -10,
+        -17.8
+      ],
+      "end": [
+        -6.05,
+        -10,
+        8.9
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case bottom to top, after final -2.4 mm translation."
+    },
+    {
+      "key": "flangeLongDimention",
+      "kind": "linear",
+      "start": [
+        -6.05,
+        -21.4,
+        0
+      ],
+      "end": [
+        -6.05,
+        10.9,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Flange Y length."
+    },
+    {
+      "key": "flangeThickness",
+      "kind": "linear",
+      "start": [
+        -6.05,
+        9,
+        -2.4
+      ],
+      "end": [
+        -6.05,
+        9,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Flange thickness, excluding brace."
+    },
+    {
+      "key": "cordLength",
+      "kind": "leader",
+      "start": [
+        3,
+        0,
+        -11.6
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Cable keepaway extends from Z=-15.8 to -7.4 mm; it may overlap the case."
+    }
+  ]
+}

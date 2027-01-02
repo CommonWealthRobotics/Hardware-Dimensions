@@ -1,0 +1,72 @@
+{
+  "type": "ballBearing",
+  "size": "696zz",
+  "scriptGit": "https://gist.github.com/ace0bc0c07499df3a45381c70d63527b.git",
+  "scriptFile": "bearing.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "outerDiameter",
+      "kind": "linear",
+      "start": [
+        -7.5,
+        0,
+        5.0
+      ],
+      "end": [
+        7.5,
+        0,
+        5.0
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Outer cylinder diameter in mm in XY; z=0 to width (bearing.groovy:31-43).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "innerDiameter",
+      "kind": "linear",
+      "start": [
+        -3.0,
+        0,
+        5.0
+      ],
+      "end": [
+        3.0,
+        0,
+        5.0
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Bore diameter in mm about Z; subtracted cylinder, z=0 to width (bearing.groovy:31-43).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        7.5,
+        0,
+        0
+      ],
+      "end": [
+        7.5,
+        0,
+        5.0
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Axial thickness in mm along +Z from z=0 (bearing.groovy:33-43); no rolling elements are modeled."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "type": "teeNutWithProngs",
+  "size": "M8",
+  "scriptGit": "https://github.com/madhephaestus/teeNutWithProngsCadGenerator.git",
+  "scriptFile": "teeNutWithProngs.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "teeNutWithProngs.groovy:33-41: first prong x spans flangeDiameter/2-prongWidth to flangeDiameter/2, y spans -flangeThickness to 0; all four start at z=0. Barrel is solid."
+  ],
+  "dimensions": [
+    {
+      "key": "flangeDiameter",
+      "kind": "linear",
+      "start": [
+        -11.0,
+        0,
+        0
+      ],
+      "end": [
+        11.0,
+        0,
+        0
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Circular flange diameter in mm in XY; also sets four prong radial positions and widths (teeNutWithProngs.groovy:30-38); prong corners can exceed the circular radial envelope.",
+      "prefix": "diameter "
+    },
+    {
+      "key": "barrelDiameter",
+      "kind": "linear",
+      "start": [
+        -5.0,
+        0,
+        12.75
+      ],
+      "end": [
+        5.0,
+        0,
+        12.75
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Solid central barrel diameter in mm in XY; no thread or bore (teeNutWithProngs.groovy:31).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "flangeThickness",
+      "kind": "linear",
+      "start": [
+        -11.0,
+        0,
+        0
+      ],
+      "end": [
+        -11.0,
+        0,
+        1.75
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Flange height in mm from z=0; also tangential thickness of each rectangular prong (teeNutWithProngs.groovy:30,33)."
+    },
+    {
+      "key": "totalHeight",
+      "kind": "linear",
+      "start": [
+        5.0,
+        0,
+        0
+      ],
+      "end": [
+        5.0,
+        0,
+        12.75
+      ],
+      "views": [
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Barrel cylinder height in mm along +Z from 0; total model height only if prongs and flange are no taller (teeNutWithProngs.groovy:30-43)."
+    },
+    {
+      "key": "prongLength",
+      "kind": "linear",
+      "start": [
+        9.0,
+        -0.875,
+        0
+      ],
+      "end": [
+        9.0,
+        -0.875,
+        8.0
+      ],
+      "views": [
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Each rectangular prong height in mm from z=0, not from the flange top; four prongs at 90 degree intervals (teeNutWithProngs.groovy:33-41)."
+    }
+  ]
+}

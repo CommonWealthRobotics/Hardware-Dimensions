@@ -1,0 +1,52 @@
+{
+  "type": "omniWheelRoller",
+  "size": "4inch13Roller",
+  "scriptGit": "https://github.com/madhephaestus/omniWheelRollerCadGenerator.git",
+  "scriptFile": "omniWheelRoller.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "rollerthickDiameter",
+      "kind": "linear",
+      "start": [
+        -4.0,
+        0,
+        6.25
+      ],
+      "end": [
+        4.0,
+        0,
+        6.25
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Cylinder diameter in mm in XY; retained original key spelling; roller is straight, not crowned (omniWheelRoller.groovy:28-29).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "rollerHeight",
+      "kind": "linear",
+      "start": [
+        4.0,
+        0,
+        -6.25
+      ],
+      "end": [
+        4.0,
+        0,
+        6.25
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Cylinder axial length in mm along Z, centered at z=0 (omniWheelRoller.groovy:28-29)."
+    }
+  ]
+}

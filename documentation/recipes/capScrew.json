@@ -1,0 +1,94 @@
+{
+  "type": "capScrew",
+  "size": "M3x16",
+  "scriptGit": "https://gist.github.com/cf5578c406644e7e4fe5447a698f85d5.git",
+  "scriptFile": "capScrew.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "Drive keySize and keyDepth are read but unused; no dimension callouts for nonexistent drive recesses. Offset is 0 mm by default. Faceting is an approximation of nominal circular dimensions."
+  ],
+  "dimensions": [
+    {
+      "key": "outerDiameter",
+      "kind": "linear",
+      "start": [
+        -1.5,
+        0,
+        -16.0
+      ],
+      "end": [
+        1.5,
+        0,
+        -16.0
+      ],
+      "views": [
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal smooth shaft diameter in mm in XY; printerOffset is added to diameter (default 0); no threads (capScrew.groovy:38-50).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "boltLength",
+      "kind": "linear",
+      "start": [
+        0,
+        0,
+        -16.0
+      ],
+      "end": [
+        0,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Shaft length in mm from z=-boltLength to z=0 (capScrew.groovy:38-50); optional size value overrides the 10 mm runtime default."
+    },
+    {
+      "key": "headDiameter",
+      "kind": "linear",
+      "start": [
+        -3.0,
+        0,
+        1.7
+      ],
+      "end": [
+        3.0,
+        0,
+        1.7
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Head diameter in mm in XY, with printerOffset added (default 0); head extends above z=0 (capScrew.groovy:38-50).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "headHeight",
+      "kind": "linear",
+      "start": [
+        3.0,
+        0,
+        0
+      ],
+      "end": [
+        3.0,
+        0,
+        1.7
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Head axial height in mm from z=0 to +headHeight (capScrew.groovy:38-50)."
+    }
+  ]
+}

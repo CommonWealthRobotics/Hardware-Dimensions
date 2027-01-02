@@ -1,0 +1,63 @@
+{
+  "type": "compressionSpring",
+  "size": "GhostSpring",
+  "scriptGit": "https://github.com/madhephaestus/SeriesElasticActuator.git",
+  "scriptFile": "compressionSpring.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "compressionSpring.groovy:20,29-35 returns an annular clearance envelope, not a helix; od/id leaders report nominal values, not the actual offset diameters. Other spring ratings are not modeled."
+  ],
+  "dimensions": [
+    {
+      "key": "relaxedLength",
+      "kind": "linear",
+      "start": [
+        7.87,
+        0,
+        0
+      ],
+      "end": [
+        7.87,
+        0,
+        47.0
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Unloaded spring length in mm; directly sets modeled envelope extent along +Z from 0 (compressionSpring.groovy:29-35)."
+    },
+    {
+      "key": "od",
+      "kind": "leader",
+      "start": [
+        7.87,
+        0,
+        23.5
+      ],
+      "views": [
+        "front",
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal outside diameter in mm; modeled annular envelope diameter is od+0.5 mm due to printerOffset (compressionSpring.groovy:20,29-35)."
+    },
+    {
+      "key": "id",
+      "kind": "leader",
+      "start": [
+        2.85,
+        0,
+        47.0
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal inside diameter in mm; modeled bore diameter is id-0.5 mm due to printerOffset (compressionSpring.groovy:20,29-35)."
+    }
+  ]
+}

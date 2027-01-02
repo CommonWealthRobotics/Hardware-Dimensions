@@ -1,0 +1,95 @@
+{
+  "type": "hobbyServoHorn",
+  "size": "tproSG90_1",
+  "scriptGit": "https://gist.github.com/0c31993200bb48a12613ce9b48a29b22.git",
+  "scriptFile": "servoHorn.groovy",
+  "notes": [
+    "servoHorn.groovy:31-33 adds half printerOffset (default 0.5 mm) to tip radius, base radius and arm length. Lines 55-68 rotate the arm toward +Y, add a hub, flip about Y and align minimum Z to zero. Nominal diameters use leaders to avoid labeling clearance-adjusted spans as exact values."
+  ],
+  "dimensions": [
+    {
+      "key": "hornBaseDiameter",
+      "kind": "leader",
+      "start": [
+        3.7,
+        0,
+        2
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal hub diameter 6.9 mm; default rendered diameter is 7.4 mm."
+    },
+    {
+      "key": "hornTipDiameter",
+      "kind": "leader",
+      "start": [
+        0,
+        18.45,
+        4.3
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal tip diameter 3.9 mm; default effective diameter is 4.4 mm."
+    },
+    {
+      "key": "hornLength",
+      "kind": "leader",
+      "start": [
+        0,
+        16.25,
+        4.3
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Arm tip centre is 16.25 mm from hub axis after default clearance; nominal length is 16 mm."
+    },
+    {
+      "key": "hornThickness",
+      "kind": "linear",
+      "start": [
+        0,
+        8,
+        2.4
+      ],
+      "end": [
+        0,
+        8,
+        6.2
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Thin arm Z thickness; hub is 4.3 mm high."
+    },
+    {
+      "key": "numberOfHornArms",
+      "kind": "leader",
+      "start": [
+        0,
+        8,
+        6.2
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "One radial arm in this representative."
+    }
+  ]
+}

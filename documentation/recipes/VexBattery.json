@@ -1,0 +1,153 @@
+{
+  "type": "VexBattery",
+  "size": "v5_14wh",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/VexBattery.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "VexBattery.groovy:27-40 constructs a stepped two-height hull with X and Y minima at zero and no final rotation. Short section starts at Z=0; tall section occupies Y=0 through lTall.",
+    "ChamferedCylinder is an external helper absent from the linked repository; confirm its axial-height convention when executing. Bounds are used only for parameters that explicitly set full housing extents."
+  ],
+  "dimensions": [
+    {
+      "key": "w",
+      "kind": "linear",
+      "start": [
+        "minX",
+        "midY",
+        "midZ"
+      ],
+      "end": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:25-39: full X housing width."
+    },
+    {
+      "key": "w",
+      "kind": "leader",
+      "start": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:25-39: full X housing width. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "l",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "minY",
+        "midZ"
+      ],
+      "end": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:27-31: full Y length from the short-section hull."
+    },
+    {
+      "key": "l",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:27-31: full Y length from the short-section hull. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "hTall",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "midY",
+        "minZ"
+      ],
+      "end": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:35-40: tall-section height controls the full Z span for this representative size."
+    },
+    {
+      "key": "hTall",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:35-40: tall-section height controls the full Z span for this representative size. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "lTall",
+      "kind": "linear",
+      "start": [
+        23.225,
+        0,
+        30.33
+      ],
+      "end": [
+        23.225,
+        96.11,
+        30.33
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length."
+    },
+    {
+      "key": "lTall",
+      "kind": "leader",
+      "start": [
+        23.225,
+        96.11,
+        30.33
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "VexBattery.groovy:35-39: tall-section Y length, not the total housing length. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

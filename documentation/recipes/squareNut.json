@@ -1,0 +1,52 @@
+{
+  "type": "squareNut",
+  "size": "M3",
+  "scriptGit": "https://github.com/madhephaestus/squareNut.git",
+  "scriptFile": "squareNut.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        -2.75,
+        0,
+        1.8
+      ],
+      "end": [
+        2.75,
+        0,
+        1.8
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Square side length in mm along both X and Y, centered in XY; printerOffset is added (default 0); solid block without bore (squareNut.groovy:37-42)."
+    },
+    {
+      "key": "height",
+      "kind": "linear",
+      "start": [
+        2.75,
+        2.75,
+        0
+      ],
+      "end": [
+        2.75,
+        2.75,
+        1.8
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Block thickness in mm along +Z from 0; printerOffset is added (default 0) (squareNut.groovy:38-42)."
+    }
+  ]
+}

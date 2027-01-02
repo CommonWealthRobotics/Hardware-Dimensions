@@ -1,0 +1,124 @@
+{
+  "type": "vexLchannel",
+  "size": "Aluminum 5",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/Lchannel.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Lchannel.groovy:26 reads holeCountHeight but line 63 copies the width-controlled base for the side; height is ignored.",
+    "Lchannel.groovy:63-70 rotates the mirrored side toward negative Z, then translates X by -6.35 and Y by -7.4609 mm. The base runs Y=thickness-7.4609 through holeCountWidth*12.7-7.4609.",
+    "Catalog size 3x3x25_Aluminum stores holeCountLength=35; the numeric configuration, not the name, controls geometry.",
+    "Count labels remain counts; the dimension endpoints encode the converted millimeter span."
+  ],
+  "dimensions": [
+    {
+      "key": "holeCountLength",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        -5.8607,
+        1.6002
+      ],
+      "end": [
+        57.15,
+        -5.8607,
+        1.6002
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Lchannel.groovy:22-28,69-70: 5 stations give 63.5 mm overall X span; the label is a count.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountLength",
+      "kind": "leader",
+      "start": [
+        57.15,
+        -5.8607,
+        1.6002
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "count",
+      "explanation": "Lchannel.groovy:22-28,69-70: 5 stations give 63.5 mm overall X span; the label is a count. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        -5.8607,
+        1.6002
+      ],
+      "end": [
+        -6.35,
+        5.2391,
+        1.6002
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Lchannel.groovy:28,64,69-70: 1 rows control this base-plate Y span of 11.0998 mm, not 1 mm. This excludes the corner and side thickness.",
+      "prefix": "Base rows: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "leader",
+      "start": [
+        -6.35,
+        5.2391,
+        1.6002
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "count",
+      "explanation": "Lchannel.groovy:28,64,69-70: 1 rows control this base-plate Y span of 11.0998 mm, not 1 mm. This excludes the corner and side thickness. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Base rows: "
+    },
+    {
+      "key": "thickness",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        5.2391,
+        0
+      ],
+      "end": [
+        -6.35,
+        5.2391,
+        1.6002
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Lchannel.groovy:28-29,64: base Z thickness, not total channel height."
+    },
+    {
+      "key": "thickness",
+      "kind": "leader",
+      "start": [
+        -6.35,
+        5.2391,
+        1.6002
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Lchannel.groovy:28-29,64: base Z thickness, not total channel height. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

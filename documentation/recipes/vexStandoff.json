@@ -1,0 +1,83 @@
+{
+  "type": "vexStandoff",
+  "size": "0.5 inch",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/standoff.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Catalog width and diameter are deliberately shown only as discrepancy leaders. Do not use these labels as measured model dimensions."
+  ],
+  "dimensions": [
+    {
+      "key": "length",
+      "kind": "linear",
+      "start": [
+        3.575,
+        0,
+        0
+      ],
+      "end": [
+        3.575,
+        0,
+        12.7
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "standoff.groovy:16-21: only catalog length affects geometry, giving a 12.7 mm Z extrusion."
+    },
+    {
+      "key": "length",
+      "kind": "leader",
+      "start": [
+        3.575,
+        0,
+        12.7
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "standoff.groovy:16-21: only catalog length affects geometry, giving a 12.7 mm Z extrusion. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "width",
+      "kind": "leader",
+      "start": [
+        3.575,
+        0,
+        6.35
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "standoff.groovy:17,20: listed width 6.35 mm is ignored; actual six-sided cylinder uses a 7.15 mm vertex-circle diameter. This leader is a catalog discrepancy, not a measured 6.35 mm span.",
+      "prefix": "Ignored catalog width: "
+    },
+    {
+      "key": "diameter",
+      "kind": "leader",
+      "start": [
+        1.875,
+        0,
+        12.7
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "standoff.groovy:18,21: listed bore diameter 4.15 mm is ignored; generated bore diameter is 3.75 mm. No dimension line claims the catalog value is modeled.",
+      "prefix": "Ignored catalog bore: "
+    }
+  ]
+}

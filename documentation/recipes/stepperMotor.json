@@ -1,0 +1,153 @@
+{
+  "type": "stepperMotor",
+  "size": "GenericNEMA17",
+  "scriptGit": "https://gist.github.com/cb9e4207e37668c776eaae643701f92c.git",
+  "scriptFile": "nemaStepper.groovy",
+  "notes": [
+    "nemaStepper.groovy:45-65 builds a square case below Z=0 and a front flange above it. Linked dShaft/5mm provides the shaft; shaftLength and shaftDiameter are read but unused. Lines 62-64 subtract the shaft bounding box shifted by mountScrew.maxZ, truncating the shaft. dShaft.groovy:12-28 applies printerOffset; capScrew.groovy:27-52 supplies four screws with shared Bolt Length set to 5 mm."
+  ],
+  "dimensions": [
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        -21.15,
+        0,
+        -24
+      ],
+      "end": [
+        21.15,
+        0,
+        -24
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Square case X width; Y width is identical."
+    },
+    {
+      "key": "length",
+      "kind": "linear",
+      "start": [
+        21.15,
+        0,
+        -48
+      ],
+      "end": [
+        21.15,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case length below front face."
+    },
+    {
+      "key": "mountSpacing",
+      "kind": "linear",
+      "start": [
+        -15.5,
+        15.5,
+        0
+      ],
+      "end": [
+        15.5,
+        15.5,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "X spacing of the upper mounting screw pair."
+    },
+    {
+      "key": "mountSpacing",
+      "kind": "linear",
+      "start": [
+        15.5,
+        -15.5,
+        0
+      ],
+      "end": [
+        15.5,
+        15.5,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Y spacing of the right mounting screw pair."
+    },
+    {
+      "key": "flangeDiameter",
+      "kind": "linear",
+      "start": [
+        -11,
+        0,
+        2
+      ],
+      "end": [
+        11,
+        0,
+        2
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Front locating flange diameter."
+    },
+    {
+      "key": "flangeHeight",
+      "kind": "linear",
+      "start": [
+        11,
+        0,
+        0
+      ],
+      "end": [
+        11,
+        0,
+        2
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Flange axial height."
+    },
+    {
+      "key": "mountScrew",
+      "kind": "leader",
+      "start": [
+        15.5,
+        15.5,
+        0
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Four corner cap screws."
+    }
+  ]
+}

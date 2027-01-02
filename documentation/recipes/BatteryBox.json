@@ -1,0 +1,69 @@
+{
+  "type": "BatteryBox",
+  "size": "AA_4Pack",
+  "scriptGit": "https://github.com/madhephaestus/BatteryBoxCadGenerator.git",
+  "scriptFile": "BatteryBox.groovy",
+  "notes": [
+    "BatteryBox.groovy:27-36 creates a centred box with Z height height+1 and a 2 mm lip beyond negative Y. Nominal height is not an overall extent."
+  ],
+  "dimensions": [
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        -50,
+        0,
+        9.25
+      ],
+      "end": [
+        50,
+        0,
+        9.25
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Main case X width, excluding no additional side features."
+    },
+    {
+      "key": "length",
+      "kind": "linear",
+      "start": [
+        50,
+        -25.5,
+        0
+      ],
+      "end": [
+        50,
+        25.5,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Main case Y length; the lip at Y=-27.5 is excluded."
+    },
+    {
+      "key": "height",
+      "kind": "leader",
+      "start": [
+        50,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal height is 17.5 mm; actual main case height is 18.5 mm including the hard-coded lip allowance."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "type": "encoder",
+  "size": "AMT102_V",
+  "scriptGit": "https://github.com/madhephaestus/encoderCadGenerator.git",
+  "scriptFile": "encoder.groovy",
+  "notes": [
+    "encoder.groovy:32-45 places case X edges at -28.04 and +15.34 mm. Wing screws are positive solids at Y=+/-23.0125 mm. Hole is subtracted at origin. capScrew.groovy:27-52 uses shared Bolt Length, set here to 10 mm."
+  ],
+  "dimensions": [
+    {
+      "key": "bodyX",
+      "kind": "linear",
+      "start": [
+        -28.04,
+        0,
+        9
+      ],
+      "end": [
+        15.34,
+        0,
+        9
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Case X length."
+    },
+    {
+      "key": "bodyY",
+      "kind": "linear",
+      "start": [
+        -20,
+        -14.3,
+        9
+      ],
+      "end": [
+        -20,
+        14.3,
+        9
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case Y width."
+    },
+    {
+      "key": "bodyZ",
+      "kind": "linear",
+      "start": [
+        -28.04,
+        0,
+        0
+      ],
+      "end": [
+        -28.04,
+        0,
+        9
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case height."
+    },
+    {
+      "key": "shaftDiameter",
+      "kind": "linear",
+      "start": [
+        -4,
+        0,
+        9
+      ],
+      "end": [
+        4,
+        0,
+        9
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Through-hole diameter."
+    },
+    {
+      "key": "diameterOfWingsBoltHole",
+      "kind": "linear",
+      "start": [
+        0,
+        -23.0125,
+        5
+      ],
+      "end": [
+        0,
+        23.0125,
+        5
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Wing bolt centre spacing, not hole diameter."
+    },
+    {
+      "key": "wingsZ",
+      "kind": "linear",
+      "start": [
+        4.5,
+        20,
+        0
+      ],
+      "end": [
+        4.5,
+        20,
+        5
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Wing thickness away from housing."
+    }
+  ]
+}

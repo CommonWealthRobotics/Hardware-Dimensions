@@ -1,0 +1,153 @@
+{
+  "type": "VexWireless",
+  "size": "v5_Vexnet",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/VexWireless.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "VexWireless.groovy:43 rotates 180 degrees about Y, centers X, brings minZ to zero and translates Y by -35.19 mm. Final X is +/-wValue/2; short-section Z starts at hTall-hShort, not at zero.",
+    "ChamferedCylinder is an external helper absent from the linked repository; confirm its axial-height convention when executing. Bounds are used only for parameters that explicitly set full housing extents."
+  ],
+  "dimensions": [
+    {
+      "key": "wValue",
+      "kind": "linear",
+      "start": [
+        "minX",
+        "midY",
+        "midZ"
+      ],
+      "end": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:25-39: full X housing width."
+    },
+    {
+      "key": "wValue",
+      "kind": "leader",
+      "start": [
+        "maxX",
+        "midY",
+        "midZ"
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:25-39: full X housing width. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "l",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "minY",
+        "midZ"
+      ],
+      "end": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull."
+    },
+    {
+      "key": "l",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "maxY",
+        "midZ"
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:27-31: full Y length from the short-section hull. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "hTall",
+      "kind": "linear",
+      "start": [
+        "midX",
+        "midY",
+        "minZ"
+      ],
+      "end": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size."
+    },
+    {
+      "key": "hTall",
+      "kind": "leader",
+      "start": [
+        "midX",
+        "midY",
+        "maxZ"
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:35-40: tall-section height controls the full Z span for this representative size. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "lTall",
+      "kind": "linear",
+      "start": [
+        0,
+        -35.19,
+        0
+      ],
+      "end": [
+        0,
+        7.810000000000002,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation."
+    },
+    {
+      "key": "lTall",
+      "kind": "leader",
+      "start": [
+        0,
+        7.810000000000002,
+        0
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "VexWireless.groovy:35-43: tall-section Y span after the -35.19 mm translation. This section becomes the low-Z side after rotation. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

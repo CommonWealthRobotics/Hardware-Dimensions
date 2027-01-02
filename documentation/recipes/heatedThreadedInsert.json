@@ -1,0 +1,52 @@
+{
+  "type": "heatedThreadedInsert",
+  "size": "8#32",
+  "scriptGit": "https://github.com/madhephaestus/heatedThreadedInsertCadGenerator.git",
+  "scriptFile": "heatedThreadedInsert.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -3.16,
+        0,
+        6.35
+      ],
+      "end": [
+        3.16,
+        0,
+        6.35
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Outside cylinder diameter in mm in XY; solid envelope with no bore, threads or knurling (heatedThreadedInsert.groovy:10-15).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "installLength",
+      "kind": "linear",
+      "start": [
+        3.16,
+        0,
+        0
+      ],
+      "end": [
+        3.16,
+        0,
+        6.35
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Installation length in mm along +Z from 0; cylinder height (heatedThreadedInsert.groovy:11-15)."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "steelPin",
+  "size": "2x10mm",
+  "scriptGit": "https://github.com/madhephaestus/steelPinCadGenerator.git",
+  "scriptFile": "steelPin.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "pinDiameter",
+      "kind": "linear",
+      "start": [
+        -1.0,
+        0,
+        5.0
+      ],
+      "end": [
+        1.0,
+        0,
+        5.0
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Smooth cylinder diameter in mm in XY (steelPin.groovy:31-32).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "pinLength",
+      "kind": "linear",
+      "start": [
+        1.0,
+        0,
+        -5.0
+      ],
+      "end": [
+        1.0,
+        0,
+        5.0
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Cylinder length in mm along Z, centered at z=0 (steelPin.groovy:31-32)."
+    }
+  ]
+}

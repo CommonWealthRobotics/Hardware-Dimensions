@@ -1,0 +1,105 @@
+{
+  "type": "brushlessMotor",
+  "size": "TL2955",
+  "scriptGit": "https://github.com/madhephaestus/brushlessMotorCadGenerator.git",
+  "scriptFile": "brushlessMotor.groovy",
+  "notes": [
+    "brushlessMotor.groovy:25-39 unions a cylinder and underside cap screws. Rotor spacings and linked shaft identifiers do not add rotor or shaft geometry. capScrew.groovy:27-52 uses global parameter state; motor sets Bolt Length to 5 mm."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -22.25,
+        0,
+        13
+      ],
+      "end": [
+        22.25,
+        0,
+        13
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Motor cylinder diameter."
+    },
+    {
+      "key": "height",
+      "kind": "linear",
+      "start": [
+        22.25,
+        0,
+        0
+      ],
+      "end": [
+        22.25,
+        0,
+        13
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Cylinder height, excluding underside screws."
+    },
+    {
+      "key": "statorBoltSpacing",
+      "kind": "linear",
+      "start": [
+        -9.5,
+        0,
+        0
+      ],
+      "end": [
+        9.5,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Opposite stator screw centre spacing."
+    },
+    {
+      "key": "statorNumberOfBolts",
+      "kind": "leader",
+      "start": [
+        9.5,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "Four equally spaced underside screws."
+    },
+    {
+      "key": "boltSize",
+      "kind": "leader",
+      "start": [
+        0,
+        9.5,
+        0
+      ],
+      "views": [
+        "left",
+        "isometric"
+      ],
+      "unit": "",
+      "explanation": "Mount screw size; generator fixes Bolt Length at 5 mm."
+    }
+  ]
+}

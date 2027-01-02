@@ -1,0 +1,122 @@
+{
+  "type": "vexFlatSheet",
+  "size": "Steel 1x5",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/OneByFlatSheet.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Count labels report catalog row/station counts; numeric endpoints show actual millimeter spans. Full X span is count*12.7, full Y span is count*12.7-thickness.",
+    "OneByFlatSheet.groovy:54-56 shifts both X and Y by -5.63045 mm; the first Y-hole center is not necessarily at Y=0 because width also subtracts thickness."
+  ],
+  "dimensions": [
+    {
+      "key": "holeCountLength",
+      "kind": "linear",
+      "start": [
+        -5.63045,
+        -5.63045,
+        1.1684
+      ],
+      "end": [
+        57.869550000000004,
+        -5.63045,
+        1.1684
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "OneByFlatSheet.groovy:21-27,54-56: 5 stations at 12.7 mm pitch give 63.5 mm full X span. Label is a count, not a millimeter value.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountLength",
+      "kind": "leader",
+      "start": [
+        57.869550000000004,
+        -5.63045,
+        1.1684
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "count",
+      "explanation": "OneByFlatSheet.groovy:21-27,54-56: 5 stations at 12.7 mm pitch give 63.5 mm full X span. Label is a count, not a millimeter value. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "X stations: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "linear",
+      "start": [
+        -5.63045,
+        -5.63045,
+        1.1684
+      ],
+      "end": [
+        -5.63045,
+        5.9011499999999995,
+        1.1684
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "OneByFlatSheet.groovy:24-26: 1 rows give 11.5316 mm Y width after subtracting thickness. Label is a count, not millimeters.",
+      "prefix": "Y rows: "
+    },
+    {
+      "key": "holeCountWidth",
+      "kind": "leader",
+      "start": [
+        -5.63045,
+        5.9011499999999995,
+        1.1684
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "count",
+      "explanation": "OneByFlatSheet.groovy:24-26: 1 rows give 11.5316 mm Y width after subtracting thickness. Label is a count, not millimeters. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Y rows: "
+    },
+    {
+      "key": "thickness",
+      "kind": "linear",
+      "start": [
+        -5.63045,
+        -5.63045,
+        0
+      ],
+      "end": [
+        -5.63045,
+        -5.63045,
+        1.1684
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "OneByFlatSheet.groovy:26-27: actual Z sheet thickness."
+    },
+    {
+      "key": "thickness",
+      "kind": "leader",
+      "start": [
+        -5.63045,
+        -5.63045,
+        1.1684
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "OneByFlatSheet.groovy:26-27: actual Z sheet thickness. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

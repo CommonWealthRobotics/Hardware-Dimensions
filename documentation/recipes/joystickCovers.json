@@ -1,0 +1,76 @@
+{
+  "type": "joystickCovers",
+  "size": "nintendoSwitch",
+  "scriptGit": "https://github.com/JansenSmith/joystickCoversCadGenerator.git",
+  "scriptFile": "joystickCovers.groovy",
+  "notes": [
+    "joystickCovers.groovy:43-75 computes a spherical pad, not a simple cylindrical cap. innerRadius is used as arc length; outerRadius is unused. The implicit Groovy return is the pad assignment at lines 72-75. Foot Curvature defaults to 10 mm but its declared range starts at 2*pi*16.5, so verify parameter clamping before rendering. Anchors assume the requested 10 mm curvature survives unchanged and the final minimum Z is d-3.5 before alignment."
+  ],
+  "dimensions": [
+    {
+      "key": "materialThickness",
+      "kind": "leader",
+      "start": [
+        0,
+        0,
+        9.06622339046304
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Radial construction shell thickness is 2 mm, not overall height."
+    },
+    {
+      "key": "ballRadius",
+      "kind": "leader",
+      "start": [
+        0,
+        0,
+        9.06622339046304
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal curvature sphere radius is 10 mm; outer pad radius is ballRadius-height/6+materialThickness."
+    },
+    {
+      "key": "innerRadius",
+      "kind": "leader",
+      "start": [
+        0,
+        0,
+        9.06622339046304
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "16.5 mm arc-length input controls the trimming angle, not a measurable bore radius."
+    },
+    {
+      "key": "height",
+      "kind": "leader",
+      "start": [
+        0,
+        0,
+        9.06622339046304
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "6.75 mm input sets capThickness=height/3; it does not equal the final Z extent."
+    }
+  ]
+}

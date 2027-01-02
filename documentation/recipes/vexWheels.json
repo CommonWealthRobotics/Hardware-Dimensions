@@ -1,0 +1,84 @@
+{
+  "type": "vexWheels",
+  "size": "4inchStandard",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/Wheels.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Wheels.groovy:18-21 disables round-edge generation; tireWidth is never consumed. All sizes use a square 3.6 mm axle opening (lines 45-51), including round and omni names. Catalog inch names are not authoritative model dimensions."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -51.77,
+        0,
+        10.79
+      ],
+      "end": [
+        51.77,
+        0,
+        10.79
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Wheels.groovy:23-27: diameter of the 40-facet body in XY, 103.54 mm.",
+      "prefix": "Diameter: "
+    },
+    {
+      "key": "diameter",
+      "kind": "leader",
+      "start": [
+        51.77,
+        0,
+        10.79
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Wheels.groovy:23-27: diameter of the 40-facet body in XY, 103.54 mm. End-on view uses a leader rather than a collapsed dimension line.",
+      "prefix": "Diameter: "
+    },
+    {
+      "key": "totalHeight",
+      "kind": "linear",
+      "start": [
+        51.77,
+        0,
+        0
+      ],
+      "end": [
+        51.77,
+        0,
+        21.58
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Wheels.groovy:23-27: axial thickness along Z, 21.58 mm."
+    },
+    {
+      "key": "totalHeight",
+      "kind": "leader",
+      "start": [
+        51.77,
+        0,
+        21.58
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Wheels.groovy:23-27: axial thickness along Z, 21.58 mm. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

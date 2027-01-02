@@ -1,0 +1,137 @@
+{
+  "type": "microMetalMotor",
+  "size": "298_to_one_3056_encoder",
+  "scriptGit": "https://github.com/madhephaestus/microMetalMotorCadGenerator.git",
+  "scriptFile": "microMetalMotor.groovy",
+  "notes": [
+    "microMetalMotor.groovy:49-64 builds a case below Z=0, two positive cap screws above, and an encoder block at Z=-36 to -26. Output shaft is not included. capScrew.groovy:27-52 provides mount screws with shared Bolt Length set to 3 mm."
+  ],
+  "dimensions": [
+    {
+      "key": "xDimention",
+      "kind": "linear",
+      "start": [
+        -5,
+        0,
+        -13
+      ],
+      "end": [
+        5,
+        0,
+        -13
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case X width."
+    },
+    {
+      "key": "yDimention",
+      "kind": "linear",
+      "start": [
+        5,
+        -6,
+        -13
+      ],
+      "end": [
+        5,
+        6,
+        -13
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case Y width."
+    },
+    {
+      "key": "zDimention",
+      "kind": "linear",
+      "start": [
+        5,
+        0,
+        -26
+      ],
+      "end": [
+        5,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case axial length."
+    },
+    {
+      "key": "xEncoder",
+      "kind": "linear",
+      "start": [
+        -15,
+        0,
+        -36
+      ],
+      "end": [
+        15,
+        0,
+        -36
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Encoder block X width."
+    },
+    {
+      "key": "zEncoder",
+      "kind": "linear",
+      "start": [
+        15,
+        0,
+        -36
+      ],
+      "end": [
+        15,
+        0,
+        -26
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Encoder block depth below case."
+    },
+    {
+      "key": "boltDistanceFromShaft",
+      "kind": "linear",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        0,
+        4.5,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Shaft axis to positive Y mounting screw centre."
+    }
+  ]
+}

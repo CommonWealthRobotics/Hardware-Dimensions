@@ -1,0 +1,128 @@
+{
+  "type": "roundMotor",
+  "size": "WPI-gb37y3530-50en",
+  "scriptGit": "https://github.com/madhephaestus/RoundMotorVitamin.git",
+  "scriptFile": "roundMotor.groovy",
+  "notes": [
+    "roundMotor.groovy:26-29 reads config[shaftType], which is config.dShaft; the data instead supplies dshaft and shaftSize. Rendering may fail until this upstream mismatch is handled; no CAD script or size data was changed. Intended final frame from lines 65-73 has shaft axis at XY=0 and case centre Y=7. Coordinates below describe that source-defined frame with default printerOffset=0.25 mm. MotorBodyRadius is actually a diameter."
+  ],
+  "dimensions": [
+    {
+      "key": "bodyLength",
+      "kind": "linear",
+      "start": [
+        0,
+        7,
+        -75
+      ],
+      "end": [
+        0,
+        7,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Axial case length."
+    },
+    {
+      "key": "motorBodyRadius",
+      "kind": "leader",
+      "start": [
+        0,
+        25.75,
+        -30
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal 37 mm diameter is rendered with radius 18.75 mm; tessellation may reduce axis-aligned extrema."
+    },
+    {
+      "key": "shaftCenterOffset",
+      "kind": "linear",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        0,
+        7,
+        0
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Shaft axis to case centre along final Y."
+    },
+    {
+      "key": "shaftCollarDiameter",
+      "kind": "leader",
+      "start": [
+        6.25,
+        0,
+        3
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal 12 mm collar diameter is rendered as 12.5 mm."
+    },
+    {
+      "key": "shaftCollarHeight",
+      "kind": "linear",
+      "start": [
+        6.25,
+        0,
+        0
+      ],
+      "end": [
+        6.25,
+        0,
+        6
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Collar Z height."
+    },
+    {
+      "key": "boltHolePatternDiameter",
+      "kind": "linear",
+      "start": [
+        -15.5,
+        7,
+        0
+      ],
+      "end": [
+        15.5,
+        7,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Opposing bolt axes on the 31 mm case-centred pattern."
+    }
+  ]
+}

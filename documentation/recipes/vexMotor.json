@@ -1,0 +1,154 @@
+{
+  "type": "vexMotor",
+  "size": "v5_11w",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/Motor.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "Motor.groovy:36-40 builds a hulled pad using postDiamTop only; postInset and postDiamBottom are read but never used.",
+    "Motor.groovy:42-44 adds a round 7.2 mm diameter axle with a separate Axle Length parameter defaulting to 50.8 mm; shaftType and shaftSize do not control this geometry.",
+    "Model Z runs from -14.8-sizeZ for the case to 36 mm for the default axle. Avoid using total model bounds to label sizeZ."
+  ],
+  "dimensions": [
+    {
+      "key": "sizeX",
+      "kind": "linear",
+      "start": [
+        -16.5,
+        0,
+        -43.455
+      ],
+      "end": [
+        16.5,
+        0,
+        -43.455
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:19,29-33: 33 mm case width, not a post or axle diameter."
+    },
+    {
+      "key": "sizeX",
+      "kind": "leader",
+      "start": [
+        16.5,
+        0,
+        -43.455
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:19,29-33: 33 mm case width, not a post or axle diameter. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "sizeY",
+      "kind": "linear",
+      "start": [
+        0,
+        -41.04,
+        -43.455
+      ],
+      "end": [
+        0,
+        16.26,
+        -43.455
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:20,29-33: 57.3 mm case Y span positioned using axleInset."
+    },
+    {
+      "key": "sizeY",
+      "kind": "leader",
+      "start": [
+        0,
+        16.26,
+        -43.455
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:20,29-33: 57.3 mm case Y span positioned using axleInset. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "sizeZ",
+      "kind": "linear",
+      "start": [
+        16.5,
+        0,
+        -72.11
+      ],
+      "end": [
+        16.5,
+        0,
+        -14.8
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:21,27-33: 57.31 mm case Z depth; axle and post are excluded."
+    },
+    {
+      "key": "sizeZ",
+      "kind": "leader",
+      "start": [
+        16.5,
+        0,
+        -14.8
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:21,27-33: 57.31 mm case Z depth; axle and post are excluded. End-on view uses a leader rather than a collapsed dimension line."
+    },
+    {
+      "key": "axleInset",
+      "kind": "linear",
+      "start": [
+        16.5,
+        0,
+        -14.8
+      ],
+      "end": [
+        16.5,
+        16.26,
+        -14.8
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:22,32-33: 16.26 mm from output-axis Y=0 to the case positive-Y edge."
+    },
+    {
+      "key": "axleInset",
+      "kind": "leader",
+      "start": [
+        16.5,
+        16.26,
+        -14.8
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Motor.groovy:22,32-33: 16.26 mm from output-axis Y=0 to the case positive-Y edge. End-on view uses a leader rather than a collapsed dimension line."
+    }
+  ]
+}

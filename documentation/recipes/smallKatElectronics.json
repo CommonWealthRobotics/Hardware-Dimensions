@@ -1,0 +1,10 @@
+{
+  "type": "smallKatElectronics",
+  "size": "motherboard",
+  "scriptGit": "https://github.com/OperationSmallKat/SmallKatElectronicsCad.git",
+  "scriptFile": "electronics.groovy",
+  "notes": [
+    "electronics.groovy:38-48 selects Battery.stl, motherboard.stl or batteryInterface.stl by variant. Line 47 contains hhttps:// rather than https://, a generation risk. Lines 49-50 centre imported mesh in X and Y only. Every size contains only price, source and mass metadata; no honest dimension key is available, so dimensions is intentionally empty."
+  ],
+  "dimensions": []
+}

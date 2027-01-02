@@ -1,0 +1,72 @@
+{
+  "type": "nut",
+  "size": "M2",
+  "scriptGit": "https://gist.github.com/cedee4d39342798ac7a88771dd91d7d6.git",
+  "scriptFile": "nutGen.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -1.0,
+        0,
+        1.6
+      ],
+      "end": [
+        1.0,
+        0,
+        1.6
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Through-bore diameter in mm about Z; smooth cylinder, no thread (nutGen.groovy:48-56).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "width",
+      "kind": "linear",
+      "start": [
+        0,
+        -2.0,
+        0.8
+      ],
+      "end": [
+        0,
+        2.0,
+        0.8
+      ],
+      "views": [
+        "top",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Hexagon across-flats width in mm along Y; six-sided cylinder circumradius width/sqrt(3), vertices on X (nutGen.groovy:48-56; Cylinder.java:247-263)."
+    },
+    {
+      "key": "height",
+      "kind": "linear",
+      "start": [
+        1.0,
+        0,
+        0
+      ],
+      "end": [
+        1.0,
+        0,
+        1.6
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Total axial height in mm along +Z from 0 (nutGen.groovy:48-56)."
+    }
+  ]
+}

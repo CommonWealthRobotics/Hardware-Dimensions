@@ -1,0 +1,49 @@
+{
+  "type": "vex_Hex_Nut_Retainer",
+  "size": "1_Post_Hex_Nut_Retainer_With_Bearing",
+  "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+  "scriptFile": "scripts/vex_Hex_Nut_Retainer.groovy",
+  "notes": [
+    "Source references are relative to VexVitaminScripts commit aef396960f03a009f24e8028727c7b4f9712468f. Coordinates are in the returned model frame; no display-layout transform is included.",
+    "vex_Hex_Nut_Retainer.groovy:37-48 hardcodes the 6 mm body height, 8.73125 mm nut size and 4.6609 mm post width; these have no catalog keys and are not labeled as editable dimensions.",
+    "Only numberOfPosts=4 selects a four-post pattern; every other value initially selects one post. Bearing-flat mode 3 replaces that plate, removes posts and suppresses the nut cavity (lines 54-85)."
+  ],
+  "dimensions": [
+    {
+      "key": "numberOfPosts",
+      "kind": "leader",
+      "start": [
+        -12.7,
+        0,
+        -1
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "vex_Hex_Nut_Retainer.groovy:49-61: one square post is centered at X=-12.7, Y=0; Z runs from -2 to 1 mm. Count label, not a length.",
+      "prefix": "Posts: "
+    },
+    {
+      "key": "numberOfBearingFlats",
+      "kind": "leader",
+      "start": [
+        12.7,
+        0,
+        6
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "count",
+      "explanation": "vex_Hex_Nut_Retainer.groovy:64-72: one added bearing at X=12.7, Y=0; this count is not a dimension in mm.",
+      "prefix": "Added bearings: "
+    }
+  ]
+}

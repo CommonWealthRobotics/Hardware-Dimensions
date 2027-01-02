@@ -1,0 +1,151 @@
+{
+  "type": "LewanSoulMotor",
+  "size": "lx_224",
+  "scriptGit": "https://github.com/madhephaestus/LewanSoulMotorCadGenerator.git",
+  "scriptFile": "LewanSoulMotor.groovy",
+  "notes": [
+    "LewanSoulMotor.groovy:67-128 leaves the shaft axis at XY=0 and case top at Z=0. Cable blocks and screw keepaways are positive solids. Top screw pattern is hard-coded to Y=-20, ignoring the calculated topHoleCenter. Bottom shaft diameter adds printerOffset, default 0.5 mm. Linked LewanSoulHorn dimensions set top head keepaway height."
+  ],
+  "dimensions": [
+    {
+      "key": "body_x",
+      "kind": "linear",
+      "start": [
+        -10.32,
+        0,
+        -20
+      ],
+      "end": [
+        10.32,
+        0,
+        -20
+      ],
+      "views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case X width, excluding side cable blocks."
+    },
+    {
+      "key": "body_y",
+      "kind": "linear",
+      "start": [
+        0,
+        -30.18,
+        -20
+      ],
+      "end": [
+        0,
+        10.32,
+        -20
+      ],
+      "views": [
+        "top",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case Y length."
+    },
+    {
+      "key": "body_z",
+      "kind": "linear",
+      "start": [
+        -10.32,
+        0,
+        -40.5
+      ],
+      "end": [
+        -10.32,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Case depth below mounting face."
+    },
+    {
+      "key": "shoulderDiameter",
+      "kind": "linear",
+      "start": [
+        -6.5,
+        0,
+        1.5
+      ],
+      "end": [
+        6.5,
+        0,
+        1.5
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Top shoulder diameter."
+    },
+    {
+      "key": "shoulderHeight",
+      "kind": "linear",
+      "start": [
+        6.5,
+        0,
+        0
+      ],
+      "end": [
+        6.5,
+        0,
+        1.5
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Top shoulder height."
+    },
+    {
+      "key": "bottomSquareMountHoleSize",
+      "kind": "linear",
+      "start": [
+        -7.5,
+        -27.5,
+        -40.5
+      ],
+      "end": [
+        7.5,
+        -27.5,
+        -40.5
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Bottom screw-centre X spacing."
+    },
+    {
+      "key": "bottomShaftDiameter",
+      "kind": "leader",
+      "start": [
+        3.25,
+        0,
+        -44
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal 6 mm shaft is rendered with 6.5 mm clearance diameter."
+    }
+  ]
+}

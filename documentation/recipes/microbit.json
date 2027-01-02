@@ -1,0 +1,255 @@
+{
+  "type": "microbit",
+  "size": "joystickBitV2Kit",
+  "scriptGit": "https://github.com/madhephaestus/microbitCadGenerator.git",
+  "scriptFile": "microbit.groovy",
+  "notes": [
+    "microbit.groovy:6-24 dispatches joystickBitV2Kit to joystickBitV2Kit.groovy and elecfreak to wukong.groovy; run through BowlerStudio so getFileEngineRunByName resolves the module. All variants were reviewed.",
+    "joystickBitV2Kit.groovy:48-77 traces and scales PCB/grip outlines; XY origin is the PCB centre, PCB underside is Z=0. No final rotation or recentering occurs.",
+    "joystickBitV2Kit.groovy:91-134 defines hole centres, front and rear plate Z levels and fixed-size mounting screw geometry. Hole diameters may be obscured by screw solids, so callouts use screw centres instead.",
+    "joystickBitV2Kit.groovy:137-159 defines the joystick, four buttons and installed micro:bit. Lines 190-209 build the connector and estimated rear battery holder; battery cells are not modeled.",
+    "Controller dimensions include photo-derived estimates; modelNotes and dimensionSource retain provenance. This is an assembly envelope, not manufacturing-grade geometry.",
+    "wukong.groovy:6-13 uses only hard-coded dimensions for the older elecfreak variant; its catalog fields are mass/price/source metadata only."
+  ],
+  "dimensions": [
+    {
+      "key": "overallWidth",
+      "kind": "linear",
+      "start": [
+        -69.05,
+        -30,
+        4.6
+      ],
+      "end": [
+        69.05,
+        -30,
+        4.6
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Maximum X span of the two front grip plates at Y=-30; excludes no wider parts."
+    },
+    {
+      "key": "upperHoleSpacing",
+      "kind": "linear",
+      "start": [
+        -31.2,
+        20.11,
+        4.6
+      ],
+      "end": [
+        31.2,
+        20.11,
+        4.6
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Upper mounting screw centre spacing; holes continue through both grip plates and PCB."
+    },
+    {
+      "key": "lowerHoleSpacing",
+      "kind": "linear",
+      "start": [
+        -33.3,
+        -18.32,
+        4.6
+      ],
+      "end": [
+        33.3,
+        -18.32,
+        4.6
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Lower mounting screw centre spacing."
+    },
+    {
+      "key": "joystickOpening",
+      "kind": "linear",
+      "start": [
+        -50,
+        0,
+        4.6
+      ],
+      "end": [
+        -29,
+        0,
+        4.6
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Rounded-square opening X width through front left grip; smaller joystick base leaves a clearance gap."
+    },
+    {
+      "key": "microbitWidth",
+      "kind": "linear",
+      "start": [
+        -25.8,
+        3.78,
+        7.1
+      ],
+      "end": [
+        25.8,
+        3.78,
+        7.1
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Installed micro:bit board X width at its middle Y, not entire controller width."
+    },
+    {
+      "key": "pcbThickness",
+      "kind": "linear",
+      "start": [
+        54.805,
+        -9,
+        0
+      ],
+      "end": [
+        54.805,
+        -9,
+        1.6
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "PCB Z thickness at positive X outline extreme."
+    },
+    {
+      "key": "gripPlateThickness",
+      "kind": "linear",
+      "start": [
+        -69.05,
+        -30,
+        1.6
+      ],
+      "end": [
+        -69.05,
+        -30,
+        4.6
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "One front grip plate thickness; rear plates lie between Z=-3 and 0."
+    },
+    {
+      "key": "joystickBaseHeight",
+      "kind": "linear",
+      "start": [
+        -48.75,
+        0,
+        1.6
+      ],
+      "end": [
+        -48.75,
+        0,
+        7.6
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Joystick base height above PCB; front grip occludes its lower part."
+    },
+    {
+      "key": "joystickStemHeight",
+      "kind": "linear",
+      "start": [
+        -36.7,
+        0,
+        7.6
+      ],
+      "end": [
+        -36.7,
+        0,
+        10.6
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Stem height above the base to underside of the tapered cap."
+    },
+    {
+      "key": "batteryHolderDepth",
+      "kind": "linear",
+      "start": [
+        26.5,
+        0,
+        -13.5
+      ],
+      "end": [
+        26.5,
+        0,
+        0
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Rear holder external depth; holder is behind the PCB."
+    },
+    {
+      "key": "batteryHolderWidth",
+      "kind": "linear",
+      "start": [
+        -26.5,
+        0,
+        -13.5
+      ],
+      "end": [
+        26.5,
+        0,
+        -13.5
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Rear holder X width, not overall width."
+    },
+    {
+      "key": "connectorHeight",
+      "kind": "linear",
+      "start": [
+        29,
+        -17.8,
+        1.6
+      ],
+      "end": [
+        29,
+        -17.8,
+        10.1
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Edge connector outside wall height above PCB; slot is removed only near centre X."
+    }
+  ]
+}

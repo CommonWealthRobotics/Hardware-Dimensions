@@ -1,0 +1,93 @@
+{
+  "type": "socket",
+  "size": "3_8_in",
+  "scriptGit": "https://github.com/NotOctogonapus/socketCadGenerator.git",
+  "scriptFile": "socket.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero."
+  ],
+  "dimensions": [
+    {
+      "key": "lowerDiameterMM",
+      "kind": "linear",
+      "start": [
+        -9.5,
+        0,
+        0
+      ],
+      "end": [
+        9.5,
+        0,
+        0
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Lower solid cylinder outside diameter in mm in XY, z=0 to lowerHeightMM (socket.groovy:81-87).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "upperDiameterMM",
+      "kind": "linear",
+      "start": [
+        -7.25,
+        0,
+        23.35
+      ],
+      "end": [
+        7.25,
+        0,
+        23.35
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Upper solid cylinder outside diameter in mm in XY, starting at z=lowerHeightMM (socket.groovy:81-87).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "lowerHeightMM",
+      "kind": "linear",
+      "start": [
+        9.5,
+        0,
+        0
+      ],
+      "end": [
+        9.5,
+        0,
+        12.35
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Lower cylinder axial height in mm along +Z from 0 (socket.groovy:83-86)."
+    },
+    {
+      "key": "upperHeightMM",
+      "kind": "linear",
+      "start": [
+        7.25,
+        0,
+        12.35
+      ],
+      "end": [
+        7.25,
+        0,
+        23.35
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Upper cylinder axial height in mm from z=lowerHeightMM to lowerHeightMM+upperHeightMM (socket.groovy:84-86); no socket recess is modeled."
+    }
+  ]
+}

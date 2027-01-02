@@ -1,0 +1,68 @@
+{
+  "type": "ElecFreakShaft",
+  "size": "40mm",
+  "scriptGit": "https://github.com/madhephaestus/ElecFreakShaftCadGenerator.git",
+  "scriptFile": "ElecFreakShaft.groovy",
+  "notes": [
+    "ElecFreakShaft.groovy:26-31 intersects a 64-sided cylinder with two perpendicular strips; fin width is reduced by 0.2 mm. Inset is unused."
+  ],
+  "dimensions": [
+    {
+      "key": "diameter",
+      "kind": "linear",
+      "start": [
+        -2.425,
+        0,
+        40
+      ],
+      "end": [
+        2.425,
+        0,
+        40
+      ],
+      "views": [
+        "top",
+        "isometric",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Circumscribed diameter along the X fin."
+    },
+    {
+      "key": "lengthOfShaft",
+      "kind": "linear",
+      "start": [
+        2.425,
+        0,
+        0
+      ],
+      "end": [
+        2.425,
+        0,
+        40
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Extrusion along Z."
+    },
+    {
+      "key": "widthOfFin",
+      "kind": "leader",
+      "start": [
+        0.85,
+        1.5,
+        40
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal fin width 1.9 mm yields a 1.7 mm rendered strip."
+    }
+  ]
+}

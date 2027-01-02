@@ -1,0 +1,64 @@
+{
+  "type": "dShaft",
+  "size": "5mm",
+  "scriptGit": "https://github.com/madhephaestus/RoundMotorVitamin.git",
+  "scriptFile": "dShaft.groovy",
+  "notes": [
+    "dShaft.groovy:12-28 applies default printerOffset=0.25 mm; cylinder radius is 2.625 mm and D cutter Y depth is 4.465 mm. Thirty-sided cylinder tessellation means negative Y is not exactly -2.625; flat is anchored from cylinder minY. Use leaders for nominal cross-section dimensions."
+  ],
+  "dimensions": [
+    {
+      "key": "length",
+      "kind": "linear",
+      "start": [
+        2.625,
+        0,
+        0
+      ],
+      "end": [
+        2.625,
+        0,
+        24.1
+      ],
+      "views": [
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Axial extrusion length."
+    },
+    {
+      "key": "shaftDiameter",
+      "kind": "leader",
+      "start": [
+        2.625,
+        0,
+        12.05
+      ],
+      "views": [
+        "top",
+        "front",
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal 5 mm diameter; rendered cylinder adds 0.25 mm diametrical clearance."
+    },
+    {
+      "key": "shaftDSectionDiameter",
+      "kind": "leader",
+      "start": [
+        0,
+        1.85438035,
+        24.1
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal D depth is 4.34 mm; actual cutter depth is 4.465 mm from the faceted negative Y bound."
+    }
+  ]
+}

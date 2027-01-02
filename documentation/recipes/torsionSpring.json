@@ -1,0 +1,105 @@
+{
+  "type": "torsionSpring",
+  "size": "Torsion-9271K621",
+  "scriptGit": "https://github.com/madhephaestus/SeriesElasticActuator.git",
+  "scriptFile": "torsionSpring.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "torsionSpring.groovy:20,29-50 uses a 0.5 mm clearance offset and a solid annulus with rectangular legs, not coils. All nominal/derived fields except id use leaders, avoiding false nominal measurements of offset geometry. Count is the catalog coil count, not countable modeled turns."
+  ],
+  "dimensions": [
+    {
+      "key": "id",
+      "kind": "linear",
+      "start": [
+        -6.35,
+        0,
+        15.84
+      ],
+      "end": [
+        6.35,
+        0,
+        15.84
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Bore diameter in mm about Z; also participates in outer envelope diameter 2*od-id-wireDiameter+0.5 (torsionSpring.groovy:30-35).",
+      "prefix": "diameter "
+    },
+    {
+      "key": "od",
+      "kind": "leader",
+      "start": [
+        -12.747399999999999,
+        0,
+        7.92
+      ],
+      "views": [
+        "top"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal outside diameter in mm; envelope diameter actually equals 2*od-id-wireDiameter+0.5; also locates legs in Y (torsionSpring.groovy:20,30-48)."
+    },
+    {
+      "key": "wireDiameter",
+      "kind": "leader",
+      "start": [
+        25.4,
+        -10.1687,
+        1.24
+      ],
+      "views": [
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal wire diameter in mm; core height is wireDiameter*(numOfCoils+1); rectangular leg thickness is wireDiameter+0.5; also changes outer diameter (torsionSpring.groovy:29-38)."
+    },
+    {
+      "key": "legLength",
+      "kind": "leader",
+      "start": [
+        51.8,
+        -8.9287,
+        1.24
+      ],
+      "views": [
+        "front",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Nominal leg length in mm; each rectangular leg has actual X length legLength+1 before upper-leg rotation (torsionSpring.groovy:20,36-50)."
+    },
+    {
+      "key": "numOfCoils",
+      "kind": "leader",
+      "start": [
+        -12.747399999999999,
+        0,
+        7.92
+      ],
+      "views": [
+        "left"
+      ],
+      "unit": "count",
+      "explanation": "Dimensionless coil count; determines envelope height wireDiameter*(numOfCoils+1); no individual coils or helix are modeled (torsionSpring.groovy:29-35)."
+    },
+    {
+      "key": "deflectionAngle",
+      "kind": "leader",
+      "start": [
+        -25.9,
+        -8.928700000000003,
+        14.6
+      ],
+      "views": [
+        "top",
+        "isometric"
+      ],
+      "unit": "degrees",
+      "explanation": "Upper-leg rotation magnitude in degrees; applied as negative Z rotation after Y translation, not a simulated load deflection (torsionSpring.groovy:46-50)."
+    }
+  ]
+}

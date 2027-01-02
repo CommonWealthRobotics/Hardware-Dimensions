@@ -1,0 +1,73 @@
+{
+  "type": "timingBelt",
+  "size": "GT2",
+  "scriptGit": "https://gist.github.com/825433db965d3150de0e7a1fa8430a65.git",
+  "scriptFile": "TimingBelt.groovy",
+  "notes": [
+    "Anchors are in the final returned CAD frame, in mm; default runtime parameters assumed. Geometry was checked against source, not executed or rendered.",
+    "Primitive evidence: JCSG Cylinder.java:140-201 starts scalar-height cylinders at z=0 along +Z; Cylinder.java:247-263 places a polygon vertex on +X; CSG.java:634-685 shifts the named min/max face to zero.",
+    "TimingBelt.groovy:24-25,40-57: runtime width=6.2 mm, length=40 mm; backing spans x=0..40, y=-3.1..3.1, z=0..height-toothHeight. GT2 has multiple teeth; pitch anchors are matching tooth-top centers."
+  ],
+  "dimensions": [
+    {
+      "key": "pitch",
+      "kind": "linear",
+      "start": [
+        0.3333333333333333,
+        0,
+        1.38
+      ],
+      "end": [
+        2.3333333333333335,
+        0,
+        1.38
+      ],
+      "views": [
+        "top",
+        "front"
+      ],
+      "unit": "mm",
+      "explanation": "Tooth repeat spacing in mm along +X; tooth length is pitch/3 and count is integer(runtime belt length/pitch) (TimingBelt.groovy:40-57)."
+    },
+    {
+      "key": "height",
+      "kind": "linear",
+      "start": [
+        0.3333333333333333,
+        0,
+        0
+      ],
+      "end": [
+        0.3333333333333333,
+        0,
+        1.38
+      ],
+      "views": [
+        "front",
+        "left"
+      ],
+      "unit": "mm",
+      "explanation": "Overall belt thickness in mm along +Z from 0 when at least one tooth is generated; backing thickness is height-toothHeight (TimingBelt.groovy:41-57)."
+    },
+    {
+      "key": "toothHeight",
+      "kind": "linear",
+      "start": [
+        0.6666666666666666,
+        0,
+        0.6299999999999999
+      ],
+      "end": [
+        0.6666666666666666,
+        0,
+        1.38
+      ],
+      "views": [
+        "left",
+        "isometric"
+      ],
+      "unit": "mm",
+      "explanation": "Rectangular tooth height in mm along Z above backing z=height-toothHeight (TimingBelt.groovy:41-55)."
+    }
+  ]
+}
