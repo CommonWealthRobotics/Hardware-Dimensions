@@ -1,7 +1,7 @@
 {
   "GenericNEMA11": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "mountScrew": "M3",
@@ -29,7 +29,7 @@
   },
   "GenericNEMA14": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 1.6112833079717342e-09,
     "MaxTorqueNewtonmeters": 0.098,
     "mountScrew": "M3",
@@ -52,7 +52,7 @@
   },
   "GenericNEMA17": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 8.176088448482885e-09,
     "MaxTorqueNewtonmeters": 0.3108,
     "mountScrew": "M3",
@@ -75,7 +75,7 @@
   },
   "Pololu35x26": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 1.6112833079717342e-09,
     "MaxTorqueNewtonmeters": 0.098,
     "mountScrew": "M3",
@@ -83,11 +83,11 @@
     "length": 26.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.pololu.com/product/1207",
     "massCentroidZ": 0.0,
     "shaftDiameter": 5.0,
     "flangeHeight": 2.0,
-    "price": 12.95,
+    "price": 30.32,
     "shaftSize": "5mm",
     "width": 35.2,
     "shaftType": "dShaft",

@@ -1,0 +1,2419 @@
+[
+  {
+    "file": "BatteryBox.json",
+    "option": "9vbattery",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Battery holder geometry alone does not identify exact leads, switch, contacts and supplier SKU.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "BatteryBox.json",
+    "option": "AA_4Pack",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Battery holder geometry alone does not identify exact leads, switch, contacts and supplier SKU.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "ElecFreakPin.json",
+    "option": "RoundRound",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Kit component; sibling ElecFreakShaft points to 32-in-1 building kit, not an individually priced pin.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "ElecFreakShaft.json",
+    "option": "40mm",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests",
+    "source": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-32-in-1-wonder-building-kit-without-micro-bit-board",
+    "evidence_url": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-32-in-1-wonder-building-kit-without-micro-bit-board"
+  },
+  {
+    "file": "LewanSoulHorn.json",
+    "option": "round",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; parent servo price cannot be used for it. Exact horn SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "LewanSoulHorn.json",
+    "option": "fordemo_m3_round",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; parent servo price cannot be used for it. Exact horn SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "LewanSoulHorn.json",
+    "option": "round_m3_bolts",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; parent servo price cannot be used for it. Exact horn SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "LewanSoulMotor.json",
+    "option": "lx_224",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests",
+    "source": "https://www.hiwonder.hk/products/hiwonder-lx-224-intelligent-serial-bus-servo",
+    "evidence_url": "https://www.hiwonder.hk/products/hiwonder-lx-224-intelligent-serial-bus-servo"
+  },
+  {
+    "file": "PhillipsRoundedHeadThreadFormingScrews.json",
+    "option": "M3x6",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_35e64d2b360a8c9d.html.gz.gz",
+    "source": "https://www.mcmaster.com/99461A939/",
+    "evidence_url": "https://www.mcmaster.com/99461A939/"
+  },
+  {
+    "file": "PhillipsRoundedHeadThreadFormingScrews.json",
+    "option": "M2x8",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_908a6555b8991053.html.gz.gz",
+    "source": "https://www.mcmaster.com/90380A327/",
+    "evidence_url": "https://www.mcmaster.com/90380A327/"
+  },
+  {
+    "file": "VexBattery.json",
+    "option": "v5_14wh",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/276-4811.html",
+    "evidence_url": "https://www.vexrobotics.com/276-4811.html"
+  },
+  {
+    "file": "VexBrain.json",
+    "option": "v5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/276-4810.html#additional",
+    "evidence_url": "https://www.vexrobotics.com/276-4810.html#additional"
+  },
+  {
+    "file": "VexWireless.json",
+    "option": "v5_Vexnet",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/276-4831.html",
+    "evidence_url": "https://www.vexrobotics.com/276-4831.html"
+  },
+  {
+    "file": "brushlessBoltOnShaft.json",
+    "option": "5mmShaftWithCollar",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
+    "source": "https://www.mcmaster.com/57485k66",
+    "evidence_url": "https://www.mcmaster.com/57485k66"
+  },
+  {
+    "file": "brushlessBoltOnShaft.json",
+    "option": "sunnysky_x2204",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
+    "source": "https://sunnyskyusa.com/collections/x-motors/products/sunnysky-x2204-brushless-motors",
+    "evidence_url": "https://sunnyskyusa.com/collections/x-motors/products/sunnysky-x2204-brushless-motors"
+  },
+  {
+    "file": "brushlessBoltOnShaft.json",
+    "option": "6mmShaftWithCollar",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_33cc769c29a1fe38.html.gz.gz Separate shaft adapter; motor or McMaster component link requires exact adapter verification, no complete-motor price assigned.",
+    "source": "https://www.mcmaster.com/57485k66",
+    "evidence_url": "https://www.mcmaster.com/57485k66"
+  },
+  {
+    "file": "brushlessMotor.json",
+    "option": "TL2955",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily",
+    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "evidence_url": "https://www.aliexpress.com/item/32697306634.html"
+  },
+  {
+    "file": "brushlessMotor.json",
+    "option": "sunnysky_x2204",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests",
+    "source": "https://sunnyskyusa.com/collections/x-motors/products/sunnysky-x2204-brushless-motors",
+    "evidence_url": "https://sunnyskyusa.com/collections/x-motors/products/sunnysky-x2204-brushless-motors"
+  },
+  {
+    "file": "brushlessMotor.json",
+    "option": "GB4315",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_f9a766a959f31792.html.gz.gz",
+    "source": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html",
+    "evidence_url": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html"
+  },
+  {
+    "file": "brushlessMotor.json",
+    "option": "GBM2804H_100T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.iflight-rc.com'. (_ssl.c:1001)>",
+    "source": "https://www.iflight-rc.com/index.php?route=product/product&path=35&product_id=218",
+    "evidence_url": "https://www.iflight-rc.com/index.php?route=product/product&path=35&product_id=218"
+  },
+  {
+    "file": "brushlessMotorShaft.json",
+    "option": "TL2955",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily Subpart of linked motor, not a complete motor; no separate shaft price verified.",
+    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "evidence_url": "https://www.aliexpress.com/item/32697306634.html"
+  },
+  {
+    "file": "brushlessMotorShaft.json",
+    "option": "TL2954",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily Subpart of linked motor, not a complete motor; no separate shaft price verified.",
+    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "evidence_url": "https://www.aliexpress.com/item/32697306634.html"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M3x16",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ebed27c3117f872f.html.gz.gz Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://www.mcmaster.com/91290A120/",
+    "evidence_url": "https://www.mcmaster.com/91290A120/"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M2",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M3",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5x100",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match. Option name and boltLength16 disagree.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5x12",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match. Option name and boltLength16 disagree.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M6",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M20",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M42",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M8",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M22",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M24",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "8#32",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1/4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 3/8",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1/2",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 5/8",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 3/4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 7/8",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1inch",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1.25",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1.5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 1.75",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 2inch",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 2.25",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "#8-32 x 2.5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M27",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "6#32",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "Inch-1_4-20",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5x75",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match. Option name and boltLength16 disagree.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5x25",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match. Option name and boltLength16 disagree.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M5x45",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M30",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M10",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M1.6",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M12",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M2.5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M14",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M36",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M16",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "capScrew.json",
+    "option": "M18",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling M3x10 points to McMaster91290A120; changing nominal diameter or length requires a different verified SKU, not a guessed sequential part number. Material/thread pitch/finish choices must match.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "M3x16",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/91294A134/",
+    "evidence_url": "https://www.mcmaster.com/91294A134/"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "M3x35",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_74ebc1f7651bfea8.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/92125A138/",
+    "evidence_url": "https://www.mcmaster.com/92125A138/"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "M3x25",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_850e69815987d14c.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/91294A134/",
+    "evidence_url": "https://www.mcmaster.com/91294A134/"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "M3x40",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_46d47148346efa8f.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/93395A223/",
+    "evidence_url": "https://www.mcmaster.com/93395A223/"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "Num4_3quarters_19mm",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_ffb81cc20761c94b.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/90065A113/",
+    "evidence_url": "https://www.mcmaster.com/90065A113/"
+  },
+  {
+    "file": "chamferedScrew.json",
+    "option": "Num4_HalfInch_12",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_f894799c0137fef5.html.gz.gz M3x16 and M3x25 share91294A134; verify length before accepting a price.",
+    "source": "https://www.mcmaster.com/90065A110/",
+    "evidence_url": "https://www.mcmaster.com/90065A110/"
+  },
+  {
+    "file": "conePointSetScrew.json",
+    "option": "M3x8",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_2d6c27c0eaffc1c0.html.gz.gz",
+    "source": "https://www.mcmaster.com/91210A101/",
+    "evidence_url": "https://www.mcmaster.com/91210A101/"
+  },
+  {
+    "file": "dShaft.json",
+    "option": "3mm",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_066d00b38de1a0f6.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "source": "https://www.pololu.com/product/3079",
+    "evidence_url": "https://www.pololu.com/product/3079"
+  },
+  {
+    "file": "dShaft.json",
+    "option": "3_16th_inch",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_630844d933338720.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "source": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW",
+    "evidence_url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW"
+  },
+  {
+    "file": "dShaft.json",
+    "option": "5mm",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_c260c48aaac7774d.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "source": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg",
+    "evidence_url": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg"
+  },
+  {
+    "file": "dShaft.json",
+    "option": "6mm",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
+    "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
+  },
+  {
+    "file": "dShaft.json",
+    "option": "WPI-gb37y3530-50en",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz Motor shaft geometry, not complete motor. Existing URL is motor listing or dimensional image; no stand-alone shaft price verified.",
+    "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
+    "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
+  },
+  {
+    "file": "domeHeadScrew.json",
+    "option": "Imp8",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_06b3ad7e5dde0e1e.html.gz.gz",
+    "source": "https://www.mcmaster.com/90910a780",
+    "evidence_url": "https://www.mcmaster.com/90910a780"
+  },
+  {
+    "file": "encoder.json",
+    "option": "AMT102_V",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 page is Access Denied, not a product listing. price_evidence/source_ebfcd68cdd4bffd7.html.gz.gz",
+    "source": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D",
+    "evidence_url": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "8#32",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_48d8eaeb3f74233e.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://www.mcmaster.com/94459a320",
+    "evidence_url": "https://www.mcmaster.com/94459a320"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "M3-pressIn",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_cd79462b9e49954d.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://www.mcmaster.com/94510a030",
+    "evidence_url": "https://www.mcmaster.com/94510a030"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "M3",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_9aec7cfb9af0d396.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://www.mcmaster.com/94180A333",
+    "evidence_url": "https://www.mcmaster.com/94180A333"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "M5",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://www.mcmaster.com/94180a361",
+    "evidence_url": "https://www.mcmaster.com/94180a361"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "M8",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_d019e8f88ba97edd.html.gz.gz M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://www.mcmaster.com/94180a361",
+    "evidence_url": "https://www.mcmaster.com/94180a361"
+  },
+  {
+    "file": "heatedThreadedInsert.json",
+    "option": "M5-pressIn",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. M5 and M8 reuse94180a361, so source cannot be assumed correct for both sizes.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "standardMicro",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "standard",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "mg92b",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily",
+    "source": "https://www.aliexpress.us/item/3256801883704529.html?spm=a2g0o.detail.1000014.1.7a771b29SLCuHw",
+    "evidence_url": "https://www.aliexpress.us/item/3256801883704529.html?spm=a2g0o.detail.1000014.1.7a771b29SLCuHw"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "hv6214mg",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "DHV56mg_sub_Micro",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests Existing source names SG90, not DHV56mg; do not apply that kit price.",
+    "source": "https://www.smraza.com/products/smraza-10-pcs-sg90-9g-micro-servo-motor-kit-for-rc-robot-arm-helicopter-airplane-car-boat-control-arduino-project-s51",
+    "evidence_url": "https://www.smraza.com/products/smraza-10-pcs-sg90-9g-micro-servo-motor-kit-for-rc-robot-arm-helicopter-airplane-car-boat-control-arduino-project-s51"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "tproSG90",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "towerProMG91",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "fs90r",
+    "status": "verified_model",
+    "source_verified": true,
+    "price_verified": true,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Exact FEETECH FS90R model identified. Supplier current version dimensions22.5x12.1x23.4mm and9g differ from legacy JSON measurements/mass; source/price identify FS90R by model, geometry unchanged and should be reviewed. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_6ba0dcf901713fa8.html.gz.gz",
+    "source": "https://www.pololu.com/product/2820",
+    "price": 9.82,
+    "evidence_url": "https://www.pololu.com/product/2820"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "tproTG90",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "hv5932mg",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "tproSG90_1",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "standard4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "fs90r_1",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "DHV56mg_sub_Micro_4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "standardMicro2",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "standardMicro1",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "DHV56mg_sub_Micro_1",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "DHV56mg_sub_Micro_2",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "hv6214mg_6",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "hobbyServoHorn.json",
+    "option": "hv6214mg_1",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Horn is a servo subpart; whole-servo price cannot be used for it. Spline compatibility and individual SKU unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "joystickCovers.json",
+    "option": "nintendoSwitch",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 contains no readable product details or verifiable variant price. price_evidence/source_30de5e5940e952a5.html.gz.gz",
+    "source": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html",
+    "evidence_url": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html"
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M14",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M16",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M18",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M3",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M4",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "8#32",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M5",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M6",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M20",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M8",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M10",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "M12",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "lockNut.json",
+    "option": "Inch-1_4-20",
+    "status": "missing_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. No supplier references in any sibling option; locking type, material and thread specification need a purchasable SKU."
+  },
+  {
+    "file": "microMetalMotor.json",
+    "option": "298_to_one_3056_encoder",
+    "status": "product_mismatch",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Pololu3056 is extended-shaft motor, encoder-compatible but encoder sold separately. Option has encoder=1; do not assign bare-motor price to motor+encoder assembly.",
+    "source": "https://www.pololu.com/product/3056",
+    "evidence_url": "https://www.pololu.com/product/3056"
+  },
+  {
+    "file": "microMetalMotor.json",
+    "option": "298_to_one_3079",
+    "status": "verified_model",
+    "source_verified": true,
+    "price_verified": true,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Explicit Pololu3079 option and source; encoder=0 matches bare extended-shaft motor. Existing GearRatio660 disagrees with named298:1; untouched. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_066d00b38de1a0f6.html.gz.gz",
+    "source": "https://www.pololu.com/product/3079",
+    "evidence_url": "https://www.pololu.com/product/3079",
+    "price": 27.45
+  },
+  {
+    "file": "microbit.json",
+    "option": "elecfreak",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 429: Too Many Requests",
+    "source": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-wukong-expansion-board-adapter",
+    "evidence_url": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-wukong-expansion-board-adapter"
+  },
+  {
+    "file": "nut.json",
+    "option": "M2",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M3",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M4",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M6",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M20",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M42",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M30",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M8",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M10",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M24",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M1.6",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M12",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M2.5",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M14",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M36",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "8#32",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "M16",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "Inch-1_4-20",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "nut.json",
+    "option": "4_40",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_237010b1fe8659c9.html.gz.gz Sibling 8-32 points to McMaster90631A005; another thread size cannot reuse its SKU or unit price. Exact material, pitch and package remain unverified.",
+    "source": "https://www.mcmaster.com/90631a005",
+    "evidence_url": "https://www.mcmaster.com/90631a005"
+  },
+  {
+    "file": "roundMotor.json",
+    "option": "WPI-gb37y3530-50en",
+    "status": "needs_product_match",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source fetched; exact standalone option identity/price not established. price_evidence/source_d43c9aded1b1dcdc.html.gz.gz FIT0185 is only a dimensional image and does not establish exact WPI motor identity or purchasable price.",
+    "source": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
+    "evidence_url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG"
+  },
+  {
+    "file": "roundMotor.json",
+    "option": "RF-500TB-18280",
+    "status": "verified",
+    "source_verified": true,
+    "price_verified": true,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Amazon exact RF-500TB-18280 selected pack of1 main buy-box USD6.99, unchanged. No whole motor price assigned to dShaft. Existing performance constants not verified.",
+    "source": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW?th=1",
+    "evidence_url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW?th=1",
+    "price": 6.99
+  },
+  {
+    "file": "smallKatElectronics.json",
+    "option": "dji-mavic-pro-battery",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily",
+    "source": "https://www.aliexpress.us/item/3256803158664022.html?spm=a2g0o.productlist.main.35.2f0b2192nAw7fe",
+    "evidence_url": "https://www.aliexpress.us/item/3256803158664022.html?spm=a2g0o.productlist.main.35.2f0b2192nAw7fe"
+  },
+  {
+    "file": "smallKatElectronics.json",
+    "option": "motherboard",
+    "status": "not_retail_listing",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_8fda578b20f17939.html.gz.gz",
+    "source": "https://github.com/OperationSmallKat/SmallKat-Motherboard",
+    "evidence_url": "https://github.com/OperationSmallKat/SmallKat-Motherboard"
+  },
+  {
+    "file": "smallKatElectronics.json",
+    "option": "batteryInterface",
+    "status": "not_retail_listing",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Source is a hardware design repository, not a current purchasable board listing. price_evidence/source_0c16f5e6add3a0bf.html.gz.gz",
+    "source": "https://github.com/OperationSmallKat/DJI_Battery_Baord",
+    "evidence_url": "https://github.com/OperationSmallKat/DJI_Battery_Baord"
+  },
+  {
+    "file": "squareNut.json",
+    "option": "M3",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_7bf367c4f80296d5.html.gz.gz",
+    "source": "https://www.mcmaster.com/97259A101/",
+    "evidence_url": "https://www.mcmaster.com/97259A101/"
+  },
+  {
+    "file": "stepperMotor.json",
+    "option": "GenericNEMA11",
+    "status": "dimension_conflict",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Pololu1205 is28x32mm NEMA11; JSON width35.2 and length26 disagree. Name/source conflict with geometry, price withheld.",
+    "source": "https://www.pololu.com/product/1205",
+    "evidence_url": "https://www.pololu.com/product/1205"
+  },
+  {
+    "file": "stepperMotor.json",
+    "option": "GenericNEMA14",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "stepperMotor.json",
+    "option": "GenericNEMA17",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "stepperMotor.json",
+    "option": "Pololu35x26",
+    "status": "verified_model",
+    "source_verified": true,
+    "price_verified": true,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Pololu35x26 model matches supplier1207 35mm nominal frame x26mm length, shaft5mm diameter x21mm length. Supplier holding torque650g-cm differs from JSON; geometry/performance fields unchanged. Current single-unit USD offer from exact Product SKU JSON-LD. price_evidence/source_45e362e1e3d8a91a.html.gz.gz",
+    "source": "https://www.pololu.com/product/1207",
+    "price": 30.32,
+    "evidence_url": "https://www.pololu.com/product/1207"
+  },
+  {
+    "file": "teeNutWithProngs.json",
+    "option": "M8",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_642eacc9705564cd.html.gz.gz",
+    "source": "https://www.mcmaster.com/98965A410",
+    "evidence_url": "https://www.mcmaster.com/98965A410"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 2x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 3x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 2x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 5x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 3x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 5x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 2x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 3x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 5x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 2x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 3x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 3x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 5x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 2x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 3x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum 5x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum_1x2x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Steel 5x35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexCchannel.json",
+    "option": "Aluminum_1x2x25",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 1x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 1x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 10x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 1x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 5x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 5x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Steel 5x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 1x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 1x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 1x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 5x5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 5x10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexFlatSheet.json",
+    "option": "Aluminum 5x15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "60T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "84T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "36T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "12T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "HS60T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "HS84T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "HS36T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "HS48T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "HS12T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexGear.json",
+    "option": "15T",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Aluminum 5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Aluminum 10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Steel 5",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Steel 15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Aluminum 35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Steel 35",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Steel 10",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "2x2x35_Aluminum",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/v5-structure.html",
+    "evidence_url": "https://www.vexrobotics.com/v5-structure.html"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "2x2x25_Aluminum",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/v5-structure.html",
+    "evidence_url": "https://www.vexrobotics.com/v5-structure.html"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "3x3x25_Aluminum",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/v5-structure.html",
+    "evidence_url": "https://www.vexrobotics.com/v5-structure.html"
+  },
+  {
+    "file": "vexLchannel.json",
+    "option": "Aluminum 15",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexMotor.json",
+    "option": "269",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexMotor.json",
+    "option": "v5_11w",
+    "status": "url_syntax_corrected",
+    "source_verified": true,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price. Duplicate https scheme repaired using existing explicit product number; syntax correction only, not live verification.",
+    "source": "https://www.vexrobotics.com/276-4840.html",
+    "evidence_url": "https://www.vexrobotics.com/276-4840.html"
+  },
+  {
+    "file": "vexMotor.json",
+    "option": "393",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexShaft.json",
+    "option": "6-inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexShaft.json",
+    "option": "4-inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexShaft.json",
+    "option": "3-inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexShaft.json",
+    "option": "2-inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexSpacer.json",
+    "option": "washer",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexSpacer.json",
+    "option": "oneEighth",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexSpacer.json",
+    "option": "oneQuater",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexSpacer.json",
+    "option": "threeEighth",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexSpacer.json",
+    "option": "oneHalf",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "0.25 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "0.5 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "0.75 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "1 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "1.5 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "2 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "2.5 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "3 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "4 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "5 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexStandoff.json",
+    "option": "6 inch",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price."
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "4inchStandard",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "4inchSmooth",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "3_25InchOmni",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description",
+    "evidence_url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description"
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "2.75inchSmooth",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "2_75InchOmni",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description",
+    "evidence_url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description"
+  },
+  {
+    "file": "vexWheels.json",
+    "option": "4InchOmni",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description",
+    "evidence_url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description"
+  },
+  {
+    "file": "vex_Hex_Nut_Retainer.json",
+    "option": "1_Post_Hex_Nut_Retainer_With_Bearing",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/nut-retainers.html",
+    "evidence_url": "https://www.vexrobotics.com/nut-retainers.html"
+  },
+  {
+    "file": "vex_Hex_Nut_Retainer.json",
+    "option": "4_Post_Hex_Nut_Retainer",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/nut-retainers.html",
+    "evidence_url": "https://www.vexrobotics.com/nut-retainers.html"
+  },
+  {
+    "file": "vex_Hex_Nut_Retainer.json",
+    "option": "1_Post_Hex_Nut_Retainer",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/nut-retainers.html",
+    "evidence_url": "https://www.vexrobotics.com/nut-retainers.html"
+  },
+  {
+    "file": "vex_Hex_Nut_Retainer.json",
+    "option": "Flat_Bearing",
+    "status": "blocked",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP Error 403: Forbidden Official VEX product/family requests HTTP403; RobotShop Cloudflare403, DuckDuckGo CAPTCHA and RobotMesh legacy store unavailable. See price_evidence/vex_*fetch_log.json. Cannot verify exact size, package quantity or current USD price.",
+    "source": "https://www.vexrobotics.com/nut-retainers.html",
+    "evidence_url": "https://www.vexrobotics.com/nut-retainers.html"
+  },
+  {
+    "file": "washer.json",
+    "option": "M3",
+    "status": "placeholder_source",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "Reviewed option and sibling sources; no exact purchasable SKU verified. M3 and M5 both have hole diameter5.3 in JSON; possible copy/paste error requires geometry review.",
+    "source": "https://commonwealthrobotics.com"
+  },
+  {
+    "file": "washer.json",
+    "option": "M5",
+    "status": "javascript_required",
+    "source_verified": false,
+    "price_verified": false,
+    "checked_at": "2027-01-02T02:18:44.255093+00:00",
+    "notes": "HTTP200 returns JavaScript-only catalog shell; no product price or dimensional verification. price_evidence/source_3b9a2b71ef68cd2d.html.gz.gz M3 and M5 both have hole diameter5.3 in JSON; possible copy/paste error requires geometry review.",
+    "source": "https://www.mcmaster.com/93475a240",
+    "evidence_url": "https://www.mcmaster.com/93475a240"
+  }
+]

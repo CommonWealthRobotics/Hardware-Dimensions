@@ -1,7 +1,7 @@
 {
   "standardMicro": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 8.271214822016962e-08,
     "cordLength": 9.3,
     "cordFlangeOffset": 5.0,
@@ -27,7 +27,7 @@
   },
   "standard": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.025831360589492e-07,
     "cordLength": 20.1,
     "cordFlangeOffset": 5.0,
@@ -58,7 +58,7 @@
   },
   "mg92b": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 8.271214822016962e-08,
     "cordLength": 15.1,
     "cordFlangeOffset": 5.0,
@@ -87,7 +87,7 @@
   },
   "hv6214mg": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.025831360589492e-07,
     "cordLength": 22.4,
     "cordFlangeOffset": 5.0,
@@ -118,7 +118,7 @@
   },
   "DHV56mg_sub_Micro": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.356596265687175e-08,
     "cordLength": 8.65,
     "cordFlangeOffset": 5.0,
@@ -149,7 +149,7 @@
   },
   "tproSG90": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.356596265687175e-08,
     "cordLength": 8.4,
     "cordFlangeOffset": 5.0,
@@ -175,7 +175,7 @@
   },
   "towerProMG91": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 8.271214822016962e-08,
     "cordLength": 15.1,
     "cordFlangeOffset": 5.0,
@@ -201,7 +201,7 @@
   },
   "fs90r": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.356596265687175e-08,
     "cordLength": 9.83,
     "cordFlangeOffset": 5.0,
@@ -214,9 +214,9 @@
     "massCentroidX": 0.0,
     "servoThickDimentionThickness": 23.2,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.pololu.com/product/2820",
     "flangeLongDimention": 32.8,
-    "price": 7.5,
+    "price": 9.82,
     "shaftSize": "tproSG90_1",
     "shaftType": "hobbyServoHorn",
     "MaxFreeSpeedRadPerSec": 10.5,
@@ -227,7 +227,7 @@
   },
   "tproTG90": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 5.356596265687175e-08,
     "cordLength": 16.7,
     "cordFlangeOffset": 5.0,
@@ -253,7 +253,7 @@
   },
   "hv5932mg": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 6.925418579736762e-07,
     "cordLength": 20.8,
     "cordFlangeOffset": 5.0,

@@ -1,7 +1,7 @@
 {
   "298_to_one_3056_encoder": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 6.753891184573002e-09,
     "MaxTorqueNewtonmeters": 0.32361945,
     "zDimention": 26.0,
@@ -25,7 +25,7 @@
   },
   "298_to_one_3079": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 6.753891184573002e-09,
     "MaxTorqueNewtonmeters": 0.32361945,
     "zDimention": 26.0,
@@ -33,11 +33,11 @@
     "yDimention": 12.0,
     "massCentroidX": 0.0,
     "boltSize": "M1.6",
-    "source": "https://www.pololu.com/product/3079/",
+    "source": "https://www.pololu.com/product/3079",
     "massCentroidZ": -13.0,
     "encoder": 0.0,
     "xEncoder": 30.0,
-    "price": 18.95,
+    "price": 27.45,
     "xDimention": 10.0,
     "boltDistanceFromShaft": 4.5,
     "shaftSize": "3mm",

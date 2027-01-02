@@ -13,13 +13,14 @@
     "maxLoadKg": 12.03,
     "springRateKg_mm": 1.39,
     "relaxedLength": 47.0,
-    "compressedLength": 25.0
+    "compressedLength": 25.0,
+    "source": "https://www.mcmaster.com/9434K134/"
   },
   "Compression_12.03kg": {
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/9434K134/",
     "springRateKg_mm": 1.39,
     "mmcPN": "9434k134",
     "od": 15.24,

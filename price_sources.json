@@ -1,0 +1,381 @@
+[
+  {
+    "file": "microMetalMotor.json",
+    "option": "298_to_one_3079",
+    "provider": "pololu",
+    "url": "https://www.pololu.com/product/3079",
+    "product_id": "3079",
+    "product_name": "298:1 Micro Metal Gearmotor HPCB 6V with Extended Motor Shaft",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "notes": "Exact model number 3079 in option and existing source; single motor, no encoder. Price from matching Product sku in page JSON-LD, not related products or quantity tiers."
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LME20UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/lme20uu-20mm-ball-bushing-20x32x45-linear-motion-b.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922838438123,
+    "variant_id": 43546953810155
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LM16UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/lm16uu-linear-ball-bearing-set-of-2-16mm-bore-28mm.js",
+    "currency": "USD",
+    "pack_quantity": 2,
+    "product_id": 9851899347179,
+    "variant_id": 49147772109035
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LM10UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/lm10uu-linear-motion-10mm-bushing.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7924506362091,
+    "variant_id": 43550803132651
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LM8UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/8mm-bearing-bushing-lm8uu-linear-motion.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7923131318507,
+    "variant_id": 43547590689003
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LM5UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/lm5uu-mini-linear-ball-bushing-5mm-bearing.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7924599324907,
+    "variant_id": 43550919885035
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LME12UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/pack-of-4-lme12uu-12mm-ball-bushing-12x22x32.js",
+    "currency": "USD",
+    "pack_quantity": 4,
+    "product_id": 7922275516651,
+    "variant_id": 43545695060203
+  },
+  {
+    "file": "linearBallBearing.json",
+    "option": "LME8UU",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/pack-of-4-lme8uu-8mm-ball-bushing-8x16x25-linear-m.js",
+    "currency": "USD",
+    "pack_quantity": 4,
+    "product_id": 7922417107179,
+    "variant_id": 43546064945387
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "696zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/696zz-bearing-6x15x5-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922717589739,
+    "variant_id": 43546710737131
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "695zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/695zz-bearing-5x13x4-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922768806123,
+    "variant_id": 43546797179115
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "694zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/694zz-miniature-shielded-bearing-4mm-x-11mm-x.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925102149867,
+    "variant_id": 43552270156011
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "693zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/693zz-3x8-shielded-3x8x4-miniature-bearing-pack-of.js",
+    "currency": "USD",
+    "pack_quantity": 10,
+    "product_id": 7922702778603,
+    "variant_id": 43546691141867
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "699zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/699zz-shielded-miniature-bearing-9x20x6.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925102739691,
+    "variant_id": 43552271663339
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "698zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/698zz-ball-bearing-8x19x6mm-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7924079657195,
+    "variant_id": 43549886120171
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "634zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/634zz-4x16x5mm-shielded-bearing.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7923014861035,
+    "variant_id": 43547381301483
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "697zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/697zz-shielded-miniature-bearing-7x17x5.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925102510315,
+    "variant_id": 43552271401195
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "635zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/635zz-5x19x6-shielded-miniature-bearing-pack.js",
+    "currency": "USD",
+    "pack_quantity": 10,
+    "product_id": 7922684100843,
+    "variant_id": 43546652311787
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "6920_2RS",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/6920-2rs-sealed-ball-bearing-100x140x20mm.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 8049889476843,
+    "variant_id": 43953250828523
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "685zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/685zz-shielded-miniature-bearing-5x11x5.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925100740843,
+    "variant_id": 43552267960555
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "684zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/684zz-miniature-ball-bearing-4mm-by-9mm-by-4mm-dou.js",
+    "currency": "USD",
+    "pack_quantity": 20,
+    "product_id": 9359927771371,
+    "variant_id": 47902349623531
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "683zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/683zz-ball-bearing-3x7x3-mm-with-double-shielding.js",
+    "currency": "USD",
+    "pack_quantity": 20,
+    "product_id": 9359786737899,
+    "variant_id": 47901761831147
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "689zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/689zz-shielded-miniature-bearing-9x17x5.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925101265131,
+    "variant_id": 43552268615915
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "688zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/688zz-8x16-shielded-8x16x5-miniature-bearing-pack.js",
+    "currency": "USD",
+    "pack_quantity": 10,
+    "product_id": 7922702549227,
+    "variant_id": 43546688127211
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "687zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/687zz-shielded-miniature-bearing-7x14x5.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7925100839147,
+    "variant_id": 43552268124395
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "623zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/623zz-bearing-3x10x4-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922712576235,
+    "variant_id": 43546705002731
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "686zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/686zz-bearing-6x13x5-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922713952491,
+    "variant_id": 43546706772203
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "624zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/624zz-bearing-4x13x5-shielded-abec-3-miniatur.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922717917419,
+    "variant_id": 43546710966507
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "625zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/20-bearing-625zz-5x16x5mm-5mm-bore-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 20,
+    "product_id": 7922577834219,
+    "variant_id": 43546411532523
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "626zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/626zz-bearing-6x19x6-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922712903915,
+    "variant_id": 43546705428715
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "627zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/627zz-bearing-7x22x7-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922712936683,
+    "variant_id": 43546705559787
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "608zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/608zz-ball-bearing-8x22x7mm-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922535563499,
+    "variant_id": 43546338525419
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "607zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/607zz-bearing-7x19x6-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922711265515,
+    "variant_id": 43546703560939
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "606zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/606zz-bearing-6x17x6-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922710970603,
+    "variant_id": 43546702938347
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "605zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/605zz-bearing-5x14x5-shielded-miniature.js",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": 7922710905067,
+    "variant_id": 43546702872811
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "604zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/604zz-4x12-shielded-4x12x4-miniature-bearing.js",
+    "currency": "USD",
+    "pack_quantity": 10,
+    "product_id": 7922698617067,
+    "variant_id": 43546680393963
+  },
+  {
+    "file": "ballBearing.json",
+    "option": "603zz",
+    "provider": "shopify",
+    "url": "https://vxb.com/products/603zz-shielded-3x9x5-miniature-bearing-pack-o.js",
+    "currency": "USD",
+    "pack_quantity": 10,
+    "product_id": 7922698256619,
+    "variant_id": 43546680066283
+  },
+  {
+    "file": "hobbyServo.json",
+    "option": "fs90r",
+    "provider": "pololu",
+    "url": "https://www.pololu.com/product/2820",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": "2820"
+  },
+  {
+    "file": "stepperMotor.json",
+    "option": "Pololu35x26",
+    "provider": "pololu",
+    "url": "https://www.pololu.com/product/1207",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "product_id": "1207"
+  }
+]

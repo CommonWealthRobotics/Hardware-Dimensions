@@ -2,22 +2,30 @@
   "LME20UU": {
     "outerDiameter": 32.0,
     "length": 45.0,
-    "innerDiameter": 20.0
+    "innerDiameter": 20.0,
+    "source": "https://vxb.com/products/lme20uu-20mm-ball-bushing-20x32x45-linear-motion-b",
+    "price": 9.99
   },
   "LM16UU": {
     "outerDiameter": 28.0,
     "length": 37.0,
-    "innerDiameter": 16.0
+    "innerDiameter": 16.0,
+    "source": "https://vxb.com/products/lm16uu-linear-ball-bearing-set-of-2-16mm-bore-28mm",
+    "price": 19.975
   },
   "LM10UU": {
     "outerDiameter": 19.0,
     "length": 29.0,
-    "innerDiameter": 10.0
+    "innerDiameter": 10.0,
+    "source": "https://vxb.com/products/lm10uu-linear-motion-10mm-bushing",
+    "price": 7.77
   },
   "LM8UU": {
     "outerDiameter": 15.0,
     "length": 24.0,
-    "innerDiameter": 8.0
+    "innerDiameter": 8.0,
+    "source": "https://vxb.com/products/8mm-bearing-bushing-lm8uu-linear-motion",
+    "price": 7.77
   },
   "meta": {
     "scriptGit": "https://gist.github.com/9d0be0588d5c65e9b3f4399569971be2.git",
@@ -26,7 +34,9 @@
   "LM5UU": {
     "outerDiameter": 10.0,
     "length": 15.0,
-    "innerDiameter": 5.0
+    "innerDiameter": 5.0,
+    "source": "https://vxb.com/products/lm5uu-mini-linear-ball-bushing-5mm-bearing",
+    "price": 7.77
   },
   "LM6UU": {
     "outerDiameter": 12.0,
@@ -36,11 +46,15 @@
   "LME12UU": {
     "outerDiameter": 22.0,
     "length": 32.0,
-    "innerDiameter": 12.0
+    "innerDiameter": 12.0,
+    "source": "https://vxb.com/products/pack-of-4-lme12uu-12mm-ball-bushing-12x22x32",
+    "price": 9.9975
   },
   "LME8UU": {
     "outerDiameter": 16.0,
     "length": 25.0,
-    "innerDiameter": 8.0
+    "innerDiameter": 8.0,
+    "source": "https://vxb.com/products/pack-of-4-lme8uu-8mm-ball-bushing-8x16x25-linear-m",
+    "price": 4.9975
   }
 }
