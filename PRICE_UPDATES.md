@@ -2,7 +2,7 @@
 
 Run these commands from the top level of Hardware-Dimensions. Python 3.10 or newer is required. No third-party packages are needed.
 
-All 338 options have a supplier URL and positive price. **283 prices are budget estimates**, 42 have verified observations (39 live mappings and three dated manual observations), and **13 servo horns have a user-requested $0.01 included-component cost**. McMaster-Carr is the source for 181 options. Category, search and reference URLs are identified in the costing records.
+All 339 options have a supplier URL and positive price. **283 prices are budget estimates**, 43 have verified observations (40 live mappings and three dated manual observations), and **13 servo horns have a user-requested $0.01 included-component cost**. McMaster-Carr is the source for 181 options. Category, search and reference URLs are identified in the costing records.
 
 The MG92B uses the current USD single-servo offer from [Adafruit product 2307](https://www.adafruit.com/product/2307), which includes horns and hardware. Its former $9.49 legacy estimate has been removed from the budget manifest.
 
@@ -61,7 +61,7 @@ McMaster category links guide product selection. An HTTP 200 JavaScript catalog 
 
 ## Live supplier mappings
 
-`price_sources.json` contains reviewed mappings for 39 options. It is separate from the hardware dimensions and records product identity, currency and package quantity.
+`price_sources.json` contains reviewed mappings for 40 options. It is separate from the hardware dimensions and records product identity, currency and package quantity.
 
 Supported providers:
 
@@ -70,6 +70,10 @@ Supported providers:
 | `pololu` | `product_id`, matching product URL | Matching Product SKU and single USD Offer in JSON-LD |
 | `shopify` | `product_id`, `variant_id`, product `.js` URL | Selected variant's integer-cent price; USD confirmed from product data or the same store's `/cart.js` |
 | `jsonld` | `identifier` with an exact product field and value | One matching Product and one unambiguous USD Offer |
+| `shopify_catalog` | Exact `product_id` and `variant_id` in a public catalog's `products` list; optional reviewed `sku` and `variant_title` | Selected variant only, with explicit USD confirmation |
+| `assembly` | Named `components`, each with positive integer `quantity` and a supported supplier mapping | Sum of all verified component prices, normalized by the assembly's explicit `pack_quantity` |
+
+The `microbit/joystickBitV2Kit` mapping sums one EF08231 controller kit without a board ($15.90) and one SparkFun DEV-17287 micro:bit V2 ($16.50): **$32.40 USD**. It does not combine a with-board kit with a second board. If any assembly component fails verification, no partial sum or historical fallback is applied; the existing complete price stays unchanged. See [JOYSTICK_BIT_V2.md](JOYSTICK_BIT_V2.md), `assembly_prices.json` and `controller_reference/` for the initial component observations.
 
 Example mapping:
 
@@ -93,7 +97,7 @@ The script rejects price ranges, aggregate offers, multiple matching products or
 
 ## Research records
 
-The three `research_*.json` files contain one record per option, 338 records in total. Records include status, notes, observation time, evidence URL where available, and explicit approval flags:
+The three `research_*.json` files contain one record per option, 339 records in total. Records include status, notes, observation time, evidence URL where available, and explicit approval flags:
 
 - `source_verified: true` approves the recorded source correction.
 - `price_verified: true` approves the observed per-item USD price, only with `--use-research`.
@@ -116,4 +120,4 @@ python3 -m unittest discover -s tests -v
 
 Tests use local fixtures and simulated fetches. They cover product and variant matching, package conversion, currency checks, ambiguous offers, failed requests, historical-price and estimate opt-in, conflicting evidence, dry-run behavior, CSV export, reserved report filenames and preservation of non-price fields.
 
-The estimate implementation is isolated in `budget_estimates.py`; shared input validation is in `price_validation.py`, and spreadsheet output is in `price_reports.py`. Keep these modules alongside `update_prices.py` when copying the updater.
+The estimate implementation is isolated in `budget_estimates.py`; shared input validation is in `price_validation.py`, spreadsheet output in `price_reports.py`, Shopify selection in `shopify_prices.py`, and assembly sums in `assembly_pricing.py`. Keep these modules alongside `update_prices.py` when copying the updater.

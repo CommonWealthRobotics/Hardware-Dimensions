@@ -2,27 +2,45 @@
   {
     "file": "microbit.json",
     "option": "joystickBitV2Kit",
-    "status": "pending_quote",
+    "status": "verified_observation",
     "currency": "USD",
     "unit": "one controller kit plus one micro:bit V2 board",
     "components": [
       {
-        "name": "ELECFREAKS joystick:bit V2 kit with grips",
+        "name": "ELECFREAKS joystick:bit V2 kit with grips, without micro:bit",
         "quantity": 1,
-        "status": "pending_quote",
-        "source": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit"
+        "provider": "shopify_catalog",
+        "url": "https://shop.elecfreaks.com/recommendations/products.json?product_id=6848281673807&limit=10",
+        "currency": "USD",
+        "pack_quantity": 1,
+        "product_id": 6846790729807,
+        "variant_id": 40604220293199,
+        "sku": "EF08231",
+        "variant_title": "Joystick:bit V2 Kit Without micro:bit Board",
+        "status": "verified_observation",
+        "unit_price": 15.9,
+        "source": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit",
+        "checked_at": "2027-01-02T03:48:59.366465+00:00"
       },
       {
         "name": "micro:bit V2 board",
         "quantity": 1,
+        "provider": "jsonld",
+        "url": "https://www.sparkfun.com/micro-bit-v2-board.html",
+        "currency": "USD",
+        "pack_quantity": 1,
+        "identifier": {
+          "field": "sku",
+          "value": "DEV-17287"
+        },
         "status": "verified_observation",
         "unit_price": 16.5,
-        "currency": "USD",
         "source": "https://www.sparkfun.com/micro-bit-v2-board.html",
-        "sku": "DEV-17287",
-        "checked_at": "2027-01-02T03:39:48.746907+00:00"
+        "checked_at": "2027-01-02T03:48:59.366465+00:00"
       }
     ],
-    "notes": "User requested one kit plus one micro:bit and approved leaving the total pending. Do not publish the board subtotal as the assembly price. Confirm kit contents before ordering to avoid buying a second board if supplier bundle changes. Tax, shipping and AAA batteries excluded."
+    "notes": "Verified complete assembly: one EF08231 kit without micro:bit (USD15.90) plus one SparkFun DEV-17287 board (USD16.50) = USD32.40. Exact manufacturer product and variant selected from public recommendations API; same-origin cart.js confirms USD. No partial totals or estimates. Tax, shipping and AAA batteries excluded.",
+    "price": 32.4,
+    "checked_at": "2027-01-02T03:48:59.366465+00:00"
   }
 ]

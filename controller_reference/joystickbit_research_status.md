@@ -1,4 +1,6 @@
-# ELECFREAKS joystick:bit V2 KIT — CAD reference
+# ELECFREAKS joystick:bit V2 KIT: CAD reference
+
+**Price follow-up:** the exact without-board kit variant is now verified at $15.90 USD, plus a $16.50 micro:bit V2 board, totaling $32.40. See [controller_price_verified.md](controller_price_verified.md). Geometry research below remains applicable; its earlier unverified-price notes are superseded.
 
 Research date: 2027-01-01. Manufacturer sources below; images visually inspected.
 

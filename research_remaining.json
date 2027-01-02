@@ -2421,11 +2421,17 @@
     "file": "microbit.json",
     "option": "joystickBitV2Kit",
     "source": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit",
-    "source_verified": false,
-    "price_verified": false,
-    "status": "pending_assembly_quote",
-    "checked_at": "2027-01-02T03:39:48.746907+00:00",
-    "evidence_url": "https://github.com/elecfreaks/learn-en/blob/master/microbitExtensionModule/joystick_bit_v2.md",
-    "notes": "Manufacturer docs link the requested V2 KIT; grip-equipped version is called V2 Plus. Model includes installed micro:bit. Price must be kit + one board; SparkFun DEV-17287 board observed USD16.50, kit quote unavailable. User approved leaving assembly total pending. See assembly_prices.json and controller_reference/PRICE_FINDINGS.md."
+    "source_verified": true,
+    "price_verified": true,
+    "status": "verified_observation",
+    "checked_at": "2027-01-02T03:48:59.366465+00:00",
+    "evidence_url": "https://shop.elecfreaks.com/recommendations/products.json?product_id=6848281673807&limit=10",
+    "notes": "Verified complete assembly: one EF08231 kit without micro:bit (USD15.90) plus one SparkFun DEV-17287 board (USD16.50) = USD32.40. Exact manufacturer product and variant selected from public recommendations API; same-origin cart.js confirms USD. No partial totals or estimates. Tax, shipping and AAA batteries excluded.",
+    "price": 32.4,
+    "component_links": [
+      "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit",
+      "https://www.sparkfun.com/micro-bit-v2-board.html"
+    ],
+    "currency_evidence_url": "https://shop.elecfreaks.com/cart.js"
   }
 ]

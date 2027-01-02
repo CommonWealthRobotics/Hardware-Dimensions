@@ -1,10 +1,16 @@
 # Source and price audit
 
+## Joystick controller addition
+
+The new `microbit/joystickBitV2Kit` vitamin is **$32.40 USD**: one ELECFREAKS EF08231 kit without a board at $15.90 plus one SparkFun DEV-17287 micro:bit V2 at $16.50. Both component prices and the selected without-board variant were verified. The live updater now checks and sums both components, retaining the complete prior price if either fails verification.
+
+Current coverage is **339 options**: 43 verified observations (40 live mappings and three dated manual observations), 283 estimates and 13 included-component costs. See [JOYSTICK_BIT_V2.md](JOYSTICK_BIT_V2.md), `assembly_prices.json`, and `controller_price_report.json`. Earlier audit passes below are retained as history.
+
 ## Servo pricing corrections
 
 - MG92B is now **$11.95 USD per servo** from [Adafruit product 2307](https://www.adafruit.com/product/2307), using its live SKU-specific offer instead of the old $9.49 legacy estimate. The listing includes horns and hardware. TowerPro's manufacturer page also states that arms and screws are included.
 - All **13 hobby-servo and LewanSoul horn options are $0.01 each**, following the user's included-component costing convention. They are separate from replacement-purchase estimates. The updater preserves this policy even if a replacement-horn quote is configured.
-- Current coverage: **42 verified observations** (39 live mappings and three dated manual observations), **283 estimates**, and **13 included-component costs**. The other prices were not revised in this correction pass.
+- Coverage after this correction pass: **42 verified observations** (39 live mappings and three dated manual observations), **283 estimates**, and **13 included-component costs**. The other prices were not revised in that pass.
 - `price_servo_corrections.json` records the 14 corrected options; `price_audit.csv` contains the updated audit. Evidence is saved in `price_evidence/mg92b_adafruit2307.html.gz` and `price_evidence/mg92b_current.html.gz`.
 
 The earlier completion report below is historical. Its $2/$4 replacement-horn allowances and $9.49 MG92B estimate were incorrect for the intended assembly-cost model and are superseded above. An intentional one-penny included-part cost is valid.

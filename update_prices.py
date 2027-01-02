@@ -14,6 +14,8 @@ from urllib.request import HTTPCookieProcessor, Request, build_opener
 from price_validation import EvidenceError, amount, loads, read_records, valid_url
 from budget_estimates import budget_candidate, load_budgets
 from price_reports import write_csv_report
+from assembly_pricing import assembly_price
+from shopify_prices import shopify_price
 
 
 class JsonLdParser(HTMLParser):
@@ -115,6 +117,10 @@ class FetchCache:
 
 
 def live_price(mapping, cache):
+    return float(_live_price(mapping, cache))
+
+
+def _live_price(mapping, cache):
     url = valid_url(mapping.get("url"))
     quantity = mapping.get("pack_quantity")
     if type(quantity) is not int or quantity <= 0:
@@ -122,34 +128,10 @@ def live_price(mapping, cache):
     if mapping.get("currency") != "USD":
         raise EvidenceError("mapping currency must be USD")
     provider = mapping.get("provider")
-    if provider == "shopify":
-        if not urlsplit(url).path.endswith(".js"):
-            raise EvidenceError("Shopify URL must be an exact product .js endpoint")
-        for field in ("product_id", "variant_id"):
-            if isinstance(mapping.get(field), bool) or not str(mapping.get(field, "")).isdigit():
-                raise EvidenceError(f"Shopify requires exact {field}")
-        product = loads(cache.get(url))
-        if not isinstance(product, dict) or str(product.get("id")) != str(mapping["product_id"]):
-            raise EvidenceError("Shopify product ID mismatch")
-        currency = product.get("currency")
-        if currency is None:
-            parts = urlsplit(url)
-            cart = loads(cache.get(f"{parts.scheme}://{parts.netloc}/cart.js"))
-            if not isinstance(cart, dict):
-                raise EvidenceError("invalid Shopify currency response")
-            currency = cart.get("currency")
-        if currency != "USD":
-            raise EvidenceError("Shopify response currency mismatch")
-        variants = product.get("variants", [])
-        if not isinstance(variants, list):
-            raise EvidenceError("invalid Shopify variants")
-        matches = [v for v in variants if isinstance(v, dict) and str(v.get("id")) == str(mapping["variant_id"])]
-        if len(matches) != 1:
-            raise EvidenceError("expected exactly one matching Shopify variant")
-        cents = matches[0].get("price")
-        if type(cents) is not int:
-            raise EvidenceError("Shopify variant price must be integer cents")
-        price = amount(cents) / 100
+    if provider == "assembly":
+        price = assembly_price(mapping, cache, _live_price)
+    elif provider in ("shopify", "shopify_catalog"):
+        price = shopify_price(mapping, cache)
     elif provider == "jsonld":
         price = jsonld_price(cache.get(url), mapping.get("identifier"))
     elif provider == "pololu":
@@ -160,7 +142,7 @@ def live_price(mapping, cache):
         price = jsonld_price(cache.get(url), {"field": "sku", "value": product_id})
     else:
         raise EvidenceError("unsupported provider")
-    return float(price / quantity)
+    return price / quantity
 
 
 def research_candidates(record, use_research):
@@ -253,8 +235,12 @@ def audit(root, apply=False, use_research=False, fetch=None, include_estimates=F
                     candidates["price"].append(observed)
                     entry["live"][-1]["observed_unit_price"] = observed
                     entry["price_status"] = "live_verified"
+                    if mapping["provider"] == "assembly":
+                        entry["source_kind"] = "assembly_reference"
                 except (ValueError, TypeError, KeyError) as exc:
                     entry["errors"].append(f"{origin}: {exc}")
+                    if mapping.get("provider") == "assembly":
+                        invalid.add("price")
             else:
                 entry["live_status"] = "no configured live price source"
             for field, values in candidates.items():

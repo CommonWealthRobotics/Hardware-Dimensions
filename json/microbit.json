@@ -13,7 +13,6 @@
   },
   "joystickBitV2Kit": {
     "source": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit",
-    "priceStatus": "pending_assembly_quote",
     "massKg": 0.085,
     "massCentroidX": 0.0,
     "massCentroidY": -5.0,
@@ -57,6 +56,16 @@
     "batteryHolderHeight": 26.0,
     "batteryHolderDepth": 13.5,
     "dimensionSource": "https://raw.githubusercontent.com/elecfreaks/learn-en/master/microbitExtensionModule/images/joystick_v2_04.png",
-    "modelNotes": "Grip-equipped joystick:bit V2 Plus / V2 kit with one installed micro:bit. Published XY outlines and mounting pattern; thicknesses, controls, rear two-AAA holder envelope and 85g mass are estimates from photos. Cells not modeled. Price is kit plus one micro:bit, pending kit quote; not manufacturing-grade geometry."
+    "modelNotes": "Grip-equipped joystick:bit V2 Plus / V2 kit with one installed micro:bit. Published XY outlines and mounting pattern; thicknesses, controls, rear two-AAA holder envelope and 85g mass are estimates from photos. Cells not modeled. Price is one EF08231 kit without board plus one SparkFun DEV-17287 micro:bit V2; not manufacturing-grade geometry.",
+    "price": 32.4,
+    "rearSlotWidth": 1.8,
+    "rearSlotLength": 6.0,
+    "rearVerticalSlotX": -31.0,
+    "rearVerticalSlotY": 4.0,
+    "rearHorizontalSlotX": -40.0,
+    "rearHorizontalSlotY": -6.5,
+    "microbitContactInset": 6.0,
+    "microbitContactHoleDiameter": 4.0,
+    "microbitContactPadDiameter": 5.0
   }
 }

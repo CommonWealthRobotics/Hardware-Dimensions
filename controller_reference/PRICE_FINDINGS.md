@@ -1,4 +1,6 @@
-# Retail price findings — joystickBitV2Kit assembly
+# Retail price findings: joystickBitV2Kit assembly
+
+**Superseded price status:** the later manufacturer catalog lookup verified the kit at $15.90 USD. Combined with the $16.50 board below, the total is $32.40 USD. See [controller_price_verified.md](controller_price_verified.md); the unsuccessful kit lookup notes below are historical.
 
 Observed 2027-01-02 UTC (local research session date 2027-01-01). No hardware JSON or code changed.
 

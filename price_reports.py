@@ -32,6 +32,11 @@ def write_csv_report(report, path):
                     "basis": f"Live USD package price divided by {source['pack_quantity']}; {source['url']}",
                     "assumptions": "Reviewed product mapping; shipping and tax excluded; confirm fit and packaging before ordering",
                 }
+                if source["provider"] == "assembly":
+                    components = "; ".join(f"{part['quantity']} x {part['name']} ({part['url']})" for part in source["components"])
+                    notes["unit"] = "one complete assembly"
+                    notes["basis"] = f"Live sum of all verified components, divided by {source['pack_quantity']}: {components}"
+                    notes["assumptions"] = "Complete component pricing only; no partial total; shipping, tax and unlisted accessories excluded"
             elif entry["price_status"] == "historical_research":
                 notes = {
                     "unit": "one item",

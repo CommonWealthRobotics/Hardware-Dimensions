@@ -390,5 +390,40 @@
     "currency": "USD",
     "pack_quantity": 1,
     "notes": "Adafruit product2307 names TowerPro MG92B; base one-servo price includes supplied horns/hardware. Excludes volume tiers, tax and shipping."
+  },
+  {
+    "file": "microbit.json",
+    "option": "joystickBitV2Kit",
+    "provider": "assembly",
+    "url": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit",
+    "currency": "USD",
+    "pack_quantity": 1,
+    "components": [
+      {
+        "name": "ELECFREAKS joystick:bit V2 kit with grips, without micro:bit",
+        "quantity": 1,
+        "provider": "shopify_catalog",
+        "url": "https://shop.elecfreaks.com/recommendations/products.json?product_id=6848281673807&limit=10",
+        "currency": "USD",
+        "pack_quantity": 1,
+        "product_id": 6846790729807,
+        "variant_id": 40604220293199,
+        "sku": "EF08231",
+        "variant_title": "Joystick:bit V2 Kit Without micro:bit Board"
+      },
+      {
+        "name": "micro:bit V2 board",
+        "quantity": 1,
+        "provider": "jsonld",
+        "url": "https://www.sparkfun.com/micro-bit-v2-board.html",
+        "currency": "USD",
+        "pack_quantity": 1,
+        "identifier": {
+          "field": "sku",
+          "value": "DEV-17287"
+        }
+      }
+    ],
+    "notes": "Verified complete assembly: one EF08231 kit without micro:bit (USD15.90) plus one SparkFun DEV-17287 board (USD16.50) = USD32.40. Exact manufacturer product and variant selected from public recommendations API; same-origin cart.js confirms USD. No partial totals or estimates. Tax, shipping and AAA batteries excluded."
   }
 ]
