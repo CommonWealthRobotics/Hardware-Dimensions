@@ -187,7 +187,31 @@ def rasterize(triangles, view, scale, offset):
         mask = ((w0 >= -1e-9) & (w1 >= -1e-9) & (w2 >= -1e-9)).T & (z > region)
         region[mask] = z[mask]
         canvas[y0:y1+1, x0:x1+1][mask] = shade
+    canvas[depth_contours(depth, 1/scale)] = 100
     return Image.fromarray(canvas)
+
+
+def depth_contours(depth, pixel_size):
+    """Visible silhouette/depth breaks; omit coplanar triangulation and constant slopes."""
+    if not math.isfinite(pixel_size) or pixel_size <= 0:
+        raise ValueError("pixel_size must be finite and positive")
+    occupied = np.isfinite(depth)
+    edges = np.zeros_like(occupied)
+    edges[1:, :] |= occupied[1:, :] & ~occupied[:-1, :]
+    edges[:-1, :] |= occupied[:-1, :] & ~occupied[1:, :]
+    edges[:, 1:] |= occupied[:, 1:] & ~occupied[:, :-1]
+    edges[:, :-1] |= occupied[:, :-1] & ~occupied[:, 1:]
+    values = np.where(occupied, depth, 0)
+    # One projected pixel is the resolution limit; second differences preserve planar ramps
+    if depth.shape[1] > 2:
+        valid = occupied[:, :-2] & occupied[:, 1:-1] & occupied[:, 2:]
+        curvature = np.abs(values[:, 2:] - 2*values[:, 1:-1] + values[:, :-2])
+        edges[:, 1:-1] |= valid & (curvature > pixel_size * (1 + 1e-7))
+    if depth.shape[0] > 2:
+        valid = occupied[:-2, :] & occupied[1:-1, :] & occupied[2:, :]
+        curvature = np.abs(values[2:, :] - 2*values[1:-1, :] + values[:-2, :])
+        edges[1:-1, :] |= valid & (curvature > pixel_size * (1 + 1e-7))
+    return edges
 
 
 def font(size):
@@ -308,6 +332,7 @@ def generate_type(args):
     return dict(type=type_name, representative=recipe["size"], size=recipe["size"], bounds=mesh["bounds"],
                 images=images, sourceSha256=mesh["sourceSha256"], scriptGit=mesh["scriptGit"],
                 scriptFile=mesh["scriptFile"], meshGeneratedAt=mesh["generatedAt"],
+                rendererSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                 recipeSha256=hashlib.sha256(recipe_path.read_bytes()).hexdigest(),
                 notes=recipe["notes"], annotations=provenance, triangleCount=len(triangles))
 

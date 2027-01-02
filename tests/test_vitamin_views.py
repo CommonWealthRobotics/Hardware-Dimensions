@@ -130,6 +130,39 @@ class ValidationTests(unittest.TestCase):
 
 
 class RasterTests(unittest.TestCase):
+    def test_flat_and_steep_planar_surfaces_have_no_triangulation_lines(self):
+        y, x = np.mgrid[:10, :12]
+        for surface in (np.full((10, 12), 5.0), 25*x - 36*y + 2.0):
+            self.assertFalse(v.depth_contours(surface, 0.1).any())
+
+    def test_parallel_raised_surfaces_get_visible_depth_edges(self):
+        surface = np.zeros((8, 10))
+        surface[:, 5:] = 3
+        edges = v.depth_contours(surface, 0.1)
+        self.assertTrue(edges[:, 4:6].all())
+        self.assertFalse(edges[:, :4].any())
+        self.assertFalse(edges[:, 6:].any())
+
+    def test_silhouettes_do_not_paint_background(self):
+        surface = np.full((7, 7), -np.inf)
+        surface[2:5, 2:5] = 1
+        edges = v.depth_contours(surface, 0.1)
+        self.assertEqual(int(edges.sum()), 8)
+        self.assertFalse(edges[3, 3])
+        self.assertFalse(edges[~np.isfinite(surface)].any())
+
+    def test_depth_edge_threshold_scales_with_model_units(self):
+        surface = np.zeros((8, 10))
+        surface[:, 4:] = 2
+        np.testing.assert_array_equal(v.depth_contours(surface, 0.1), v.depth_contours(surface/25.4, 0.1/25.4))
+
+    def test_depth_edge_empty_and_invalid_inputs(self):
+        for shape in ((0, 0), (1, 1), (1, 5), (5, 1)):
+            self.assertEqual(v.depth_contours(np.full(shape, -np.inf), 1).shape, shape)
+        for pixel_size in (0, -1, float('nan'), float('inf')):
+            with self.subTest(pixel_size=pixel_size), self.assertRaises(ValueError):
+                v.depth_contours(np.zeros((2, 2)), pixel_size)
+
     def test_z_buffer_independent_of_triangle_order(self):
         far = [[0, 0, 0], [10, 0, 0], [0, 10, 0]]
         near = [[0, 0, 1], [10, 0, 4], [0, 10, 1]]
