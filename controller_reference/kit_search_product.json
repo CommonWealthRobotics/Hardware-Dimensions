@@ -1,0 +1,31 @@
+{
+  "available": true,
+  "body": "<h3>\n<img height=\"371\" width=\"600\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_02.png\"><br>\n</h3>\n<h3><strong> CHARACTERISTIC</strong></h3>\n<p>Language: Javascript / Makecode / Microsoft Touch Develop / Python.</p>\n<p>Load with buzzer.</p>\n<p>Support vibration feedback.</p>\n<p>Compatible with the MakeCode packages.</p>\n<p>Power off automatically after unplugging the micro:bit.\u00a0</p>\n<h3><strong>OUTLOOK &amp; DIMENSION</strong></h3>\n<p><img height=\"313\" width=\"600\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_15.png\"></p>\n<p><img height=\"302\" width=\"600\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_04.png\"></p>\n<p>If you'd like to have the version with an acrylic handle, click <a href=\"https://www.elecfreaks.com/joystick-bit-2-kit-for-micro-bit.html\" target=\"_blank\">here..</a></p>\n<h3><strong>MAIN PARTS INTRODUCTION</strong></h3>\n<p>Handle</p>\n<p><img height=\"245\" width=\"528\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_05.png\"></p>\n<p>X and Y connect to the P1 and P2 port on the micro:bit accordingly.</p>\n<p>Buzzer</p>\n<p><img height=\"245\" width=\"528\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_06.png\"></p>\n<p>The buzzer connects to the P0 port on the micro:bit.</p>\n<p>Vibration Motor</p>\n<p><img height=\"245\" width=\"528\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_07.png\"></p>\n<p>It connects to the P16 port on the micro:bit</p>\n<p>Buttons</p>\n<p><img height=\"245\" width=\"528\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_08.png\"></p>\n<p>C\u3001D\u3001E&amp;F connect to the P12\u3001P13\u3001P14 and P15 ports on the micro:bit accordingly.</p>\n<h3><strong>INSTALLMENT</strong></h3>\n<p>Install two pieces of AAA batteries and insert the micro:bit.</p>\n<p>Add \u201cjoystick:bit\u201d package.</p>\n<p>Go to MakeCode and create a new project, then click \u201cExtensions\u201d.</p>\n<p><img height=\"516\" width=\"400\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_09.png\"></p>\n<p>Search with \u201c joystickbit\u201d to add it.</p>\n<p><img height=\"274\" width=\"600\" alt=\"micro joystick\" src=\"http://elecfreaks.com/learn-en/_images/joystick_v2_10.png\"></p>\n<h3><strong>LEARN</strong></h3>\n<p><a href=\"https://elecfreaks.com/learn-en/microbitExtensionModule/joystick_bit_v2.html\" target=\"_blank\">Joystick:bit V2</a></p>",
+  "compare_at_price_max": "0.00",
+  "compare_at_price_min": "0.00",
+  "handle": "elecfreaks-micro-bit-joystick-bit-v2-remote-controller-without-acrylic-handle",
+  "id": 6848281673807,
+  "image": "https://cdn.shopify.com/s/files/1/0566/1717/3071/files/EF03417-_1_1x_729755b6-5e22-4faf-a619-03c1a9da20d0.webp?v=1788593664",
+  "price": "13.90",
+  "price_max": "13.90",
+  "price_min": "13.90",
+  "tags": [
+    "Accessories",
+    "micro:bit",
+    "micro:bit Modules",
+    "Modules",
+    "Remote Control"
+  ],
+  "title": "ELECFREAKS micro:bit Joystick:bit V2 Remote Controller (Without Acrylic Handle)",
+  "type": "micro:bit",
+  "url": "/products/elecfreaks-micro-bit-joystick-bit-v2-remote-controller-without-acrylic-handle?_pos=3&_psq=joystick&_psid=2a6b14a99&_ss=e",
+  "variants": [],
+  "vendor": "ELECFREAKS",
+  "featured_image": {
+    "alt": "ELECFREAKS micro:bit Joystick:bit V2 Remote Controller (Without Acrylic Handle)",
+    "aspect_ratio": 1.0,
+    "height": 1000,
+    "url": "https://cdn.shopify.com/s/files/1/0566/1717/3071/files/EF03417-_1_1x_729755b6-5e22-4faf-a619-03c1a9da20d0.webp?v=1788593664",
+    "width": 1000
+  }
+}

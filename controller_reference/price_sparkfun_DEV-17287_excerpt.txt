@@ -1,0 +1,8 @@
+Observed UTC: 2027-01-02T03:34:31.949972+00:00
+URL: https://www.sparkfun.com/micro-bit-v2-board.html
+HTTP status: 200
+Final URL: https://www.sparkfun.com/micro-bit-v2-board.html
+This micro:bit v2 is only the board and does not include cables or power sources. Color accents on you board may also vary between magenta, blue, green, and orange. micro:bit v2 Board DEV-17287 Skip to the end of the images gallery Skip to the beginning of the images gallery Share: micro:bit v2 Board SKU: DEV-17287 The BBC micro:bit v2 is a powerful, pocket-sized computer packed with a built-in microphone, speaker, and sensors, designed to make learning to code accessible and fun for makers of all skill levels. $16.50 In stock SKU DEV-17287 Qty - + Add to Cart In stock Stock/Discounts Add to Wish List Compare This micro:bit v2 is only the board and does not include cables or power sources. Color accents on you board may also vary between magenta, blue, green, and orange. 
+        magentoStorefrontEvents.context.setProduct({"productId":4225,"name":"micro:bit v2 Board","sku":"DEV-17287","topLevelSku":"DEV-17287","specialFromDate":null,"specialToDate":null,"newFromDate":null,"newToDate":null,"createdAt":"2023-10-19 15:37:02
+287-micro-bit_2.0_Board-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=","offers":[{"@type":"Offer","priceCurrency":"USD","price":16.5,"seller":{"@type":"Organization","name":"SparkFun Electronics"},"url":"https:\/\/www.sparkfun.com\/micro-bit-v2-board.html"}],"ur
+l":"https:\/\/www.sparkfun.com\/micro-bit-v2-board.html","sku":"DEV-17287","mpn":"DEV-17287"}</script><small class="copyright">

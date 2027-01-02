@@ -1,0 +1,28 @@
+[
+  {
+    "file": "microbit.json",
+    "option": "joystickBitV2Kit",
+    "status": "pending_quote",
+    "currency": "USD",
+    "unit": "one controller kit plus one micro:bit V2 board",
+    "components": [
+      {
+        "name": "ELECFREAKS joystick:bit V2 kit with grips",
+        "quantity": 1,
+        "status": "pending_quote",
+        "source": "https://shop.elecfreaks.com/collections/all/products/elecfreaks-micro-bit-joystick-bit-v2-kit"
+      },
+      {
+        "name": "micro:bit V2 board",
+        "quantity": 1,
+        "status": "verified_observation",
+        "unit_price": 16.5,
+        "currency": "USD",
+        "source": "https://www.sparkfun.com/micro-bit-v2-board.html",
+        "sku": "DEV-17287",
+        "checked_at": "2027-01-02T03:39:48.746907+00:00"
+      }
+    ],
+    "notes": "User requested one kit plus one micro:bit and approved leaving the total pending. Do not publish the board subtotal as the assembly price. Confirm kit contents before ordering to avoid buying a second board if supplier bundle changes. Tax, shipping and AAA batteries excluded."
+  }
+]
