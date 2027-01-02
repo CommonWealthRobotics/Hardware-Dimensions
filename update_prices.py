@@ -1,62 +1,19 @@
 #!/usr/bin/env python3
-"""Audit hardware prices; only explicitly approved evidence or exact live products apply."""
+"""Audit hardware prices; optionally fill unresolved options with labeled budget estimates."""
 
 import argparse
 import copy
 from datetime import datetime, timezone
-from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 from http.cookiejar import CookieJar
 import json
-import math
 from pathlib import Path
-import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPCookieProcessor, Request, build_opener
 
-
-class EvidenceError(ValueError):
-    pass
-
-
-def valid_url(value):
-    if not isinstance(value, str) or any(c.isspace() or ord(c) < 32 for c in value):
-        raise EvidenceError("URL must be an absolute HTTP(S) URL without whitespace")
-    try:
-        parts = urlsplit(value)
-        if parts.scheme not in ("http", "https") or not parts.hostname or parts.username or parts.password or parts.netloc.endswith(":"):
-            raise ValueError()
-        parts.port
-        if not re.fullmatch(r"[A-Za-z0-9.-]+", parts.hostname):
-            raise ValueError()
-    except ValueError as exc:
-        raise EvidenceError("invalid HTTP(S) URL") from exc
-    return value
-
-
-def amount(value):
-    if isinstance(value, bool) or not isinstance(value, (str, int, float, Decimal)):
-        raise EvidenceError("price must be a positive scalar number")
-    if isinstance(value, str) and not re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", value):
-        raise EvidenceError("price must not contain a currency symbol, range, or separator")
-    try:
-        result = Decimal(str(value))
-    except InvalidOperation as exc:
-        raise EvidenceError("invalid numeric price") from exc
-    if not result.is_finite() or result <= 0 or not math.isfinite(float(result)) or float(result) == 0:
-        raise EvidenceError("price must be finite and positive")
-    return result
-
-
-def loads(text):
-    def pairs(items):
-        result = {}
-        for key, value in items:
-            if key in result:
-                raise EvidenceError(f"duplicate JSON key: {key}")
-            result[key] = value
-        return result
-    return json.loads(text, object_pairs_hook=pairs)
+from price_validation import EvidenceError, amount, loads, read_records, valid_url
+from budget_estimates import budget_candidate, load_budgets
+from price_reports import write_csv_report
 
 
 class JsonLdParser(HTMLParser):
@@ -206,23 +163,6 @@ def live_price(mapping, cache):
     return float(price / quantity)
 
 
-def read_records(path, errors):
-    try:
-        records = loads(path.read_text(encoding="utf-8"))
-        if not isinstance(records, list):
-            raise EvidenceError("expected a list of records")
-    except (OSError, ValueError) as exc:
-        errors.append(f"{path.name}: {exc}")
-        return []
-    result = []
-    for index, record in enumerate(records):
-        if not isinstance(record, dict) or not isinstance(record.get("file"), str) or Path(record["file"]).name != record["file"] or not record["file"].endswith(".json") or not isinstance(record.get("option"), str) or record["option"] == "meta":
-            errors.append(f"{path.name}[{index}]: invalid file/option")
-        else:
-            result.append((record, f"{path.name}[{index}]"))
-    return result
-
-
 def research_candidates(record, use_research):
     proposed = {}
     errors = []
@@ -243,12 +183,13 @@ def research_candidates(record, use_research):
     return proposed, errors
 
 
-def audit(root, apply=False, use_research=False, fetch=None):
+def audit(root, apply=False, use_research=False, fetch=None, include_estimates=False):
     root = Path(root)
     report = {"mode": "apply" if apply else "dry-run", "checked_at": datetime.now(timezone.utc).isoformat(),
-              "use_research_prices": use_research, "errors": [], "options": []}
+              "use_research_prices": use_research, "include_estimates": include_estimates, "errors": [], "options": []}
     research = {}
     mappings = {}
+    budgets = load_budgets(root, report["errors"])
     for path in sorted(root.glob("research_*.json")):
         for record, origin in read_records(path, report["errors"]):
             research.setdefault((record["file"], record["option"]), []).append((record, origin))
@@ -278,7 +219,8 @@ def audit(root, apply=False, use_research=False, fetch=None):
             key = (path.name, option)
             seen.add(key)
             entry = {"file": path.name, "option": option, "status": "unchanged", "current": {},
-                     "changes": {}, "research": [], "live": [], "errors": [], "price_status": "unverified"}
+                     "changes": {}, "research": [], "live": [], "errors": [], "price_status": "unverified",
+                     "budget_status": "absent", "source_kind": "unclassified"}
             report["options"].append(entry)
             if not isinstance(data, dict):
                 entry["errors"].append("hardware option is not an object")
@@ -321,20 +263,51 @@ def audit(root, apply=False, use_research=False, fetch=None):
                     updated[option][field] = values[0]
             if "price" in invalid:
                 entry["price_status"] = "conflict_or_invalid"
+            if key in budgets:
+                try:
+                    budget = budget_candidate(budgets[key])
+                    entry["budget"] = budget
+                    has_verified_history = any(r.get("price_verified") is True for r, _ in research.get(key, []))
+                    if configured or has_verified_history:
+                        entry["budget_status"] = "not_applicable_verified_product"
+                    elif entry["errors"]:
+                        entry["budget_status"] = "blocked_by_errors"
+                    elif candidates["source"] and any(s != budget["source"] for s in candidates["source"]):
+                        raise EvidenceError("budget source conflicts with an approved source; review the budget record")
+                    elif include_estimates:
+                        for field in ("source", "price"):
+                            if data.get(field) != budget[field]:
+                                entry["changes"][field] = budget[field]
+                                updated[option][field] = budget[field]
+                        entry["budget_status"] = "applied" if apply else "would_apply"
+                        entry["price_status"] = "estimate"
+                        entry["source_kind"] = budget["source_kind"]
+                    elif all(data.get(field) == budget[field] for field in ("source", "price")):
+                        entry["budget_status"] = "retained_estimate"
+                        entry["price_status"] = "estimate"
+                        entry["source_kind"] = budget["source_kind"]
+                    else:
+                        entry["budget_status"] = "requires_opt_in"
+                except (ValueError, TypeError) as exc:
+                    entry["budget_status"] = "invalid"
+                    entry["errors"].append(f"budget: {exc}")
+            entry["result"] = {**entry["current"], **entry["changes"]}
             if entry["changes"]:
                 entry["status"] = "updated" if apply else "would-update"
             elif entry["errors"]:
                 entry["status"] = "error"
         if apply and updated != original:
             path.write_text(json.dumps(updated, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
-    for key in sorted((research.keys() | mappings.keys()) - seen):
+    for key in sorted((research.keys() | mappings.keys() | budgets.keys()) - seen):
         report["errors"].append(f"unknown hardware option: {key[0]}/{key[1]}")
     report["summary"] = {"options": len(report["options"]),
                          "changed_options": sum(bool(e["changes"]) for e in report["options"]),
                          "options_with_errors": sum(bool(e["errors"]) for e in report["options"]),
                          "live_verified_prices": sum(e["price_status"] == "live_verified" for e in report["options"]),
                          "historical_research_prices": sum(e["price_status"] == "historical_research" for e in report["options"]),
-                         "unverified_prices": sum(e["price_status"] == "unverified" for e in report["options"]),
+                         "estimated_prices": sum(e["price_status"] == "estimate" for e in report["options"]),
+                         "unverified_prices": sum(e["price_status"] not in ("live_verified", "historical_research") for e in report["options"]),
+                         "unclassified_prices": sum(e["price_status"] in ("unverified", "conflict_or_invalid") for e in report["options"]),
                          "global_errors": len(report["errors"]), "fetched_urls": len(cache.cache)}
     return report
 
@@ -343,17 +316,29 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true", help="write approved source/price changes; default is dry-run")
     parser.add_argument("--use-research", action="store_true", help="allow explicitly verified historical research prices")
+    parser.add_argument("--include-estimates", action="store_true", help="fill unresolved options from explicit labeled budget records")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent, help="hardware repository root")
     parser.add_argument("--report", type=Path, help="write full JSON audit report here instead of stdout")
+    parser.add_argument("--csv-report", type=Path, help="also export a spreadsheet audit with units and estimate labels")
     args = parser.parse_args(argv)
-    if args.report:
-        target = args.report.resolve()
-        protected = {p.resolve() for p in (args.root / "json").glob("*.json")}
-        protected.update(p.resolve() for p in args.root.glob("research_*.json"))
-        protected.add((args.root / "price_sources.json").resolve())
+    targets = [p.resolve() for p in (args.report, args.csv_report) if p is not None]
+    protected = {p.resolve() for p in (args.root / "json").glob("*.json")}
+    protected.update(p.resolve() for p in args.root.glob("research_*.json"))
+    protected.update(p.resolve() for p in args.root.glob("budget_*.json"))
+    protected.add((args.root / "price_sources.json").resolve())
+    if len(targets) != len(set(targets)):
+        parser.error("JSON and CSV reports require different output paths")
+    for target in targets:
+        if target.suffix == ".json" and (
+            target.parent == (args.root / "json").resolve()
+            or (target.parent == args.root.resolve() and target.name.startswith(("research_", "budget_")))
+        ):
+            parser.error("report path uses a reserved hardware or evidence input filename")
         if target in protected:
-            parser.error("report path must not overwrite hardware, research, or live mappings")
-    report = audit(args.root, args.apply, args.use_research)
+            parser.error("report path must not overwrite hardware, research, budgets, or live mappings")
+    report = audit(args.root, args.apply, args.use_research, include_estimates=args.include_estimates)
+    if args.csv_report:
+        write_csv_report(report, args.csv_report)
     text = json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
     if args.report:
         args.report.write_text(text, encoding="utf-8")
@@ -361,7 +346,9 @@ def main(argv=None):
         print(f"{report['mode']}: {summary['options']} options; "
               f"{summary['changed_options']} changed; "
               f"{summary['live_verified_prices']} live prices verified; "
-              f"{summary['unverified_prices']} prices unverified. Report: {args.report}")
+              f"{summary['historical_research_prices']} dated observations; "
+              f"{summary['estimated_prices']} estimates; "
+              f"{summary['unclassified_prices']} prices unclassified. Report: {args.report}")
     else:
         print(text, end="")
     return 1 if report["errors"] or report["summary"]["options_with_errors"] else 0

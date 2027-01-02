@@ -1,4 +1,5 @@
 import copy
+from decimal import Decimal
 import json
 from pathlib import Path
 import tempfile
@@ -16,7 +17,7 @@ def html_product(sku="42", price="19.99", **offer_fields):
 class PriceParsingTests(unittest.TestCase):
     def test_exact_product_not_recommendation(self):
         text = html_product("wrong", "999") + html_product()
-        self.assertEqual(updater.jsonld_price(text, {"field": "sku", "value": "42"}), updater.Decimal("19.99"))
+        self.assertEqual(updater.jsonld_price(text, {"field": "sku", "value": "42"}), Decimal("19.99"))
 
     def test_reject_ambiguous_products_and_offers(self):
         with self.assertRaises(updater.EvidenceError):

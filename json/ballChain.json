@@ -4,12 +4,12 @@
     "scriptFile": "ballChain.groovy"
   },
   "4point5mm": {
-    "price": 0.01,
+    "price": 8.0,
     "massCentroidY": 0.0,
     "centerToCenter": 6.5,
     "massCentroidX": 0.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/ball-chain/",
     "ballDiameter": 4.5,
     "cordDiameter": 1.5,
     "massKg": 0.001

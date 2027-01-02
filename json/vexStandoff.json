@@ -2,57 +2,79 @@
   "0.25 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 6.35
+    "length": 6.35,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 2.0
   },
   "0.5 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 12.7
+    "length": 12.7,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 2.0
   },
   "0.75 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 19.05
+    "length": 19.05,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 2.0
   },
   "1 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 25.4
+    "length": 25.4,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 2.0
   },
   "1.5 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 38.1
+    "length": 38.1,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 3.0
   },
   "2 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 50.8
+    "length": 50.8,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 3.0
   },
   "2.5 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 63.5
+    "length": 63.5,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 3.0
   },
   "3 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 76.2
+    "length": 76.2,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 3.0
   },
   "4 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 101.6
+    "length": 101.6,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 5.0
   },
   "5 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 127
+    "length": 127,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 5.0
   },
   "6 inch": {
     "diameter": 4.15,
     "width": 6.35,
-    "length": 152.4
+    "length": 152.4,
+    "source": "https://www.mcmaster.com/standoffs/",
+    "price": 5.0
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",

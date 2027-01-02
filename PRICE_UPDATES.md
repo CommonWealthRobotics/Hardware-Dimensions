@@ -2,21 +2,34 @@
 
 Run these commands from the top level of Hardware-Dimensions. Python 3.10 or newer is required. No third-party packages are needed.
 
+All 338 options now have a supplier URL and positive price. **297 prices are budget estimates**, not supplier quotes; 41 have verified observations, including three dated manual observations. McMaster-Carr is the source for 181 options. Exact product listings were retained where available; category, search and reference URLs are identified in the estimate records.
+
+The hardware JSON schema still contains a numeric `price` and a `source` URL. **Estimate labels, units and assumptions live in `budget_*.json` and the audit reports**, rather than in new CAD fields. Read those records before using prices for purchasing or a bill of materials.
+
 ## Refresh prices
 
 Preview changes without editing the hardware JSON files:
 
 ```sh
-python3 update_prices.py --report price_preview.json
+python3 update_prices.py --report price_preview.json --csv-report price_preview.csv
 ```
 
 Apply the verified source corrections and current prices from configured suppliers:
 
 ```sh
-python3 update_prices.py --apply --report price_report.json
+python3 update_prices.py --apply --report price_report.json --csv-report price_audit.csv
 ```
 
 The report includes every non-`meta` option, including options without a source or price. It distinguishes a fresh supplier price from historical research and an unverified price. An unchanged price is not necessarily a verified price.
+
+Routine refreshes preserve existing estimates and their labels when they still match the budget manifest. They do not automatically recompute or reapply budget allowances. To preview or apply all explicitly reviewed allowances for unresolved options:
+
+```sh
+python3 update_prices.py --include-estimates --report price_budget_preview.json
+python3 update_prices.py --apply --include-estimates --report price_budget_report.json --csv-report price_audit.csv
+```
+
+`--include-estimates` applies the reviewed source and price together. It cannot override an option with a configured live supplier mapping or verified price history, including when a live fetch fails. It also reports conflicts with an approved source instead of replacing it with an estimate's category URL.
 
 The initial update also used three manually checked Amazon prices. To explicitly allow the dated observations in `research_*.json`:
 
@@ -28,13 +41,19 @@ Use `--use-research` to reproduce the research snapshot, rather than for routine
 
 Without `--report`, the complete report is printed to standard output. `--root PATH` selects another hardware repository. The default root is the directory containing the script, regardless of the shell's current directory.
 
+Use `--csv-report PATH` for a spreadsheet with price status, previous/result values, source type, units, basis and assumptions. Output files must stay outside `json/` and must not use the reserved top-level `budget_*.json` or `research_*.json` input names.
+
 ## Price basis
 
 - Prices are USD per individual item, excluding shipping and tax.
 - A package price is divided by its explicitly reviewed package quantity. The result can have more than two decimal places, such as `$0.799` per bearing from a ten-pack costing `$7.99`.
-- These are prices from matched supplier listings, not a comparison of the cheapest suppliers.
+- Verified prices come from matched supplier listings. Estimates are either rounded planning allowances, explicit component/stock allocations, or legacy prices retained with an unverified label. This is not a lowest-price comparison.
 - The updater changes only `source` and `price` values. Dimensions, mass, performance parameters and `meta` are preserved. Changed JSON files are formatted with two-space indentation; equivalent numeric notation may change.
-- Missing, blocked, ambiguous or mismatched prices stay unchanged. Existing `$0.01` placeholders remain unverified until a supplier match is established.
+- Without `--include-estimates`, missing, blocked, ambiguous or mismatched prices stay unchanged. With it, reviewed allowances can fill unresolved options. The completed dataset has no `$0.01` placeholders.
+
+Most estimates are per individual item. Belt profiles use **one metre of open length**, with 10 mm assumed width except T20, AT20 and XH at 25 mm. Ball chain uses one metre. VEX cut-channel and sheet costs are allocations from assumed stock lengths or areas. Horns, shafts and kit components have individual allowances, rather than the price of a complete assembly. Minimum-package purchases, waste, shipping, tax and custom tooling may cost more; each record states its assumptions.
+
+McMaster category links guide product selection. An HTTP 200 JavaScript catalog shell does not confirm fit, stock availability or price. Existing explicit SKUs with dimension conflicts remain qualified in the assumptions.
 
 ## Live supplier mappings
 
@@ -77,7 +96,11 @@ The three `research_*.json` files contain one record per option, 338 records in 
 - `source_from_explicit_part_number` means a URL was constructed from a part number already in the hardware data. This is distinct from independently confirming the supplier's dimensions or price.
 - `url_syntax_corrected` means an existing URL was repaired without independently confirming its listing.
 
-`price_report.json` records the initial applied update. `PRICE_RESEARCH.md` summarizes results and known data conflicts. Downloaded evidence and request logs are in `price_evidence/`; HTML and text snapshots are gzip-compressed. These snapshots are dated evidence, not a future price feed.
+The three `budget_*.json` files cover the other 297 options. Each record specifies `price_kind: "estimate"`, `source_kind` (`exact_product`, `category`, `search` or `reference`), `price`, `currency: "USD"`, `unit`, `basis`, `assumptions` and a dated `checked_at`. An `exact_product` URL identifies a particular listing; the assumptions can still flag a mismatch with the CAD data. The manifest is explicit per option; the updater does not infer new SKUs or guess prices for new options.
+
+`price_budget_report.json` records the completed coverage pass; `price_audit.csv` is its spreadsheet view. `PRICE_RESEARCH.md` summarizes results and known data conflicts. Downloaded evidence and request logs are in `price_evidence/`; HTML and text snapshots are gzip-compressed. These snapshots are dated evidence, not a future price feed.
+
+Report `price_status` is `live_verified`, `historical_research`, `estimate`, `unverified` or `conflict_or_invalid`. Summary `unverified_prices` includes estimates; `unclassified_prices` counts prices with neither accepted evidence nor a matching estimate. A routine run does not count the three manually observed historical prices as freshly verified unless explicitly enabled with `--use-research`.
 
 Exit status is `1` for malformed input, conflicting evidence or a failed configured live fetch. Unmapped options are reported as unverified and do not by themselves produce an error exit status. Valid independent updates can still be applied when other options have errors, so inspect the report after a nonzero exit.
 
@@ -87,4 +110,6 @@ Exit status is `1` for malformed input, conflicting evidence or a failed configu
 python3 -m unittest discover -s tests -v
 ```
 
-Tests use local fixtures and simulated fetches. They cover product and variant matching, package conversion, currency checks, ambiguous offers, failed requests, historical-price opt-in, conflicting evidence, dry-run behavior and preservation of non-price fields.
+Tests use local fixtures and simulated fetches. They cover product and variant matching, package conversion, currency checks, ambiguous offers, failed requests, historical-price and estimate opt-in, conflicting evidence, dry-run behavior, CSV export, reserved report filenames and preservation of non-price fields.
+
+The estimate implementation is isolated in `budget_estimates.py`; shared input validation is in `price_validation.py`, and spreadsheet output is in `price_reports.py`. Keep these modules alongside `update_prices.py` when copying the updater.

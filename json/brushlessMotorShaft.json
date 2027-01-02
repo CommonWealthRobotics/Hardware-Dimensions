@@ -1,10 +1,10 @@
 {
   "TL2955": {
-    "price": 0.01,
+    "price": 10.0,
     "boltPatternDiameter": 10.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
-    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "source": "https://www.mcmaster.com/shaft-adapters/",
     "massCentroidZ": 0.0,
     "boltPatternDiameterLong": 12.0,
     "massKg": 0.001,
@@ -12,11 +12,11 @@
     "numberOfBolts": 4.0
   },
   "TL2954": {
-    "price": 0.01,
+    "price": 10.0,
     "boltPatternDiameter": 10.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
-    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "source": "https://www.mcmaster.com/shaft-adapters/",
     "massCentroidZ": 0.0,
     "boltPatternDiameterLong": 12.0,
     "massKg": 0.001,

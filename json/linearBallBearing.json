@@ -41,7 +41,9 @@
   "LM6UU": {
     "outerDiameter": 12.0,
     "length": 20.0,
-    "innerDiameter": 6.0
+    "innerDiameter": 6.0,
+    "source": "https://www.mcmaster.com/linear-bearings/",
+    "price": 12.0
   },
   "LME12UU": {
     "outerDiameter": 22.0,

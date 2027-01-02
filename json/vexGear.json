@@ -3,64 +3,84 @@
     "height": 6.4,
     "diameter": 61,
     "toothLen": 4.5,
-    "numTeeth": 60
+    "numTeeth": 60,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 8.0
   },
   "84T": {
     "height": 6.4,
     "diameter": 86.7,
     "toothLen": 4.5,
-    "numTeeth": 84
+    "numTeeth": 84,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 8.0
   },
   "36T": {
     "height": 6.4,
     "diameter": 35.5,
     "toothLen": 4.5,
-    "numTeeth": 36
+    "numTeeth": 36,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 5.0
   },
   "12T": {
     "height": 6.4,
     "diameter": 10,
     "toothLen": 4.5,
-    "numTeeth": 12
+    "numTeeth": 12,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 5.0
   },
   "HS60T": {
     "height": 12.8,
     "diameter": 61,
     "toothLen": 4.5,
-    "numTeeth": 60
+    "numTeeth": 60,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 12.0
   },
   "HS84T": {
     "height": 12.8,
     "diameter": 86.7,
     "toothLen": 4.5,
-    "numTeeth": 84
+    "numTeeth": 84,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 12.0
   },
   "HS36T": {
     "height": 12.8,
     "diameter": 35.5,
     "toothLen": 4.5,
-    "numTeeth": 36
+    "numTeeth": 36,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 8.0
   },
   "HS48T": {
     "height": 12.8,
     "diameter": 50.8,
     "toothLen": 4.5,
-    "numTeeth": 48
+    "numTeeth": 48,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 8.0
   },
   "HS12T": {
     "height": 12.8,
     "diameter": 10,
     "toothLen": 4.5,
-    "numTeeth": 12
+    "numTeeth": 12,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 8.0
   },
   "15T": {
     "height": 12.8,
     "diameter": 10,
     "toothLen": 4.5,
-    "numTeeth": 15
+    "numTeeth": 15,
+    "source": "https://www.vexrobotics.com/v5-motion.html",
+    "price": 5.0
   },
   "meta": {
-      "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-      "scriptFile": "scripts/Gear.groovy"
+    "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+    "scriptFile": "scripts/Gear.groovy"
   }
 }

@@ -1,31 +1,41 @@
 {
-   "washer": {
+  "washer": {
     "innerDiameter": 4.39,
     "outerDiameter": 9.53,
-    "thickness": 1.02
+    "thickness": 1.02,
+    "source": "https://www.mcmaster.com/washers/",
+    "price": 0.25
   },
   "oneEighth": {
     "innerDiameter": 4.93,
     "outerDiameter": 12.7,
-    "thickness": 3.18
+    "thickness": 3.18,
+    "source": "https://www.mcmaster.com/spacers/",
+    "price": 1.0
   },
-   "oneQuater": {
+  "oneQuater": {
     "innerDiameter": 4.93,
     "outerDiameter": 12.7,
-    "thickness": 6.35
+    "thickness": 6.35,
+    "source": "https://www.mcmaster.com/spacers/",
+    "price": 1.0
   },
   "threeEighth": {
     "innerDiameter": 4.93,
     "outerDiameter": 12.7,
-    "thickness": 9.53
+    "thickness": 9.53,
+    "source": "https://www.mcmaster.com/spacers/",
+    "price": 1.0
   },
   "oneHalf": {
     "innerDiameter": 4.93,
     "outerDiameter": 12.7,
-    "thickness": 12.7
+    "thickness": 12.7,
+    "source": "https://www.mcmaster.com/spacers/",
+    "price": 1.0
   },
   "meta": {
-      "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
-      "scriptFile": "scripts/vexSpacer.groovy"
+    "scriptGit": "https://github.com/madhephaestus/VexVitaminScripts.git",
+    "scriptFile": "scripts/vexSpacer.groovy"
   }
 }

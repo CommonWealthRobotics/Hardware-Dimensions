@@ -1,7 +1,7 @@
 {
   "TL2955": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
@@ -9,7 +9,7 @@
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "boltSize": "M3",
-    "source": "https://www.aliexpress.com/item/32697306634.html",
+    "source": "https://www.aliexpress.com/w/wholesale-TL2955-motor.html",
     "massCentroidZ": 11.0,
     "diameter": 44.5,
     "price": 38.5,
@@ -28,7 +28,7 @@
   },
   "sunnysky_x2204": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
@@ -50,7 +50,7 @@
   },
   "GB4315": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 10.0,
@@ -72,7 +72,7 @@
   },
   "GBM2804H_100T": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 2.893055678979433e-09,
     "MaxTorqueNewtonmeters": 0.0586,
     "rotorSpacingShort": 16.0,
@@ -80,7 +80,7 @@
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "boltSize": "M3",
-    "source": "https://www.iflight-rc.com/index.php?route=product/product&path=35&product_id=218",
+    "source": "https://shop.iflight.com/index.php?route=product/search&search=GBM2804",
     "massCentroidZ": 7.5,
     "diameter": 35.0,
     "price": 18.99,

@@ -1,6 +1,6 @@
 {
   "3_8_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 14.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 11.0,
@@ -8,11 +8,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.35,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "3_4_in": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 25.75,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -20,11 +20,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "19mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": "27.75",
     "lowerDiameterMM": 19.5,
     "upperHeightMM": "22.75",
@@ -32,11 +32,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": "13.0",
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "10mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 15.0,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 8.5,
@@ -44,11 +44,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 24.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "18mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 25.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -56,11 +56,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "1_2_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 20.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -68,11 +68,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "5_8_in": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 23.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -80,11 +80,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "17mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 24.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -92,11 +92,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "16mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 23.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -104,11 +104,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "11mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 17.0,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 8.5,
@@ -116,11 +116,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 24.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "15mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 22.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -128,11 +128,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "14mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 21.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -140,11 +140,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "13mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 20.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -152,11 +152,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "9_16_in": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 21.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -164,11 +164,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "6mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 10.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -176,11 +176,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "12mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 18.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -188,11 +188,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "7mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 11.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -200,11 +200,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "11mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 17.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -212,11 +212,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "8mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 12.75,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -224,11 +224,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "9mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 14.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -236,11 +236,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "16mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 23.5,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 19.75,
@@ -248,11 +248,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 13.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "13mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 19.5,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 8.5,
@@ -260,11 +260,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 24.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "19mm": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 26.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -272,11 +272,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "12mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 18.0,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 8.5,
@@ -284,11 +284,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 24.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "15mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 23.5,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 19.5,
@@ -296,11 +296,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 13.25,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "5_16_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 12.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 11.0,
@@ -308,11 +308,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.35,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "10mm": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 15.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 10.5,
@@ -320,11 +320,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "7_16_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 17.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 11.0,
@@ -332,11 +332,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.35,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "18mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 24.75,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 20.5,
@@ -344,11 +344,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 13.0,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "1_4_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 10.5,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 11.0,
@@ -356,11 +356,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.35,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "17mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 24.75,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 20.5,
@@ -368,11 +368,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "11_16_in": {
-    "price": 0.01,
+    "price": 10.0,
     "upperDiameterMM": 24.0,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 13.0,
@@ -380,11 +380,11 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 9.5,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "14mm_spline": {
-    "price": 0.01,
+    "price": 15.0,
     "upperDiameterMM": 23.0,
     "lowerDiameterMM": 19.5,
     "upperHeightMM": 18.3,
@@ -392,7 +392,7 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 13.25,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   },
   "meta": {
@@ -400,7 +400,7 @@
     "scriptFile": "socket.groovy"
   },
   "9_32_in": {
-    "price": 0.01,
+    "price": 8.0,
     "upperDiameterMM": 11.75,
     "lowerDiameterMM": 19.0,
     "upperHeightMM": 11.0,
@@ -408,7 +408,7 @@
     "massCentroidX": 0.0,
     "lowerHeightMM": 12.35,
     "massCentroidZ": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/sockets/",
     "massKg": 0.001
   }
 }

@@ -1,11 +1,11 @@
 {
   "lx_224": {
     "GearRatio": 660.0,
-    "Kp": 0.000006,
+    "Kp": 6e-06,
     "Kv": 4.591368227731864e-06,
     "topHoleCornerInset": 3.0,
     "topHoleCircleDiameter": 14.0,
-    "source": "https://www.hiwonder.hk/products/hiwonder-lx-224-intelligent-serial-bus-servo",
+    "source": "https://www.hiwonder.com/search?q=LX-224",
     "cable_x": 8.0,
     "caseScrewKeepawayLength": 1.4,
     "caseHoleDiameter": 2.0,

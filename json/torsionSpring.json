@@ -7,7 +7,8 @@
     "wireDiameter": 1.98,
     "legLength": 50.8,
     "numOfCoils": 7,
-    "source": "https://www.mcmaster.com/9271K621/"
+    "source": "https://www.mcmaster.com/9271K621/",
+    "price": 12.0
   },
   "Torsion-9271K272": {
     "maxTorqueKgCm": 6.357,
@@ -17,7 +18,8 @@
     "wireDiameter": 1.98,
     "legLength": 50.8,
     "numOfCoils": 6,
-    "source": "https://www.mcmaster.com/9271K272/"
+    "source": "https://www.mcmaster.com/9271K272/",
+    "price": 12.0
   },
   "Torsion-9271K133": {
     "maxTorqueKgCm": 6.36,
@@ -27,7 +29,8 @@
     "wireDiameter": 1.6,
     "legLength": 50.8,
     "numOfCoils": 11.5,
-    "source": "https://www.mcmaster.com/9271K133/"
+    "source": "https://www.mcmaster.com/9271K133/",
+    "price": 12.0
   },
   "Torsion-dummmy": {
     "maxTorqueKgCm": 6.36,
@@ -36,7 +39,9 @@
     "id": 13.1064,
     "wireDiameter": 1.6,
     "legLength": 20,
-    "numOfCoils": 11.5
+    "numOfCoils": 11.5,
+    "source": "https://www.mcmaster.com/torsion-springs/",
+    "price": 12.0
   },
   "Torsion-9271K136": {
     "maxTorqueKgCm": 49.38,
@@ -46,7 +51,8 @@
     "wireDiameter": 3.429,
     "legLength": 101.6,
     "numOfCoils": 12.5,
-    "source": "https://www.mcmaster.com/9271K136/"
+    "source": "https://www.mcmaster.com/9271K136/",
+    "price": 25.0
   },
   "meta": {
     "scriptGit": "https://github.com/madhephaestus/SeriesElasticActuator.git",

@@ -1,9 +1,9 @@
 {
   "dji-mavic-pro-battery": {
-    "price": 0.01,
+    "price": 80.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
-    "source": "https://www.aliexpress.us/item/3256803158664022.html?spm=a2g0o.productlist.main.35.2f0b2192nAw7fe",
+    "source": "https://www.amazon.com/s?k=Mavic+Pro+replacement+battery",
     "massCentroidZ": 0.0,
     "massKg": 0.24
   },
@@ -12,7 +12,7 @@
     "scriptFile": "electronics.groovy"
   },
   "motherboard": {
-    "price": 0.01,
+    "price": 100.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "source": "https://github.com/OperationSmallKat/SmallKat-Motherboard",
@@ -20,7 +20,7 @@
     "massKg": 0.001
   },
   "batteryInterface": {
-    "price": 0.01,
+    "price": 25.0,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "source": "https://github.com/OperationSmallKat/DJI_Battery_Baord",

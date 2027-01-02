@@ -12,7 +12,7 @@
   "M3-pressIn": {
     "diameter": 4.0,
     "installLength": 4.8,
-    "price": 0.02,
+    "price": 0.5,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "source": "https://www.mcmaster.com/94510a030",
@@ -26,7 +26,7 @@
   "M3": {
     "diameter": 4.42,
     "installLength": 7.0,
-    "price": 0.02,
+    "price": 0.5,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
     "massCentroidZ": 2.0,
@@ -56,10 +56,10 @@
   "M5-pressIn": {
     "diameter": 6.4,
     "installLength": 9.5,
-    "price": 0.01,
+    "price": 0.75,
     "massCentroidY": 0.0,
     "massCentroidX": 0.0,
-    "source": "https://commonwealthrobotics.com",
+    "source": "https://www.mcmaster.com/threaded-inserts/",
     "massCentroidZ": 0.0,
     "massKg": 0.001
   }
