@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://www.bing.com/search?q=VEX+276-4840+price+USD",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=VEX+276-4840+price+USD",
+    "file": "vex_bing.html.gz",
+    "checked_at": "2027-01-02T02:13:58.733881+00:00"
+  },
+  {
+    "url": "https://html.duckduckgo.com/html/?q=VEX+robotics+276-4840+price",
+    "status": 202,
+    "final_url": "https://html.duckduckgo.com/html/?q=VEX+robotics+276-4840+price",
+    "file": "vex_ddg.html.gz",
+    "checked_at": "2027-01-02T02:13:58.197939+00:00"
+  },
+  {
+    "url": "https://www.robotshop.com/search?q=vex+motor",
+    "status": 403,
+    "final_url": "https://www.robotshop.com/search?q=vex+motor",
+    "file": "vex_robotshop.html.gz",
+    "checked_at": "2027-01-02T02:13:58.166286+00:00"
+  },
+  {
+    "url": "https://www.robotmesh.com/vex-robotics",
+    "status": 404,
+    "final_url": "https://www.robotmesh.com/vex-robotics",
+    "file": "vex_robotmesh_legacy.html.gz",
+    "checked_at": "2027-01-02T02:13:58.415448+00:00"
+  }
+]

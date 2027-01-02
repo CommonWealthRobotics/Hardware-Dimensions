@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://store.robotmesh.com",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "url": "https://www.bing.com/search?q=%22276-4840%22&count=30",
+    "status": 200,
+    "final_url": "https://www.bing.com/search?q=%22276-4840%22&count=30",
+    "file": "vex_bing_sku.html.gz",
+    "checked_at": "2027-01-02T02:14:15.027061+00:00"
+  },
+  {
+    "url": "https://www.bing.com/search?q=%22VEX%22+%22C-Channel%22+%22price%22&count=20",
+    "error": "Remote end closed connection without response"
+  }
+]

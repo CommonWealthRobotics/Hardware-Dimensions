@@ -1,0 +1,426 @@
+[
+  {
+    "url": "http://image.dfrobot.com/image/data/FIT0185/FIT0185_Dimension.PNG",
+    "checked_at": "2027-01-02T02:16:11.686247+00:00",
+    "evidence_file": "price_evidence/source_d43c9aded1b1dcdc.html.gz.gz",
+    "status": 200,
+    "final_url": "https://dfimg.dfrobot.com:443/enshop/image/data/FIT0185/FIT0185_Dimension.PNG",
+    "bytes": 56735
+  },
+  {
+    "url": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg",
+    "checked_at": "2027-01-02T02:16:11.686856+00:00",
+    "evidence_file": "price_evidence/source_c260c48aaac7774d.html.gz.gz",
+    "status": 200,
+    "final_url": "https://cdn-shop.adafruit.com/product-files/324/C140-A+datasheet.jpg",
+    "bytes": 378741
+  },
+  {
+    "url": "https://github.com/OperationSmallKat/DJI_Battery_Baord",
+    "checked_at": "2027-01-02T02:16:11.687143+00:00",
+    "evidence_file": "price_evidence/source_0c16f5e6add3a0bf.html.gz.gz",
+    "status": 200,
+    "final_url": "https://github.com/OperationSmallKat/DJI_Battery_Baord",
+    "bytes": 217433
+  },
+  {
+    "url": "https://github.com/OperationSmallKat/SmallKat-Motherboard",
+    "checked_at": "2027-01-02T02:16:11.687513+00:00",
+    "evidence_file": "price_evidence/source_8fda578b20f17939.html.gz.gz",
+    "status": 200,
+    "final_url": "https://github.com/OperationSmallKat/SmallKat-Motherboard",
+    "bytes": 258792
+  },
+  {
+    "url": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-32-in-1-wonder-building-kit-without-micro-bit-board",
+    "checked_at": "2027-01-02T02:16:11.687995+00:00",
+    "evidence_file": "price_evidence/source_1463b8b9729304f7.html",
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://shop.elecfreaks.com/products/elecfreaks-micro-bit-wukong-expansion-board-adapter",
+    "checked_at": "2027-01-02T02:16:13.615006+00:00",
+    "evidence_file": "price_evidence/source_c1a686114fd0c795.html",
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://sunnyskyusa.com/collections/x-motors/products/sunnysky-x2204-brushless-motors",
+    "checked_at": "2027-01-02T02:16:13.770354+00:00",
+    "evidence_file": "price_evidence/source_3ec412e2e8964679.html",
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html",
+    "checked_at": "2027-01-02T02:16:13.770578+00:00",
+    "evidence_file": "price_evidence/source_30de5e5940e952a5.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.alibaba.com/product-detail/Silicone-thumb-grip-caps-for-Nintendo_1600884506977.html",
+    "bytes": 91035
+  },
+  {
+    "url": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html",
+    "checked_at": "2027-01-02T02:16:13.829965+00:00",
+    "evidence_file": "price_evidence/source_f9a766a959f31792.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.alibaba.com/product-detail/Wholesale-GB4315-micro-bldc-motor-pancake_62338750054.html",
+    "bytes": 91045
+  },
+  {
+    "url": "https://www.aliexpress.com/item/32697306634.html",
+    "checked_at": "2027-01-02T02:16:13.841970+00:00",
+    "evidence_file": "price_evidence/source_b8d67fe0a4c97b38.html",
+    "status": "error",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+  },
+  {
+    "url": "https://www.aliexpress.us/item/3256801883704529.html?spm=a2g0o.detail.1000014.1.7a771b29SLCuHw",
+    "checked_at": "2027-01-02T02:16:13.850309+00:00",
+    "evidence_file": "price_evidence/source_447efc013c8d7508.html",
+    "status": "error",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+  },
+  {
+    "url": "https://www.aliexpress.us/item/3256803158664022.html?spm=a2g0o.productlist.main.35.2f0b2192nAw7fe",
+    "checked_at": "2027-01-02T02:16:13.993220+00:00",
+    "evidence_file": "price_evidence/source_64f1cebd59fc8466.html",
+    "status": "error",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
+  },
+  {
+    "url": "https://www.amazon.com/326-Buna-N-Ring-Durometer-Black/dp/B0013837U8",
+    "checked_at": "2027-01-02T02:16:16.598988+00:00",
+    "evidence_file": "price_evidence/source_efa4c6d46749aba3.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/326-Buna-N-Ring-Durometer-Black/dp/B0013837U8",
+    "bytes": 1119595
+  },
+  {
+    "url": "https://www.amazon.com/Bearing-Shielded-Miniature-Bearings-VXB/dp/B002BBGDK2",
+    "checked_at": "2027-01-02T02:16:16.670429+00:00",
+    "evidence_file": "price_evidence/source_1baf5dca5b96c19f.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/Bearing-Shielded-Miniature-Bearings-VXB/dp/B002BBGDK2",
+    "bytes": 1048505
+  },
+  {
+    "url": "https://www.amazon.com/JIUWU-3x6x2-5mm-MR63ZZ-L-630-673ZZ/dp/B00ZHSQX42",
+    "checked_at": "2027-01-02T02:16:18.458506+00:00",
+    "evidence_file": "price_evidence/source_9cc21d1da15818cc.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/JIUWU-3x6x2-5mm-MR63ZZ-L-630-673ZZ/dp/B00ZHSQX42",
+    "bytes": 1976665
+  },
+  {
+    "url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW",
+    "checked_at": "2027-01-02T02:16:18.645116+00:00",
+    "evidence_file": "price_evidence/source_630844d933338720.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW",
+    "bytes": 1379118
+  },
+  {
+    "url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW?th=1",
+    "checked_at": "2027-01-02T02:16:18.646260+00:00",
+    "evidence_file": "price_evidence/source_b507b390e3dab93a.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/RF-500TB-18280-Electric-1-5V-5V-2700RPM-Diameter/dp/B09N2PPWCW?th=1",
+    "bytes": 1380331
+  },
+  {
+    "url": "https://www.amazon.com/uxcell-6810-2RS-Groove-Bearings-Double/dp/B082PXZLJT",
+    "checked_at": "2027-01-02T02:16:18.662550+00:00",
+    "evidence_file": "price_evidence/source_d407017d2963b676.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.amazon.com/uxcell-6810-2RS-Groove-Bearings-Double/dp/B082PXZLJT",
+    "bytes": 1796161
+  },
+  {
+    "url": "https://www.hiwonder.hk/products/hiwonder-lx-224-intelligent-serial-bus-servo",
+    "checked_at": "2027-01-02T02:16:18.750256+00:00",
+    "evidence_file": "price_evidence/source_f4b7cc5c57aa2442.html",
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://www.iflight-rc.com/index.php?route=product/product&path=35&product_id=218",
+    "checked_at": "2027-01-02T02:16:19.835076+00:00",
+    "evidence_file": "price_evidence/source_70fc3a56754dab22.html",
+    "status": "error",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.iflight-rc.com'. (_ssl.c:1001)>"
+  },
+  {
+    "url": "https://www.mcmaster.com/57485k66",
+    "checked_at": "2027-01-02T02:16:20.193152+00:00",
+    "evidence_file": "price_evidence/source_33cc769c29a1fe38.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/57485k66",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/5909k41",
+    "checked_at": "2027-01-02T02:16:20.301755+00:00",
+    "evidence_file": "price_evidence/source_0a3ee4f00b533ba3.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/5909k41",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/90065A110/",
+    "checked_at": "2027-01-02T02:16:20.455308+00:00",
+    "evidence_file": "price_evidence/source_f894799c0137fef5.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/90065A110/",
+    "bytes": 164533
+  },
+  {
+    "url": "https://www.mcmaster.com/90065A113/",
+    "checked_at": "2027-01-02T02:16:20.472321+00:00",
+    "evidence_file": "price_evidence/source_ffb81cc20761c94b.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/90065A113/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/90380A327/",
+    "checked_at": "2027-01-02T02:16:20.626109+00:00",
+    "evidence_file": "price_evidence/source_908a6555b8991053.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/90380A327/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/90631a005",
+    "checked_at": "2027-01-02T02:16:20.791310+00:00",
+    "evidence_file": "price_evidence/source_237010b1fe8659c9.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/90631a005",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/90910a780",
+    "checked_at": "2027-01-02T02:16:20.830637+00:00",
+    "evidence_file": "price_evidence/source_06b3ad7e5dde0e1e.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/90910a780",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/91210A101/",
+    "checked_at": "2027-01-02T02:16:20.881035+00:00",
+    "evidence_file": "price_evidence/source_2d6c27c0eaffc1c0.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/91210A101/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/91290A120/",
+    "checked_at": "2027-01-02T02:16:20.960374+00:00",
+    "evidence_file": "price_evidence/source_ebed27c3117f872f.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/91290A120/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/91294A134/",
+    "checked_at": "2027-01-02T02:16:21.111028+00:00",
+    "evidence_file": "price_evidence/source_850e69815987d14c.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/91294A134/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/92125A138/",
+    "checked_at": "2027-01-02T02:16:21.140844+00:00",
+    "evidence_file": "price_evidence/source_74ebc1f7651bfea8.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/92125A138/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/93395A223/",
+    "checked_at": "2027-01-02T02:16:21.289225+00:00",
+    "evidence_file": "price_evidence/source_46d47148346efa8f.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/93395A223/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/93475a240",
+    "checked_at": "2027-01-02T02:16:21.294909+00:00",
+    "evidence_file": "price_evidence/source_3b9a2b71ef68cd2d.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/93475a240",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/94180A333",
+    "checked_at": "2027-01-02T02:16:21.298887+00:00",
+    "evidence_file": "price_evidence/source_9aec7cfb9af0d396.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/94180A333",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/94180a361",
+    "checked_at": "2027-01-02T02:16:21.482640+00:00",
+    "evidence_file": "price_evidence/source_d019e8f88ba97edd.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/94180a361",
+    "bytes": 164533
+  },
+  {
+    "url": "https://www.mcmaster.com/94459a320",
+    "checked_at": "2027-01-02T02:16:21.600732+00:00",
+    "evidence_file": "price_evidence/source_48d8eaeb3f74233e.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/94459a320",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/94510a030",
+    "checked_at": "2027-01-02T02:16:21.627439+00:00",
+    "evidence_file": "price_evidence/source_cd79462b9e49954d.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/94510a030",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/97259A101/",
+    "checked_at": "2027-01-02T02:16:21.641339+00:00",
+    "evidence_file": "price_evidence/source_7bf367c4f80296d5.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/97259A101/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/98965A410",
+    "checked_at": "2027-01-02T02:16:21.661151+00:00",
+    "evidence_file": "price_evidence/source_642eacc9705564cd.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/98965A410",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mcmaster.com/99461A939/",
+    "checked_at": "2027-01-02T02:16:21.933218+00:00",
+    "evidence_file": "price_evidence/source_35e64d2b360a8c9d.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mcmaster.com/99461A939/",
+    "bytes": 164534
+  },
+  {
+    "url": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D",
+    "checked_at": "2027-01-02T02:16:21.983363+00:00",
+    "evidence_file": "price_evidence/source_ebfcd68cdd4bffd7.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.mouser.com/ProductDetail/CUI-Devices/AMT102-V?qs=%2Fha2pyFaduiAsBlScvLoAQs5bGEvi8EvbZFct65N5eLWEN4rgq2qQQ%3D%3D",
+    "bytes": 13897
+  },
+  {
+    "url": "https://www.pololu.com/product/1205",
+    "checked_at": "2027-01-02T02:16:22.039546+00:00",
+    "evidence_file": "price_evidence/source_2bdeb802886119a8.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/1205",
+    "bytes": 55800
+  },
+  {
+    "url": "https://www.pololu.com/product/1207",
+    "checked_at": "2027-01-02T02:16:22.160650+00:00",
+    "evidence_file": "price_evidence/source_45e362e1e3d8a91a.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/1207",
+    "bytes": 58944
+  },
+  {
+    "url": "https://www.pololu.com/product/2820",
+    "checked_at": "2027-01-02T02:16:22.193878+00:00",
+    "evidence_file": "price_evidence/source_6ba0dcf901713fa8.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/2820",
+    "bytes": 58177
+  },
+  {
+    "url": "https://www.pololu.com/product/3056",
+    "checked_at": "2027-01-02T02:16:22.406534+00:00",
+    "evidence_file": "price_evidence/source_4f58ae639be434c7.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/3056",
+    "bytes": 140163
+  },
+  {
+    "url": "https://www.pololu.com/product/3079",
+    "checked_at": "2027-01-02T02:16:22.406672+00:00",
+    "evidence_file": "price_evidence/source_066d00b38de1a0f6.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/3079",
+    "bytes": 140213
+  },
+  {
+    "url": "https://www.pololu.com/product/3079/",
+    "checked_at": "2027-01-02T02:16:22.472326+00:00",
+    "evidence_file": "price_evidence/source_a2eeb91dfee6d8a2.html.gz.gz",
+    "status": 200,
+    "final_url": "https://www.pololu.com/product/3079/",
+    "bytes": 140216
+  },
+  {
+    "url": "https://www.smraza.com/products/smraza-10-pcs-sg90-9g-micro-servo-motor-kit-for-rc-robot-arm-helicopter-airplane-car-boat-control-arduino-project-s51",
+    "checked_at": "2027-01-02T02:16:22.496112+00:00",
+    "evidence_file": "price_evidence/source_3349650703601eef.html",
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4810.html#additional",
+    "checked_at": "2027-01-02T02:16:22.605848+00:00",
+    "evidence_file": "price_evidence/source_d626805ff6a0e3a4.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4811.html",
+    "checked_at": "2027-01-02T02:16:22.762892+00:00",
+    "evidence_file": "price_evidence/source_cbd0e63e56300825.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4831.html",
+    "checked_at": "2027-01-02T02:16:22.803626+00:00",
+    "evidence_file": "price_evidence/source_b899c838c3917b14.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4840.html",
+    "checked_at": "2027-01-02T02:16:22.837166+00:00",
+    "evidence_file": "price_evidence/source_a5fc69bb80930b6e.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/nut-retainers.html",
+    "checked_at": "2027-01-02T02:16:22.917874+00:00",
+    "evidence_file": "price_evidence/source_c9a0ad7e3c9712a6.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/v5-structure.html",
+    "checked_at": "2027-01-02T02:16:22.950402+00:00",
+    "evidence_file": "price_evidence/source_7000c5d4b150e1b6.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848#description",
+    "checked_at": "2027-01-02T02:16:22.982655+00:00",
+    "evidence_file": "price_evidence/source_254adeb13e4cfa82.html",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.robosource.net/aluminum-standoffs",
+    "status": 403,
+    "file": "vex_robosource_aluminum-standoffs.html.gz",
+    "checked_at": "2027-01-02T02:13:47.029612+00:00"
+  },
+  {
+    "url": "https://www.robosource.net/0500-od-nylon-spacer",
+    "status": 403,
+    "file": "vex_robosource_0500-od-nylon-spacer.html.gz",
+    "checked_at": "2027-01-02T02:13:46.877214+00:00"
+  },
+  {
+    "url": "https://www.robosource.net/steel-washer",
+    "status": 403,
+    "file": "vex_robosource_steel-washer.html.gz",
+    "checked_at": "2027-01-02T02:13:46.871261+00:00"
+  },
+  {
+    "url": "https://www.robosource.net/nylon-washer",
+    "status": 403,
+    "file": "vex_robosource_nylon-washer.html.gz",
+    "checked_at": "2027-01-02T02:13:47.029389+00:00"
+  }
+]

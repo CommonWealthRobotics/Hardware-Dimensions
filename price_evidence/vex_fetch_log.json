@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://www.vexrobotics.com/276-4831.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/276-4831.html",
+    "file": "vex_276-4831.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:40.925982+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4811.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/276-4811.html",
+    "file": "vex_276-4811.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.078754+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4810.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/276-4810.html",
+    "file": "vex_276-4810.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:40.984669+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/276-4840.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/276-4840.html",
+    "file": "vex_276-4840.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.040551+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/wheels.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/wheels.html",
+    "file": "vex_wheels.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.058930+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/v5-structure.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/v5-structure.html",
+    "file": "vex_v5-structure.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.090286+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/nut-retainers.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/nut-retainers.html",
+    "file": "vex_nut-retainers.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:40.973817+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/gears.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/gears.html",
+    "file": "vex_gears.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.000666+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/standoffs.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/standoffs.html",
+    "file": "vex_standoffs.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.275670+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/spacers.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/spacers.html",
+    "file": "vex_spacers.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.110867+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/shafts.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/shafts.html",
+    "file": "vex_shafts.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.225014+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/motors.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/motors.html",
+    "file": "vex_motors.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.222245+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/c-channels.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/c-channels.html",
+    "file": "vex_c-channels.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.189848+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/angles.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/angles.html",
+    "file": "vex_angles.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.225053+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/plates.html",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/plates.html",
+    "file": "vex_plates.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:41.231377+00:00"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://www.google.com/search?q=VEX+robotics+276-4840+price+USD",
+    "status": 200,
+    "final_url": "https://www.google.com/search?q=VEX+robotics+276-4840+price+USD",
+    "file": "vex_search.html.gz",
+    "bytes": 93732,
+    "checked_at": "2027-01-02T02:12:51.940601+00:00"
+  },
+  {
+    "url": "https://www.robotmesh.com/vex-v5-smart-motor",
+    "status": 404,
+    "final_url": "https://www.robotmesh.com/vex-v5-smart-motor",
+    "file": "vex_reseller.html.gz",
+    "bytes": 55861,
+    "checked_at": "2027-01-02T02:12:52.238923+00:00"
+  },
+  {
+    "url": "https://www.robosource.net/",
+    "status": 200,
+    "final_url": "https://www.robosource.net/",
+    "file": "vex_robosource.html.gz",
+    "bytes": 83249,
+    "checked_at": "2027-01-02T02:12:52.614344+00:00"
+  },
+  {
+    "url": "https://www.robotmesh.com/",
+    "status": 200,
+    "final_url": "https://www.robotmesh.com/",
+    "file": "vex_robotmesh.html.gz",
+    "bytes": 69711,
+    "checked_at": "2027-01-02T02:12:52.235036+00:00"
+  },
+  {
+    "url": "https://commonwealthrobotics.com",
+    "status": 200,
+    "final_url": "https://commonwealthrobotics.com",
+    "file": "vex_existing_placeholder.html.gz",
+    "bytes": 12775,
+    "checked_at": "2027-01-02T02:12:51.901185+00:00"
+  },
+  {
+    "url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848",
+    "status": 403,
+    "final_url": "https://www.vexrobotics.com/wheels.html?config=535-2349,536-2356,537-2848",
+    "file": "vex_wheel_config.html.gz",
+    "bytes": 33658,
+    "checked_at": "2027-01-02T02:12:51.827632+00:00"
+  }
+]
